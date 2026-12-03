@@ -1,0 +1,68 @@
+{
+  "generated_utc": "2026-12-02T07:59:48Z",
+  "fetch": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE306nnn/GSE306429/suppl/GSE306429_combined_pseudobulk.h5ad",
+    "file_bytes": 119871669,
+    "bytes_fetched": 2431157,
+    "requests": 3,
+    "cap_bytes": 41943040
+  },
+  "obs_rows": 1737,
+  "obs_columns": [
+    "bio_sample_id",
+    "compound_name",
+    "replicate",
+    "well",
+    "timepoint_hr",
+    "library_id",
+    "col",
+    "row",
+    "dose_uM",
+    "antibody_id",
+    "cell_id",
+    "plate"
+  ],
+  "cell_lines": [
+    "A375",
+    "A549",
+    "CD34+",
+    "CD8+",
+    "HA1E",
+    "HBEC",
+    "HEK293T",
+    "HepG2",
+    "PAD",
+    "PC3"
+  ],
+  "n_distinct_compounds_all_lines": 104,
+  "pc3_rows": 199,
+  "pc3_distinct_compounds": 86,
+  "pc3_replicate_values": [
+    "1",
+    "2"
+  ],
+  "pc3_timepoints_hr": [
+    "24.0"
+  ],
+  "pc3_doses_uM": [
+    "0.0001",
+    "0.001",
+    "0.003",
+    "0.01",
+    "0.03",
+    "0.1",
+    "0.3",
+    "0.5",
+    "1.0",
+    "10.0",
+    "3.0"
+  ],
+  "pc3_plates": [
+    "ILD1-004",
+    "ILD1-008",
+    "ILD2-005",
+    "ILD2-006",
+    "ILD2-017",
+    "ILD2-018"
+  ]
+}

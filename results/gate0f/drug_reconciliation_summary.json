@@ -1,0 +1,291 @@
+{
+  "gdsc_triple_names": {
+    "GDSC1": 318,
+    "GDSC2": 269,
+    "union": 495
+  },
+  "n_GSE306429_PC3_compounds": 85,
+  "n_LINCS_PC3_compounds": 11445,
+  "n_LINCS_prostate_union_compounds": 18962,
+  "id_fields_available": {
+    "GDSC fitted": [
+      "DRUG_ID",
+      "DRUG_NAME",
+      "PUTATIVE_TARGET",
+      "PATHWAY_NAME"
+    ],
+    "GSE306429": [
+      "compound_name"
+    ],
+    "LINCS": [
+      "pert_id (BRD)",
+      "pert_iname"
+    ]
+  },
+  "GSE306429_PC3": {
+    "GDSC1": {
+      "clean": 20,
+      "probable": 1,
+      "none": 297,
+      "n": 318
+    },
+    "GDSC2": {
+      "clean": 19,
+      "probable": 0,
+      "none": 250,
+      "n": 269
+    },
+    "union": {
+      "clean": 28,
+      "probable": 1,
+      "none": 466,
+      "n": 495
+    }
+  },
+  "LINCS_PC3": {
+    "GDSC1": {
+      "clean": 172,
+      "probable": 2,
+      "none": 144,
+      "n": 318
+    },
+    "GDSC2": {
+      "clean": 116,
+      "probable": 2,
+      "none": 151,
+      "n": 269
+    },
+    "union": {
+      "clean": 219,
+      "probable": 3,
+      "none": 273,
+      "n": 495
+    }
+  },
+  "LINCS_any_prostate_line": {
+    "GDSC1": {
+      "clean": 173,
+      "probable": 2,
+      "none": 143,
+      "n": 318
+    },
+    "GDSC2": {
+      "clean": 116,
+      "probable": 2,
+      "none": 151,
+      "n": 269
+    },
+    "union": {
+      "clean": 220,
+      "probable": 3,
+      "none": 272,
+      "n": 495
+    }
+  },
+  "in_GDSC_triple_and_GSE306429_and_LINCS_PC3": 27,
+  "GSE306429_matches": [
+    {
+      "gdsc_drug": "AZD3514",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": false
+    },
+    {
+      "gdsc_drug": "BI-2536",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": false,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "BMS-536924",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Belinostat",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": false
+    },
+    {
+      "gdsc_drug": "Bortezomib",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": false,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Camptothecin",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": false,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Crizotinib",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": false,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Dabrafenib",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Doxorubicin",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": false
+    },
+    {
+      "gdsc_drug": "I-BET-151",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": false
+    },
+    {
+      "gdsc_drug": "I-BET-762",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "JNK-9L",
+      "GSE306429_PC3": "probable",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": false
+    },
+    {
+      "gdsc_drug": "Navitoclax",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "PHA-793887",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": false
+    },
+    {
+      "gdsc_drug": "Panobinostat",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": false
+    },
+    {
+      "gdsc_drug": "Pevonedistat",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": false,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "QS11",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": false
+    },
+    {
+      "gdsc_drug": "Rapamycin",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "none",
+      "in_GDSC1_triple": false,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Rucaparib",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Ruxolitinib",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Selumetinib",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Serdemetan",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Sorafenib",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": false,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "TWS119",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": false
+    },
+    {
+      "gdsc_drug": "Temsirolimus",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Thapsigargin",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": false
+    },
+    {
+      "gdsc_drug": "UNC0638",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "VX-11e",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "none",
+      "in_GDSC1_triple": true,
+      "in_GDSC2_triple": true
+    },
+    {
+      "gdsc_drug": "Veliparib",
+      "GSE306429_PC3": "clean",
+      "LINCS_PC3": "clean",
+      "in_GDSC1_triple": false,
+      "in_GDSC2_triple": true
+    }
+  ]
+}

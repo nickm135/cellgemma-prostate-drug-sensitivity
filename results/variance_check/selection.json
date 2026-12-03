@@ -1,0 +1,149 @@
+{
+  "rule": "panel compounds whose frozen common library grid contains 10 uM\n(|dose - 10| < 1e-6) and that have measured LINCS Phase I 24 h instances in both PC3 and VCAP at 10 uM (from\nresults/positive_control/measured_features.json). Rank by the number of matched measured instances (PC3 + VCAP) at 10 uM,\ndescending; ties by lowest InChIKey; take 10. The panel's AUC columns are never read here.",
+  "dose_uM": 10.0,
+  "n_candidates": 14,
+  "chosen": [
+    {
+      "inchi_key": "DXCUKNQANPLTEJ-UHFFFAOYSA-N",
+      "drug_name": "PD173074",
+      "drug_id": 1049,
+      "dose_uM": 10.0,
+      "n_grid_doses": 14,
+      "lincs_instances_PC3": 18,
+      "lincs_instances_VCAP": 17,
+      "n_matched": 35
+    },
+    {
+      "inchi_key": "HFNKQEVNSGCOJV-OAHLLOKOSA-N",
+      "drug_name": "Ruxolitinib",
+      "drug_id": 1507,
+      "dose_uM": 10.0,
+      "n_grid_doses": 7,
+      "lincs_instances_PC3": 10,
+      "lincs_instances_VCAP": 10,
+      "n_matched": 20
+    },
+    {
+      "inchi_key": "XRKYMMUGXMWDAO-UHFFFAOYSA-N",
+      "drug_name": "KU-55933",
+      "drug_id": 1030,
+      "dose_uM": 10.0,
+      "n_grid_doses": 7,
+      "lincs_instances_PC3": 10,
+      "lincs_instances_VCAP": 10,
+      "n_matched": 20
+    },
+    {
+      "inchi_key": "OGNYUTNQZVRGMN-UHFFFAOYSA-N",
+      "drug_name": "ZM447439",
+      "drug_id": 1050,
+      "dose_uM": 10.0,
+      "n_grid_doses": 7,
+      "lincs_instances_PC3": 10,
+      "lincs_instances_VCAP": 9,
+      "n_matched": 19
+    },
+    {
+      "inchi_key": "RAHBGWKEPAQNFF-UHFFFAOYSA-N",
+      "drug_name": "Motesanib",
+      "drug_id": 1029,
+      "dose_uM": 10.0,
+      "n_grid_doses": 7,
+      "lincs_instances_PC3": 10,
+      "lincs_instances_VCAP": 9,
+      "n_matched": 19
+    },
+    {
+      "inchi_key": "INVTYAOGFAGBOE-UHFFFAOYSA-N",
+      "drug_name": "Entinostat",
+      "drug_id": 1593,
+      "dose_uM": 10.0,
+      "n_grid_doses": 7,
+      "lincs_instances_PC3": 9,
+      "lincs_instances_VCAP": 9,
+      "n_matched": 18
+    },
+    {
+      "inchi_key": "AJRGHIGYPXNABY-UHFFFAOYSA-N",
+      "drug_name": "PCI-34051",
+      "drug_id": 1621,
+      "dose_uM": 10.0,
+      "n_grid_doses": 7,
+      "lincs_instances_PC3": 5,
+      "lincs_instances_VCAP": 5,
+      "n_matched": 10
+    },
+    {
+      "inchi_key": "JAMULYFATHSZJM-UHFFFAOYSA-N",
+      "drug_name": "NU7441",
+      "drug_id": 1038,
+      "dose_uM": 10.0,
+      "n_grid_doses": 7,
+      "lincs_instances_PC3": 5,
+      "lincs_instances_VCAP": 5,
+      "n_matched": 10
+    },
+    {
+      "inchi_key": "JCSGFHVFHSKIJH-UHFFFAOYSA-N",
+      "drug_name": "SB216763",
+      "drug_id": 1025,
+      "dose_uM": 10.0,
+      "n_grid_doses": 7,
+      "lincs_instances_PC3": 5,
+      "lincs_instances_VCAP": 5,
+      "n_matched": 10
+    },
+    {
+      "inchi_key": "JLYAXFNOILIKPP-KXQOOQHDSA-N",
+      "drug_name": "Navitoclax",
+      "drug_id": 1011,
+      "dose_uM": 10.0,
+      "n_grid_doses": 21,
+      "lincs_instances_PC3": 5,
+      "lincs_instances_VCAP": 5,
+      "n_matched": 10
+    }
+  ],
+  "not_chosen": [
+    {
+      "inchi_key": "JNAHVYVRKWKWKQ-CYBMUJFWSA-N",
+      "drug_name": "Veliparib",
+      "drug_id": 1018,
+      "dose_uM": 10.0,
+      "n_grid_doses": 7,
+      "lincs_instances_PC3": 5,
+      "lincs_instances_VCAP": 5,
+      "n_matched": 10
+    },
+    {
+      "inchi_key": "KTEIFNKAUNYNJU-GFCCVEGCSA-N",
+      "drug_name": "Crizotinib",
+      "drug_id": 1083,
+      "dose_uM": 10.0,
+      "n_grid_doses": 21,
+      "lincs_instances_PC3": 5,
+      "lincs_instances_VCAP": 5,
+      "n_matched": 10
+    },
+    {
+      "inchi_key": "LQVXSNNAFNGRAH-QHCPKHFHSA-N",
+      "drug_name": "BMS-754807",
+      "drug_id": 2171,
+      "dose_uM": 10.0,
+      "n_grid_doses": 7,
+      "lincs_instances_PC3": 5,
+      "lincs_instances_VCAP": 5,
+      "n_matched": 10
+    },
+    {
+      "inchi_key": "RITAVMQDGBJQJZ-FMIVXFBMSA-N",
+      "drug_name": "Axitinib",
+      "drug_id": 1021,
+      "dose_uM": 10.0,
+      "n_grid_doses": 7,
+      "lincs_instances_PC3": 5,
+      "lincs_instances_VCAP": 4,
+      "n_matched": 9
+    }
+  ]
+}

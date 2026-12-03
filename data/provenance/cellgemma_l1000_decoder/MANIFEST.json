@@ -1,0 +1,20 @@
+﻿{
+    "retrieved_utc":  "2026-12-02T07:29:07Z",
+    "repo":  "google/cellgemma-e4b",
+    "repo_sha":  "6212145e0131d3744171739ea5232afc6aaa7c76",
+    "note":  "Small JSON files only. model.safetensors not fetched.",
+    "files":  [
+                  {
+                      "file":  "config.json",
+                      "url":  "https://huggingface.co/google/cellgemma-e4b/resolve/main/decoders/l1000/config.json",
+                      "bytes":  68,
+                      "sha256":  "d424d3f4e6637258a8dc82788c0d508d5cda845ce1c8eb2e77f368205a9714ce"
+                  },
+                  {
+                      "file":  "mean_delta_global.json",
+                      "url":  "https://huggingface.co/google/cellgemma-e4b/resolve/main/decoders/l1000/mean_delta_global.json",
+                      "bytes":  381662,
+                      "sha256":  "90e681211e491c3c553d322cbb136256e0eb3bd02ffbce284ff0f2b96d02f2e9"
+                  }
+              ]
+}

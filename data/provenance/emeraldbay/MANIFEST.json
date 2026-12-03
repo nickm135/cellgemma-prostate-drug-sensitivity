@@ -1,0 +1,12 @@
+﻿{
+    "retrieved_utc":  "2026-12-02T08:05:22Z",
+    "source":  "https://huggingface.co/datasets/tahoebio/EmeraldBay (CC BY 4.0)",
+    "files":  [
+                  "README.md (13,886 B)",
+                  "tree.json",
+                  "metadata_tree.json",
+                  "cell_line_metadata.parquet (13,211 B)",
+                  "drug_metadata.parquet (12,072 B)"
+              ],
+    "note":  "Metadata tables only. The expression_data shards (1,831,648 cells) were not downloaded."
+}

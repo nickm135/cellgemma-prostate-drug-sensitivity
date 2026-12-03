@@ -1,0 +1,55 @@
+# Python / editors / OS
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+.claude/
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Model weights and large regenerable data
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.h5ad
+*.gctx
+*.gctx.gz
+data/raw/
+data/processed/
+results/panel/decoded_lfc.csv
+
+# GDSC (Sanger, CC BY-NC-ND 4.0): downloads and files rebuilt locally from them. Never commit.
+data/external/
+study/frozen/primary_panel.csv
+study/frozen/baseline_predictions.csv
+study/frozen/gdsc1_coverage.csv
+study/frozen/gdsc2_coverage.csv
+study/frozen/measured_e2f_auc_exploratory.csv
+study/frozen/measured_e2f_exact_dose.csv
+study/frozen/measured_published_score.csv
+results/gate0f/gdsc1_prostate_rows.csv
+results/gate0f/gdsc2_prostate_rows.csv
+results/gate0f/gdsc_named_drugs.csv
+results/scoring_check/
+results/scoring/per_drug_*.csv
+results/positive_control/per_drug_*.csv
+results/positive_control/blocks/
+results/manuscript/s1_per_drug_credits.csv
+docs/manuscript/figures/figS1_*
+study/released/outcome_signs.csv
+
+# Third-party pages and tables with personal contact details, if you archive them locally
+data/provenance/validation_metadata/*_samples_brief.txt
+data/provenance/tisch2/*.html

@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/665 [00:00<?, ?it/s]Loading weights:  74%|███████▎  | 489/665 [00:00<00:00, 4859.73it/s]Loading weights: 100%|██████████| 665/665 [00:00<00:00, 4630.15it/s]
+[1/154] I-BET-762 PC-3 0.0100053 uM: 1541 tokens, 300 up, 470 down, 93s
+[1/154] I-BET-762 VCaP 0.0100053 uM: 2169 tokens, 373 up, 711 down, 133s
+[1/154] I-BET-762 PC-3 0.0316367 uM: 1395 tokens, 210 up, 487 down, 84s
+[1/154] I-BET-762 VCaP 0.0316367 uM: 1711 tokens, 325 up, 530 down, 103s
+Terminated
+
+real	7m38.737s
+user	7m41.551s
+sys	0m3.228s

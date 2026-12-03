@@ -1,0 +1,49 @@
+drug,in_pert_info,pert_ids,match_method,cell_id,n_signatures
+abiraterone,False,,,LNCAP,0
+abiraterone,False,,,PC3,0
+abiraterone,False,,,PC3.101,0
+abiraterone,False,,,PC3.311,0
+abiraterone,False,,,VCAP,0
+abiraterone,False,,,<any line>,0
+enzalutamide,True,BRD-K56851771,pert_iname,LNCAP,0
+enzalutamide,True,BRD-K56851771,pert_iname,PC3,6
+enzalutamide,True,BRD-K56851771,pert_iname,PC3.101,0
+enzalutamide,True,BRD-K56851771,pert_iname,PC3.311,0
+enzalutamide,True,BRD-K56851771,pert_iname,VCAP,0
+enzalutamide,True,BRD-K56851771,pert_iname,<any line>,42
+docetaxel,True,BRD-A05821830,pert_iname,LNCAP,0
+docetaxel,True,BRD-A05821830,pert_iname,PC3,6
+docetaxel,True,BRD-A05821830,pert_iname,PC3.101,0
+docetaxel,True,BRD-A05821830,pert_iname,PC3.311,0
+docetaxel,True,BRD-A05821830,pert_iname,VCAP,0
+docetaxel,True,BRD-A05821830,pert_iname,<any line>,42
+cabazitaxel,True,BRD-K06858286,pert_iname,LNCAP,0
+cabazitaxel,True,BRD-K06858286,pert_iname,PC3,6
+cabazitaxel,True,BRD-K06858286,pert_iname,PC3.101,0
+cabazitaxel,True,BRD-K06858286,pert_iname,PC3.311,0
+cabazitaxel,True,BRD-K06858286,pert_iname,VCAP,0
+cabazitaxel,True,BRD-K06858286,pert_iname,<any line>,42
+olaparib,True,BRD-K02113016,pert_iname,LNCAP,0
+olaparib,True,BRD-K02113016,pert_iname,PC3,21
+olaparib,True,BRD-K02113016,pert_iname,PC3.101,0
+olaparib,True,BRD-K02113016,pert_iname,PC3.311,0
+olaparib,True,BRD-K02113016,pert_iname,VCAP,0
+olaparib,True,BRD-K02113016,pert_iname,<any line>,284
+goserelin,False,,,LNCAP,0
+goserelin,False,,,PC3,0
+goserelin,False,,,PC3.101,0
+goserelin,False,,,PC3.311,0
+goserelin,False,,,VCAP,0
+goserelin,False,,,<any line>,0
+flutamide,True,BRD-K28307902,pert_iname,LNCAP,0
+flutamide,True,BRD-K28307902,pert_iname,PC3,6
+flutamide,True,BRD-K28307902,pert_iname,PC3.101,0
+flutamide,True,BRD-K28307902,pert_iname,PC3.311,0
+flutamide,True,BRD-K28307902,pert_iname,VCAP,0
+flutamide,True,BRD-K28307902,pert_iname,<any line>,42
+bicalutamide,True,BRD-A29485665,pert_iname,LNCAP,0
+bicalutamide,True,BRD-A29485665,pert_iname,PC3,6
+bicalutamide,True,BRD-A29485665,pert_iname,PC3.101,0
+bicalutamide,True,BRD-A29485665,pert_iname,PC3.311,0
+bicalutamide,True,BRD-A29485665,pert_iname,VCAP,0
+bicalutamide,True,BRD-A29485665,pert_iname,<any line>,42

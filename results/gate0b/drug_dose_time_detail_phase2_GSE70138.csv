@@ -1,0 +1,7 @@
+drug,cell_id,pert_id,pert_iname,n_signatures,doses,times
+enzalutamide,PC3,BRD-K56851771,enzalutamide,6,0.04 um|0.12 um|0.37 um|1.11 um|10.0 um|3.33 um,24 h
+docetaxel,PC3,BRD-A05821830,docetaxel,6,0.04 um|0.12 um|0.37 um|1.11 um|10.0 um|3.33 um,24 h
+cabazitaxel,PC3,BRD-K06858286,cabazitaxel,6,0.04 um|0.12 um|0.37 um|1.11 um|10.0 um|3.33 um,24 h
+olaparib,PC3,BRD-K02113016,olaparib,21,0.04 um|0.12 um|0.37 um|1.11 um|1.5 um|10.0 um|3.33 um,24 h|6 h
+flutamide,PC3,BRD-K28307902,flutamide,6,0.04 um|0.12 um|0.37 um|1.11 um|10.0 um|3.33 um,24 h
+bicalutamide,PC3,BRD-A29485665,bicalutamide,6,0.04 um|0.12 um|0.37 um|1.11 um|10.0 um|3.33 um,24 h

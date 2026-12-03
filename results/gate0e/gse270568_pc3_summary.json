@@ -1,0 +1,29 @@
+{
+  "n_samples_all": 605,
+  "cell_lines": {
+    "PC3": 393,
+    "MDA-MB-231": 212
+  },
+  "pc3_samples": 393,
+  "pc3_by_treatment": {
+    "DMSO": 111,
+    "cis_D10": 55,
+    "cis_DPT1": 68,
+    "doc_D1": 45,
+    "doc_D10": 89,
+    "doc_progeny_1": 12,
+    "doc_progeny_2": 13
+  },
+  "library_source": {
+    "transcriptomic single cell": 605
+  },
+  "extract_protocol": {
+    "smart-seq2; Nextera-XT": 605
+  },
+  "release": {
+    "Public on Sep 13 2024": 605
+  },
+  "pc3_treatment_protocols": {
+    "treat with chemotherapy for 72 hours and then allowed to recover for 1 or 10 days in regular medium.": 393
+  }
+}

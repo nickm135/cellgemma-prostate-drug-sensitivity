@@ -1,0 +1,36 @@
+# Direct dependencies, exact pins. Resolved 2026-12-02 with
+#   pip install --dry-run --python-version 3.11 --only-binary=:all:
+# The full transitive resolution is recorded in requirements.win-cp311.lock.txt.
+# At Gate 1, regenerate a Linux lock inside the Docker image (pip freeze) and
+# commit it as requirements.linux-cp311.lock.txt.
+#
+# Model inference dependencies (torch, transformers, STATE) are deliberately
+# absent. They are installed on the rented GPU box only, at Gate 1, and pinned
+# then. No model weights are ever downloaded to the local machine.
+
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.1
+anndata==0.12.19
+scanpy==1.11.5
+statsmodels==0.15.0
+matplotlib==3.11.2
+pyarrow==26.0.1
+polars==2.2.0
+h5py==3.16.0
+requests==2.34.2
+PyYAML==6.0.4
+tqdm==4.70.1
+pytest==9.2.0
+
+# Added 2026-12-02 for Morgan fingerprints and Murcko scaffolds (frozen scoring code). rdkit 2026.9.3 brought no other new package.
+rdkit==2026.9.3
+
+# DECIDED 2026-12-02 (reviewer): use Arc's `cell-eval`, not `cell-eval2`.
+# Background: PROJECT.md Section 2.2 says `pip install cell-eval2`. On PyPI,
+# `cell-eval2` is a different project (GPU reimplementation, no listed author,
+# first uploaded 2026-08-20). Arc Institute's harness is `cell-eval`
+# (authors at arcinstitute.org, first uploaded 2025-05-22). Pinned to the Arc
+# package pending review. See docs/FLAGS.md.
+cell-eval==0.8.2

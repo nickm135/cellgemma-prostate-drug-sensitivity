@@ -1,0 +1,96 @@
+{
+  "gene_sets_used": {
+    "dna_damage_p53": [
+      "CDKN1A",
+      "GADD45A",
+      "MDM2",
+      "BAX",
+      "BBC3",
+      "DDB2",
+      "XPC",
+      "FAS",
+      "TNFRSF10B",
+      "SESN1",
+      "PPM1D"
+    ],
+    "heat_shock_proteotoxic": [
+      "HSPA1A",
+      "HSPA6",
+      "HSPB1",
+      "DNAJB1",
+      "HSP90AA1",
+      "HMOX1",
+      "BAG3"
+    ],
+    "upr_integrated_stress": [
+      "DDIT3",
+      "ATF3",
+      "ATF4",
+      "HSPA5",
+      "HERPUD1",
+      "TRIB3",
+      "XBP1"
+    ],
+    "immediate_early": [
+      "FOS",
+      "JUN",
+      "EGR1"
+    ]
+  },
+  "gene_sets_absent_from_decoder": {
+    "dna_damage_p53": [],
+    "heat_shock_proteotoxic": [
+      "HSPA1B"
+    ],
+    "upr_integrated_stress": [],
+    "immediate_early": []
+  },
+  "n_null": 2000,
+  "dna_damage_p53": {
+    "expected_compounds": [
+      "SN-38",
+      "Topotecan",
+      "Teniposide",
+      "Mitoxantrone",
+      "Dactinomycin",
+      "Bleomycin (50 uM)",
+      "Gemcitabine",
+      "Cytarabine",
+      "Oxaliplatin",
+      "Temozolomide",
+      "Nutlin-3a (-)"
+    ],
+    "expected_median_z": -1.1616966005523577,
+    "reference_median_z": -1.090245983023856,
+    "expected_n_positive_z": 1,
+    "expected_n": 11,
+    "mannwhitney_greater_p": 0.6378833584715938,
+    "expected_with_measured_median_z": 2.2004055107193365,
+    "n_expected_with_measured": 4
+  },
+  "heat_shock_proteotoxic": {
+    "expected_compounds": [
+      "Tanespimycin",
+      "Bortezomib"
+    ],
+    "expected_median_z": 2.3851042284482222,
+    "reference_median_z": -1.6436963550628803,
+    "expected_n_positive_z": 2,
+    "expected_n": 2,
+    "mannwhitney_greater_p": 0.027777777777777776,
+    "expected_with_measured_median_z": 0.4670484389673488,
+    "n_expected_with_measured": 1
+  },
+  "upr_integrated_stress": {
+    "expected_compounds": [
+      "Bortezomib"
+    ],
+    "expected_median_z": 4.363158344717516,
+    "reference_median_z": -0.5599092405836529,
+    "expected_n_positive_z": 1,
+    "expected_n": 1,
+    "mannwhitney_greater_p": 0.125,
+    "expected_with_measured_median_z": null,
+    "n_expected_with_measured": 0
+  }
+}

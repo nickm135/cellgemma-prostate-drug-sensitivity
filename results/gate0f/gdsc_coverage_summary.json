@@ -1,0 +1,144 @@
+{
+  "models": [
+    {
+      "line": "LNCaP",
+      "model_id": "SIDM00683",
+      "model_name": "LNCaP-Clone-FGC",
+      "COSMIC_ID": "907788"
+    },
+    {
+      "line": "VCaP",
+      "model_id": "SIDM01077",
+      "model_name": "VCaP",
+      "COSMIC_ID": "1299075"
+    },
+    {
+      "line": "PC3",
+      "model_id": "SIDM00088",
+      "model_name": "PC-3",
+      "COSMIC_ID": "905934"
+    },
+    {
+      "line": "DU145",
+      "model_id": "SIDM00120",
+      "model_name": "DU-145",
+      "COSMIC_ID": "905935"
+    },
+    {
+      "line": "22Rv1",
+      "model_id": "SIDM00499",
+      "model_name": "22RV1",
+      "COSMIC_ID": "924100"
+    },
+    {
+      "line": "NCI-H660",
+      "model_id": "SIDM01123",
+      "model_name": "NCI-H660",
+      "COSMIC_ID": "1330975"
+    }
+  ],
+  "GDSC1_rows": 333161,
+  "GDSC1_lines_total": 970,
+  "GDSC1_drugs_total_ids": 402,
+  "GDSC1_rows_not_in_prostate_set": 331335,
+  "GDSC2_rows": 242036,
+  "GDSC2_lines_total": 969,
+  "GDSC2_drugs_total_ids": 295,
+  "GDSC2_rows_not_in_prostate_set": 240460,
+  "triple_and_extended_coverage": {
+    "LNCaP+VCaP+PC3": {
+      "GDSC1": 318,
+      "GDSC1_rmse_le_0.3": 318,
+      "GDSC2": 269,
+      "GDSC2_rmse_le_0.3": 269,
+      "union_names_either_dataset": 494,
+      "names_complete_in_both_datasets": 93
+    },
+    "LNCaP+VCaP+PC3+DU145": {
+      "GDSC1": 317,
+      "GDSC1_rmse_le_0.3": 317,
+      "GDSC2": 269,
+      "GDSC2_rmse_le_0.3": 269,
+      "union_names_either_dataset": 493,
+      "names_complete_in_both_datasets": 93
+    },
+    "LNCaP+VCaP+PC3+DU145+22Rv1": {
+      "GDSC1": 317,
+      "GDSC1_rmse_le_0.3": 317,
+      "GDSC2": 269,
+      "GDSC2_rmse_le_0.3": 269,
+      "union_names_either_dataset": 493,
+      "names_complete_in_both_datasets": 93
+    },
+    "LNCaP+VCaP+PC3+DU145+22Rv1+NCI-H660": {
+      "GDSC1": 0,
+      "GDSC1_rmse_le_0.3": 0,
+      "GDSC2": 164,
+      "GDSC2_rmse_le_0.3": 164,
+      "union_names_either_dataset": 164,
+      "names_complete_in_both_datasets": 0
+    }
+  },
+  "pairwise_coverage": {
+    "LNCaP+VCaP": {
+      "GDSC1": 365,
+      "GDSC2": 269
+    },
+    "LNCaP+PC3": {
+      "GDSC1": 319,
+      "GDSC2": 270
+    },
+    "LNCaP+DU145": {
+      "GDSC1": 319,
+      "GDSC2": 269
+    },
+    "LNCaP+22Rv1": {
+      "GDSC1": 327,
+      "GDSC2": 269
+    },
+    "LNCaP+NCI-H660": {
+      "GDSC1": 0,
+      "GDSC2": 164
+    },
+    "VCaP+PC3": {
+      "GDSC1": 324,
+      "GDSC2": 269
+    },
+    "VCaP+DU145": {
+      "GDSC1": 324,
+      "GDSC2": 271
+    },
+    "VCaP+22Rv1": {
+      "GDSC1": 332,
+      "GDSC2": 271
+    },
+    "VCaP+NCI-H660": {
+      "GDSC1": 0,
+      "GDSC2": 165
+    },
+    "PC3+DU145": {
+      "GDSC1": 324,
+      "GDSC2": 269
+    },
+    "PC3+22Rv1": {
+      "GDSC1": 325,
+      "GDSC2": 269
+    },
+    "PC3+NCI-H660": {
+      "GDSC1": 0,
+      "GDSC2": 164
+    },
+    "DU145+22Rv1": {
+      "GDSC1": 325,
+      "GDSC2": 271
+    },
+    "DU145+NCI-H660": {
+      "GDSC1": 0,
+      "GDSC2": 165
+    },
+    "22Rv1+NCI-H660": {
+      "GDSC1": 0,
+      "GDSC2": 165
+    }
+  }
+}

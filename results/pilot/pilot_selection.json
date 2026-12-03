@@ -1,0 +1,37 @@
+{
+  "rule": "most matched treated profiles in PC3 and VCAP at one LINCS concentration, 24 h, shared Phase I project; ties lowest InChIKey",
+  "panel_compounds": 154,
+  "panel_compounds_with_lincs_pert_id": 52,
+  "compounds_with_matched_pc3_vcap_24h_in_shared_project": 39,
+  "shared_phase1_projects": [
+    "CPC001",
+    "CPC002",
+    "CPC003",
+    "CPC004",
+    "CPC005",
+    "CPC006",
+    "CPC007",
+    "CPC008",
+    "CPC009",
+    "CPC010",
+    "CPC011",
+    "CPC012",
+    "CPC013",
+    "CPC014",
+    "CPC019",
+    "CPC020",
+    "ERG012",
+    "ERG014",
+    "ERG015"
+  ],
+  "selected": {
+    "inchi_key": "HBUBKKRHXORPQB-FJFJXFQQSA-N",
+    "drug_name": "Fludarabine",
+    "project": "CPC020",
+    "pert_idose": "10 \u00b5M",
+    "PC3": 10.0,
+    "VCAP": 10.0,
+    "matched_profiles": 20.0
+  },
+  "auc_columns_loaded": false
+}

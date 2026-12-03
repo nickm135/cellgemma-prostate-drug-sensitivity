@@ -1,0 +1,20 @@
+compounds 39 blocks 18 instances 495
+CPC001 PC3 wanted 6 found 5 bytes 1769472
+CPC001 VCAP wanted 6 found 5 bytes 1703936
+CPC003 PC3 wanted 5 found 5 bytes 1900544
+CPC003 VCAP wanted 2 found 2 bytes 1638400
+CPC006 PC3 wanted 102 found 85 bytes 10944512
+CPC006 VCAP wanted 85 found 85 bytes 10616832
+CPC010 PC3 wanted 1 found 1 bytes 1310720
+CPC010 VCAP wanted 2 found 2 bytes 1507328
+CPC011 PC3 wanted 11 found 11 bytes 2555904
+CPC011 VCAP wanted 14 found 14 bytes 2818048
+CPC013 PC3 wanted 27 found 27 bytes 4259840
+CPC013 VCAP wanted 24 found 24 bytes 3866624
+CPC014 PC3 wanted 85 found 85 bytes 10616832
+CPC014 VCAP wanted 84 found 84 bytes 11075584
+CPC019 PC3 wanted 6 found 5 bytes 1769472
+CPC019 VCAP wanted 5 found 5 bytes 2031616
+CPC020 PC3 wanted 15 found 15 bytes 3014656
+CPC020 VCAP wanted 15 found 15 bytes 2949120
+compounds with measured feature: 39 total bytes fetched: 76349440

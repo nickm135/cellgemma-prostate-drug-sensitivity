@@ -1,0 +1,1513 @@
+{
+  "generated_utc": "2026-12-02T07:25:44Z",
+  "drugs_searched": {
+    "PROJECT.md section 7": [
+      "abiraterone",
+      "enzalutamide",
+      "docetaxel",
+      "cabazitaxel",
+      "olaparib"
+    ],
+    "Tahoe prostate drugs (section 6)": [
+      "goserelin",
+      "flutamide",
+      "bicalutamide"
+    ]
+  },
+  "manifests": {
+    "phase1_GSE92742": {
+      "phase": "phase1_GSE92742",
+      "files": {
+        "cell_info": {
+          "file": "GSE92742_Broad_LINCS_cell_info.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_cell_info.txt.gz",
+          "retrieved_utc": "2026-12-02T07:19:47Z",
+          "bytes": 2528,
+          "sha512": "75b5d4cf9b6f3955bfe888ce22ae85134dd9fd053111c0f0d7b02298640269454267b0bdfcb2dc9ab562e0281b332703eb1d94337e57355945ccc3505b609b4a",
+          "verified": "match"
+        },
+        "pert_info": {
+          "file": "GSE92742_Broad_LINCS_pert_info.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_pert_info.txt.gz",
+          "retrieved_utc": "2026-12-02T07:19:48Z",
+          "bytes": 1138509,
+          "sha512": "cdba99a4a6204ecdd26adb2338a418e60ac3da9e18d6d75214dea87c3cf06e951f9356e876f581dd7d6081014a428a11b6ad93b68486954cddbae5e29177530b",
+          "verified": "match"
+        },
+        "sig_info": {
+          "file": "GSE92742_Broad_LINCS_sig_info.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_sig_info.txt.gz",
+          "retrieved_utc": "2026-12-02T07:19:48Z",
+          "bytes": 11124404,
+          "sha512": "3e334edd319b4abc6f879bec125ad78f869f73f0a222279269b54aac04f81877ed6d2cdcd034adf5efdf378329349242bdcd636113ab78617473dbfae43261c6",
+          "verified": "match"
+        },
+        "sums": {
+          "file": "GSE92742_SHA512SUMS.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_SHA512SUMS.txt.gz",
+          "retrieved_utc": "2026-12-02T07:19:48Z",
+          "bytes": 1429,
+          "sha512": "658982ac91c22d4e03f3c3838c4d72b80c82b3eb4d72203a1c202887c33aa70b18d1dc00a30a52c6afbe662e2bc3e8e53f07a8b2863299949bb55ebc82bed962",
+          "verified": "n/a (is the checksum file)"
+        },
+        "readme": {
+          "file": "GSE92742_Broad_LINCS_README.pdf",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_README.pdf",
+          "retrieved_utc": "2026-12-02T07:19:48Z",
+          "bytes": 26382,
+          "sha512": "a2b192331fcd862b7eb59ee6742ade3c97979deffc7df086406656c6da5def758249c312bc6c6fc1a03833a992f4a39fee111d341cba2b63f18c184cfd5f33d5",
+          "verified": "not listed in SHA512SUMS"
+        }
+      }
+    },
+    "phase2_GSE70138": {
+      "phase": "phase2_GSE70138",
+      "files": {
+        "cell_info": {
+          "file": "GSE70138_Broad_LINCS_cell_info_2017-04-28.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_Broad_LINCS_cell_info_2017-04-28.txt.gz",
+          "retrieved_utc": "2026-12-02T07:19:56Z",
+          "bytes": 2528,
+          "sha512": "75b5d4cf9b6f3955bfe888ce22ae85134dd9fd053111c0f0d7b02298640269454267b0bdfcb2dc9ab562e0281b332703eb1d94337e57355945ccc3505b609b4a",
+          "verified": "match"
+        },
+        "pert_info": {
+          "file": "GSE70138_Broad_LINCS_pert_info_2017-03-06.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_Broad_LINCS_pert_info_2017-03-06.txt.gz",
+          "retrieved_utc": "2026-12-02T07:19:56Z",
+          "bytes": 82376,
+          "sha512": "b0df8aaa5653c581bd69a3dddd6eaa64e6296a70f40f50b1b80a2854abbee17a9d66e874dc00657c045be738df521f2e673115c1aae9f5972e820e88f0032ddc",
+          "verified": "match"
+        },
+        "sig_info": {
+          "file": "GSE70138_Broad_LINCS_sig_info_2017-03-06.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_Broad_LINCS_sig_info_2017-03-06.txt.gz",
+          "retrieved_utc": "2026-12-02T07:19:56Z",
+          "bytes": 1943865,
+          "sha512": "8d16dfc3a8fdfba572797f2519f9bc96b687c3666c78d386b53fc997164dd2a8ab5953c0b323795ec7f62de5de4ddbd0285e79f8be48487156479dc8ee0128c9",
+          "verified": "match"
+        },
+        "sums": {
+          "file": "GSE70138_SHA512SUMS.txt.gz",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_SHA512SUMS.txt.gz",
+          "retrieved_utc": "2026-12-02T07:19:56Z",
+          "bytes": 1071,
+          "sha512": "77ef120b924c790088111511bdbdfcbfefc4083fbfbb2f59996bf5fb5343e1a5982c3624aad3d6874edc3f8a85851e020cabfade5e2d6898c7fa6dbb30d151e4",
+          "verified": "n/a (is the checksum file)"
+        },
+        "readme": {
+          "file": "GSE70138_Broad_LINCS_README.pdf",
+          "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_Broad_LINCS_README.pdf",
+          "retrieved_utc": "2026-12-02T07:19:57Z",
+          "bytes": 26382,
+          "sha512": "a2b192331fcd862b7eb59ee6742ade3c97979deffc7df086406656c6da5def758249c312bc6c6fc1a03833a992f4a39fee111d341cba2b63f18c184cfd5f33d5",
+          "verified": "not listed in SHA512SUMS"
+        }
+      }
+    }
+  },
+  "combined_across_phases": {
+    "per_line_unique_compounds_union_of_phases": {
+      "LNCAP": 59,
+      "PC3": 12099,
+      "VCAP": 15852
+    },
+    "per_line_compound_signatures_sum_of_phases": {
+      "LNCAP": 707,
+      "PC3": 35154,
+      "VCAP": 34753
+    },
+    "unique_compounds_any_prostate_line_union_of_phases": 19622
+  },
+  "phases": {
+    "phase1_GSE92742": {
+      "phase": "phase1_GSE92742",
+      "tables": {
+        "cell_info_rows": 98,
+        "pert_info_rows": 51383,
+        "sig_info_rows": 473647,
+        "cell_info_columns": [
+          "cell_id",
+          "cell_type",
+          "base_cell_id",
+          "precursor_cell_id",
+          "modification",
+          "sample_type",
+          "primary_site",
+          "subtype",
+          "original_growth_pattern",
+          "provider_catalog_id",
+          "original_source_vendor",
+          "donor_age",
+          "donor_sex",
+          "donor_ethnicity"
+        ],
+        "sig_info_columns": [
+          "sig_id",
+          "pert_id",
+          "pert_iname",
+          "pert_type",
+          "cell_id",
+          "pert_dose",
+          "pert_dose_unit",
+          "pert_idose",
+          "pert_time",
+          "pert_time_unit",
+          "pert_itime",
+          "distil_id"
+        ],
+        "pert_info_columns": [
+          "pert_id",
+          "pert_iname",
+          "pert_type",
+          "is_touchstone",
+          "inchi_key_prefix",
+          "inchi_key",
+          "canonical_smiles",
+          "pubchem_cid"
+        ]
+      },
+      "totals": {
+        "n_cell_lines": 98,
+        "n_compound_signatures_all_lines": 205034,
+        "n_unique_compounds_all_lines_by_pert_id": 20413,
+        "sig_info_pert_type_counts": {
+          "trt_cp": 205034,
+          "trt_sh": 154993,
+          "trt_sh.cgs": 36720,
+          "trt_sh.css": 24368,
+          "trt_oe": 22205,
+          "ctl_vehicle": 14423,
+          "trt_lig": 8256,
+          "ctl_vector": 6826,
+          "ctl_untrt": 588,
+          "ctl_vector.cns": 137,
+          "ctl_vehicle.cns": 61,
+          "ctl_untrt.cns": 30,
+          "trt_oe.mut": 6
+        },
+        "primary_site_counts": {
+          "large intestine": 17,
+          "lung": 13,
+          "breast": 9,
+          "haematopoietic and lymphoid tissue": 8,
+          "kidney": 6,
+          "ovary": 6,
+          "skin": 6,
+          "prostate": 5,
+          "-666": 4,
+          "bone": 4,
+          "central nervous system": 3,
+          "endometrium": 3,
+          "muscle": 3,
+          "liver": 3,
+          "adipose": 2,
+          "pancreas": 2,
+          "stomach": 1,
+          "vascular system": 1,
+          "blood": 1,
+          "autonomic ganglia": 1
+        }
+      },
+      "prostate_by_primary_site": {
+        "n": 5,
+        "cell_ids": [
+          "LNCAP",
+          "PC3",
+          "PC3.101",
+          "PC3.311",
+          "VCAP"
+        ],
+        "rows": [
+          {
+            "cell_id": "LNCAP",
+            "cell_type": "cell line",
+            "base_cell_id": "LNCAP",
+            "precursor_cell_id": "-666",
+            "modification": "-666",
+            "sample_type": "tumor",
+            "primary_site": "prostate",
+            "subtype": "carcinoma| prostate",
+            "original_growth_pattern": "adherent",
+            "provider_catalog_id": "-666",
+            "original_source_vendor": "DSMZ",
+            "donor_age": "50",
+            "donor_sex": "M",
+            "donor_ethnicity": "-666"
+          },
+          {
+            "cell_id": "PC3",
+            "cell_type": "cell line",
+            "base_cell_id": "PC3",
+            "precursor_cell_id": "-666",
+            "modification": "-666",
+            "sample_type": "tumor",
+            "primary_site": "prostate",
+            "subtype": "adenocarcinoma",
+            "original_growth_pattern": "mix",
+            "provider_catalog_id": "CRL-1435",
+            "original_source_vendor": "ATCC",
+            "donor_age": "62",
+            "donor_sex": "M",
+            "donor_ethnicity": "Caucasian"
+          },
+          {
+            "cell_id": "PC3.101",
+            "cell_type": "cell line",
+            "base_cell_id": "PC3",
+            "precursor_cell_id": "PC3",
+            "modification": "genetically modified to stably express Cas9 protein",
+            "sample_type": "tumor",
+            "primary_site": "prostate",
+            "subtype": "adenocarcinoma",
+            "original_growth_pattern": "mix",
+            "provider_catalog_id": "CRL-1435",
+            "original_source_vendor": "ATCC",
+            "donor_age": "62",
+            "donor_sex": "M",
+            "donor_ethnicity": "Caucasian"
+          },
+          {
+            "cell_id": "PC3.311",
+            "cell_type": "cell line",
+            "base_cell_id": "PC3",
+            "precursor_cell_id": "PC3",
+            "modification": "genetically modified to stably express Cas9 protein",
+            "sample_type": "tumor",
+            "primary_site": "prostate",
+            "subtype": "adenocarcinoma",
+            "original_growth_pattern": "mix",
+            "provider_catalog_id": "CRL-1435",
+            "original_source_vendor": "ATCC",
+            "donor_age": "62",
+            "donor_sex": "M",
+            "donor_ethnicity": "Caucasian"
+          },
+          {
+            "cell_id": "VCAP",
+            "cell_type": "cell line",
+            "base_cell_id": "VCAP",
+            "precursor_cell_id": "-666",
+            "modification": "-666",
+            "sample_type": "tumor",
+            "primary_site": "prostate",
+            "subtype": "carcinoma",
+            "original_growth_pattern": "adherent",
+            "provider_catalog_id": "-666",
+            "original_source_vendor": "ATCC",
+            "donor_age": "-666",
+            "donor_sex": "M",
+            "donor_ethnicity": "-666"
+          }
+        ]
+      },
+      "lines_of_interest": [
+        {
+          "label": "LNCaP",
+          "cell_id": "LNCAP",
+          "primary_site": "prostate",
+          "found": true
+        },
+        {
+          "label": "VCaP",
+          "cell_id": "VCAP",
+          "primary_site": "prostate",
+          "found": true
+        },
+        {
+          "label": "C4-2",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        },
+        {
+          "label": "22Rv1",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        },
+        {
+          "label": "PC3",
+          "cell_id": "PC3",
+          "primary_site": "prostate",
+          "found": true
+        },
+        {
+          "label": "PC3",
+          "cell_id": "PC3.101",
+          "primary_site": "prostate",
+          "found": true
+        },
+        {
+          "label": "PC3",
+          "cell_id": "PC3.311",
+          "primary_site": "prostate",
+          "found": true
+        },
+        {
+          "label": "DU145",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        },
+        {
+          "label": "NCI-H660",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        },
+        {
+          "label": "LAPC4",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        },
+        {
+          "label": "MDA-PCa-2b",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        }
+      ],
+      "name_match_not_prostate_site": [],
+      "prostate_site_not_in_name_list": [],
+      "per_line_summary": [
+        {
+          "cell_id": "LNCAP",
+          "n_signatures_all_types": 0,
+          "n_compound_signatures": 0,
+          "n_unique_compounds_by_pert_id": 0,
+          "n_unique_compounds_by_pert_iname": 0,
+          "n_signatures_by_pert_type": {}
+        },
+        {
+          "cell_id": "PC3",
+          "n_signatures_all_types": 58945,
+          "n_compound_signatures": 23123,
+          "n_unique_compounds_by_pert_id": 11150,
+          "n_unique_compounds_by_pert_iname": 10661,
+          "n_signatures_by_pert_type": {
+            "trt_cp": 23123,
+            "trt_sh": 21190,
+            "trt_sh.cgs": 5166,
+            "trt_oe": 3197,
+            "trt_sh.css": 2763,
+            "ctl_vehicle": 1827,
+            "ctl_vector": 987,
+            "trt_lig": 592,
+            "ctl_untrt": 78,
+            "ctl_vector.cns": 18,
+            "ctl_untrt.cns": 2,
+            "ctl_vehicle.cns": 2
+          }
+        },
+        {
+          "cell_id": "PC3.101",
+          "n_signatures_all_types": 0,
+          "n_compound_signatures": 0,
+          "n_unique_compounds_by_pert_id": 0,
+          "n_unique_compounds_by_pert_iname": 0,
+          "n_signatures_by_pert_type": {}
+        },
+        {
+          "cell_id": "PC3.311",
+          "n_signatures_all_types": 0,
+          "n_compound_signatures": 0,
+          "n_unique_compounds_by_pert_id": 0,
+          "n_unique_compounds_by_pert_iname": 0,
+          "n_signatures_by_pert_type": {}
+        },
+        {
+          "cell_id": "VCAP",
+          "n_signatures_all_types": 68553,
+          "n_compound_signatures": 34753,
+          "n_unique_compounds_by_pert_id": 15852,
+          "n_unique_compounds_by_pert_iname": 15542,
+          "n_signatures_by_pert_type": {
+            "trt_cp": 34753,
+            "trt_sh": 20804,
+            "trt_sh.cgs": 3641,
+            "trt_sh.css": 3196,
+            "ctl_vehicle": 2440,
+            "trt_oe": 1800,
+            "ctl_vector": 927,
+            "trt_lig": 886,
+            "ctl_untrt": 79,
+            "ctl_vector.cns": 20,
+            "ctl_untrt.cns": 5,
+            "ctl_vehicle.cns": 2
+          }
+        }
+      ],
+      "n_compound_signatures_in_prostate_lines": 57876,
+      "n_unique_compounds_any_prostate_line_by_pert_id": 18675,
+      "drug_coverage": [
+        {
+          "drug": "abiraterone",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K55301415",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "abiraterone",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K55301415",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 2
+        },
+        {
+          "drug": "abiraterone",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K55301415",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "abiraterone",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K55301415",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "abiraterone",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K55301415",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 2
+        },
+        {
+          "drug": "abiraterone",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K55301415",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 11
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 2
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 8
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 65
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K30618791|BRD-K42125900|BRD-K63265447",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K30618791|BRD-K42125900|BRD-K63265447",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 6
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K30618791|BRD-K42125900|BRD-K63265447",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K30618791|BRD-K42125900|BRD-K63265447",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K30618791|BRD-K42125900|BRD-K63265447",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 4
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K30618791|BRD-K42125900|BRD-K63265447",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 32
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "PC3",
+          "n_signatures": 0
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "VCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "<any line>",
+          "n_signatures": 0
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 2
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 74
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 179
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A62434282",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A62434282",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 2
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A62434282",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A62434282",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A62434282",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 2
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A62434282",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 13
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 23
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 4
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 139
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 6
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 10
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 40
+        }
+      ]
+    },
+    "phase2_GSE70138": {
+      "phase": "phase2_GSE70138",
+      "tables": {
+        "cell_info_rows": 98,
+        "pert_info_rows": 2170,
+        "sig_info_rows": 118050,
+        "cell_info_columns": [
+          "cell_id",
+          "cell_type",
+          "base_cell_id",
+          "precursor_cell_id",
+          "modification",
+          "sample_type",
+          "primary_site",
+          "subtype",
+          "original_growth_pattern",
+          "provider_catalog_id",
+          "original_source_vendor",
+          "donor_age",
+          "donor_sex",
+          "donor_ethnicity"
+        ],
+        "sig_info_columns": [
+          "sig_id",
+          "pert_id",
+          "pert_iname",
+          "pert_type",
+          "cell_id",
+          "pert_idose",
+          "pert_itime",
+          "distil_id"
+        ],
+        "pert_info_columns": [
+          "pert_id",
+          "canonical_smiles",
+          "inchi_key",
+          "pert_iname",
+          "pert_type"
+        ]
+      },
+      "totals": {
+        "n_cell_lines": 98,
+        "n_compound_signatures_all_lines": 107404,
+        "n_unique_compounds_all_lines_by_pert_id": 1796,
+        "sig_info_pert_type_counts": {
+          "trt_cp": 107404,
+          "ctl_vehicle": 6467,
+          "trt_xpr": 3882,
+          "ctl_vector": 209,
+          "ctl_untrt": 88
+        },
+        "primary_site_counts": {
+          "large intestine": 17,
+          "lung": 13,
+          "breast": 9,
+          "haematopoietic and lymphoid tissue": 8,
+          "kidney": 6,
+          "ovary": 6,
+          "skin": 6,
+          "prostate": 5,
+          "-666": 4,
+          "bone": 4,
+          "central nervous system": 3,
+          "endometrium": 3,
+          "muscle": 3,
+          "liver": 3,
+          "adipose": 2,
+          "pancreas": 2,
+          "stomach": 1,
+          "vascular system": 1,
+          "blood": 1,
+          "autonomic ganglia": 1
+        }
+      },
+      "prostate_by_primary_site": {
+        "n": 5,
+        "cell_ids": [
+          "LNCAP",
+          "PC3",
+          "PC3.101",
+          "PC3.311",
+          "VCAP"
+        ],
+        "rows": [
+          {
+            "cell_id": "LNCAP",
+            "cell_type": "cell line",
+            "base_cell_id": "LNCAP",
+            "precursor_cell_id": "-666",
+            "modification": "-666",
+            "sample_type": "tumor",
+            "primary_site": "prostate",
+            "subtype": "carcinoma| prostate",
+            "original_growth_pattern": "adherent",
+            "provider_catalog_id": "-666",
+            "original_source_vendor": "DSMZ",
+            "donor_age": "50",
+            "donor_sex": "M",
+            "donor_ethnicity": "-666"
+          },
+          {
+            "cell_id": "PC3",
+            "cell_type": "cell line",
+            "base_cell_id": "PC3",
+            "precursor_cell_id": "-666",
+            "modification": "-666",
+            "sample_type": "tumor",
+            "primary_site": "prostate",
+            "subtype": "adenocarcinoma",
+            "original_growth_pattern": "mix",
+            "provider_catalog_id": "CRL-1435",
+            "original_source_vendor": "ATCC",
+            "donor_age": "62",
+            "donor_sex": "M",
+            "donor_ethnicity": "Caucasian"
+          },
+          {
+            "cell_id": "PC3.101",
+            "cell_type": "cell line",
+            "base_cell_id": "PC3",
+            "precursor_cell_id": "PC3",
+            "modification": "genetically modified to stably express Cas9 protein",
+            "sample_type": "tumor",
+            "primary_site": "prostate",
+            "subtype": "adenocarcinoma",
+            "original_growth_pattern": "mix",
+            "provider_catalog_id": "CRL-1435",
+            "original_source_vendor": "ATCC",
+            "donor_age": "62",
+            "donor_sex": "M",
+            "donor_ethnicity": "Caucasian"
+          },
+          {
+            "cell_id": "PC3.311",
+            "cell_type": "cell line",
+            "base_cell_id": "PC3",
+            "precursor_cell_id": "PC3",
+            "modification": "genetically modified to stably express Cas9 protein",
+            "sample_type": "tumor",
+            "primary_site": "prostate",
+            "subtype": "adenocarcinoma",
+            "original_growth_pattern": "mix",
+            "provider_catalog_id": "CRL-1435",
+            "original_source_vendor": "ATCC",
+            "donor_age": "62",
+            "donor_sex": "M",
+            "donor_ethnicity": "Caucasian"
+          },
+          {
+            "cell_id": "VCAP",
+            "cell_type": "cell line",
+            "base_cell_id": "VCAP",
+            "precursor_cell_id": "-666",
+            "modification": "-666",
+            "sample_type": "tumor",
+            "primary_site": "prostate",
+            "subtype": "carcinoma",
+            "original_growth_pattern": "adherent",
+            "provider_catalog_id": "-666",
+            "original_source_vendor": "ATCC",
+            "donor_age": "-666",
+            "donor_sex": "M",
+            "donor_ethnicity": "-666"
+          }
+        ]
+      },
+      "lines_of_interest": [
+        {
+          "label": "LNCaP",
+          "cell_id": "LNCAP",
+          "primary_site": "prostate",
+          "found": true
+        },
+        {
+          "label": "VCaP",
+          "cell_id": "VCAP",
+          "primary_site": "prostate",
+          "found": true
+        },
+        {
+          "label": "C4-2",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        },
+        {
+          "label": "22Rv1",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        },
+        {
+          "label": "PC3",
+          "cell_id": "PC3",
+          "primary_site": "prostate",
+          "found": true
+        },
+        {
+          "label": "PC3",
+          "cell_id": "PC3.101",
+          "primary_site": "prostate",
+          "found": true
+        },
+        {
+          "label": "PC3",
+          "cell_id": "PC3.311",
+          "primary_site": "prostate",
+          "found": true
+        },
+        {
+          "label": "DU145",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        },
+        {
+          "label": "NCI-H660",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        },
+        {
+          "label": "LAPC4",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        },
+        {
+          "label": "MDA-PCa-2b",
+          "cell_id": "",
+          "primary_site": "",
+          "found": false
+        }
+      ],
+      "name_match_not_prostate_site": [],
+      "prostate_site_not_in_name_list": [],
+      "per_line_summary": [
+        {
+          "cell_id": "LNCAP",
+          "n_signatures_all_types": 759,
+          "n_compound_signatures": 707,
+          "n_unique_compounds_by_pert_id": 59,
+          "n_unique_compounds_by_pert_iname": 59,
+          "n_signatures_by_pert_type": {
+            "trt_cp": 707,
+            "ctl_vehicle": 52
+          }
+        },
+        {
+          "cell_id": "PC3",
+          "n_signatures_all_types": 12719,
+          "n_compound_signatures": 12031,
+          "n_unique_compounds_by_pert_id": 1785,
+          "n_unique_compounds_by_pert_iname": 1760,
+          "n_signatures_by_pert_type": {
+            "trt_cp": 12031,
+            "ctl_vehicle": 688
+          }
+        },
+        {
+          "cell_id": "PC3.101",
+          "n_signatures_all_types": 380,
+          "n_compound_signatures": 0,
+          "n_unique_compounds_by_pert_id": 0,
+          "n_unique_compounds_by_pert_iname": 0,
+          "n_signatures_by_pert_type": {
+            "trt_xpr": 353,
+            "ctl_vector": 19,
+            "ctl_untrt": 8
+          }
+        },
+        {
+          "cell_id": "PC3.311",
+          "n_signatures_all_types": 380,
+          "n_compound_signatures": 0,
+          "n_unique_compounds_by_pert_id": 0,
+          "n_unique_compounds_by_pert_iname": 0,
+          "n_signatures_by_pert_type": {
+            "trt_xpr": 353,
+            "ctl_vector": 19,
+            "ctl_untrt": 8
+          }
+        },
+        {
+          "cell_id": "VCAP",
+          "n_signatures_all_types": 0,
+          "n_compound_signatures": 0,
+          "n_unique_compounds_by_pert_id": 0,
+          "n_unique_compounds_by_pert_iname": 0,
+          "n_signatures_by_pert_type": {}
+        }
+      ],
+      "n_compound_signatures_in_prostate_lines": 12738,
+      "n_unique_compounds_any_prostate_line_by_pert_id": 1785,
+      "drug_coverage": [
+        {
+          "drug": "abiraterone",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "abiraterone",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "PC3",
+          "n_signatures": 0
+        },
+        {
+          "drug": "abiraterone",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "abiraterone",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "abiraterone",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "VCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "abiraterone",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "<any line>",
+          "n_signatures": 0
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 6
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "enzalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K56851771",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 42
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A05821830",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A05821830",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 6
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A05821830",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A05821830",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A05821830",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "docetaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A05821830",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 42
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K06858286",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K06858286",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 6
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K06858286",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K06858286",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K06858286",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "cabazitaxel",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K06858286",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 42
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 21
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "olaparib",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K02113016",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 284
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "PC3",
+          "n_signatures": 0
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "VCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "goserelin",
+          "in_pert_info": false,
+          "pert_ids": "",
+          "match_method": "",
+          "cell_id": "<any line>",
+          "n_signatures": 0
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 6
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "flutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-K28307902",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 42
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "LNCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "PC3",
+          "n_signatures": 6
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.101",
+          "n_signatures": 0
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "PC3.311",
+          "n_signatures": 0
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "VCAP",
+          "n_signatures": 0
+        },
+        {
+          "drug": "bicalutamide",
+          "in_pert_info": true,
+          "pert_ids": "BRD-A29485665",
+          "match_method": "pert_iname",
+          "cell_id": "<any line>",
+          "n_signatures": 42
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "csv_columns_equal_decoder_gene_order": true,
+  "csv_rows_checked": 2360,
+  "csv_vs_checkpoint_max_relative_difference": 4.992911577143992e-09,
+  "feature_manual_vs_frozen_read_features_max_abs_diff": 8.418579167113247e-09,
+  "feature_row_order_equals_panel_order": true,
+  "swapped_lines_feature_equals_minus_feature(max abs of sum)": 0.0,
+  "target": {
+    "definition": "auc_PC-3 - auc_VCaP; negative = PC3 more sensitive (lower AUC)",
+    "n_pc3_more_sensitive": 49,
+    "n_vcap_more_sensitive": 105,
+    "n_zero": 0,
+    "equals_auc_difference_column_of_frozen_baseline_file": true
+  },
+  "planted_signal_check": {
+    "accuracy_planted": 0.9935064935064936,
+    "accuracy_planted_rows_shuffled": 0.6818181818181818,
+    "accuracy_line_baseline": 0.6818181818181818,
+    "note": "a signal planted from the true outcome sign must be recovered; the same rows shuffled must fall to the baseline range"
+  }
+}

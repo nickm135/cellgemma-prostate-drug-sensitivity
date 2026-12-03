@@ -1,0 +1,12 @@
+label,cell_id,primary_site,found
+LNCaP,LNCAP,prostate,True
+VCaP,VCAP,prostate,True
+C4-2,,,False
+22Rv1,,,False
+PC3,PC3,prostate,True
+PC3,PC3.101,prostate,True
+PC3,PC3.311,prostate,True
+DU145,,,False
+NCI-H660,,,False
+LAPC4,,,False
+MDA-PCa-2b,,,False

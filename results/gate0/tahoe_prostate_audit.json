@@ -1,0 +1,51 @@
+{
+  "retrieved_utc": "2026-12-02T07:19:43Z",
+  "rows_audited": 1000,
+  "rows_reported_by_api": 1000,
+  "all_rows_audited": true,
+  "columns": [
+    "Cell_ID_Cellosaur",
+    "Cell_ID_DepMap",
+    "Driver_GeneType_DM",
+    "Driver_Gene_Symbol",
+    "Driver_Mech_InferDM",
+    "Driver_ProtEffect_or_CdnaEffect",
+    "Driver_VarType",
+    "Driver_VarZyg",
+    "Organ",
+    "cell_name"
+  ],
+  "organ_column": "Organ",
+  "organ_counts": {
+    "Bowel": 426,
+    "Lung": 200,
+    "Esophagus/Stomach": 63,
+    "Pancreas": 55,
+    "Skin": 54,
+    "Uterus": 54,
+    "Breast": 49,
+    "Ovary/Fallopian Tube": 24,
+    "Cervix": 21,
+    "CNS/Brain": 18,
+    "Liver": 14,
+    "Bladder/Urinary Tract": 9,
+    "Vulva/Vagina": 6,
+    "Kidney": 6,
+    "Peripheral Nervous System": 1
+  },
+  "prostate_names_searched": [
+    "LNCAP",
+    "PC3",
+    "DU145",
+    "VCAP",
+    "22RV1",
+    "C42",
+    "C42B",
+    "NCIH660",
+    "LAPC4",
+    "MDAPCA2B"
+  ],
+  "rows_matching_prostate_cell_line_name": [],
+  "rows_with_prostate_organ_or_text": [],
+  "prostate_cell_lines_in_tahoe": false
+}

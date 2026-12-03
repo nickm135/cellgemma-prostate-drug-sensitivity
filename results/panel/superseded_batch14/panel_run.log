@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/665 [00:00<?, ?it/s]Loading weights:  74%|███████▎  | 490/665 [00:00<00:00, 4898.87it/s]Loading weights: 100%|██████████| 665/665 [00:00<00:00, 4703.05it/s]
+[1/154] I-BET-762 batch 1: 14 samples, max 2227 tokens, 154s
+[2/154] Erlotinib batch 1: 14 samples, max 8192 tokens, 563s
+[3/154] alpha-lipoic acid batch 1: 14 samples, max 3151 tokens, 215s
+[4/154] PCI-34051 batch 1: 14 samples, max 7681 tokens, 527s
+[5/154] Uprosertib batch 1: 14 samples, max 6113 tokens, 420s

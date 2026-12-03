@@ -1,0 +1,743 @@
+cell_id,compound_name,n_rows
+A375,AT9283,2
+A375,AZ-23,1
+A375,AZD-3514,2
+A375,Apicidin,2
+A375,Apilimod,2
+A375,BI 2536,2
+A375,BMS-536924,2
+A375,BRD-K76674262,2
+A375,Bardoxolone,2
+A375,Bisindolylmaleimide II,2
+A375,Bortezomib,2
+A375,Brefeldin A,3
+A375,CGP-60474,2
+A375,CLT-MCD-037,2
+A375,CLT-MCD-046,2
+A375,CPI-203,2
+A375,Calcitriol,2
+A375,Chaetocin,2
+A375,Crizotinib,2
+A375,DMSO,20
+A375,Dabrafenib,2
+A375,Decitabine,2
+A375,Dexamethasone,2
+A375,Dorsomorphin,2
+A375,Doxorubicin,4
+A375,ERK5-IN-1,1
+A375,EX-527,2
+A375,Etomoxir,2
+A375,Forskolin,2
+A375,GW-843682X,2
+A375,Geldanamycin,2
+A375,I-BET151,4
+A375,I-BET 762,4
+A375,JNK-9L (JNK Inhibitor),2
+A375,KI-8751,2
+A375,LY2090314,2
+A375,LY-294002,2
+A375,MK-2461,2
+A375,NFkB Activation Inhibitor II,2
+A375,NVP-AUY922,2
+A375,Neratinib,2
+A375,Niclosamide,2
+A375,PF-3758309,2
+A375,PHA-793887,2
+A375,Penfluridol,2
+A375,Pevonedistat,7
+A375,Phorbol-12-myristate-13-acetate,2
+A375,Pifithrin-mu,2
+A375,Pomalidomide,4
+A375,Purmorphamine,2
+A375,QS-11,2
+A375,RGFP966,2
+A375,Rapamycin,1
+A375,Resveratrol,2
+A375,Rucaparib,2
+A375,SC26196,2
+A375,SSR 69071,2
+A375,Sapanisertib,2
+A375,Selumetinib,2
+A375,Serdemetan,2
+A375,Sildenafil,2
+A375,Sorafenib,4
+A375,Spebrutinib,2
+A375,Sunitinib,1
+A375,Sunitinib Malate,1
+A375,T3364366,2
+A375,TG-101348,2
+A375,TWS-119,2
+A375,Temsirolimus,1
+A375,Thapsigargin,2
+A375,Tozasertib,2
+A375,UNC-0638,2
+A375,VX-11e,2
+A375,Veliparib,2
+A375,Withaferin A,2
+A375,Wortmannin,2
+A375,XMD8-92,1
+A375,YM-155,2
+A375,angiogenesis-inhibitor,2
+A375,belinostat,2
+A375,camptothecin,2
+A375,digoxin,2
+A375,ibudilast,2
+A375,navitoclax,2
+A375,panobinostat,2
+A375,ruxolitinib,2
+A549,AT9283,2
+A549,AZ-23,1
+A549,AZD-3514,2
+A549,Apicidin,2
+A549,Apilimod,2
+A549,BI 2536,2
+A549,BMS-536924,2
+A549,BRD-K76674262,2
+A549,Bardoxolone,2
+A549,Bisindolylmaleimide II,2
+A549,Bortezomib,2
+A549,Brefeldin A,4
+A549,CGP-60474,2
+A549,CLT-MCD-037,2
+A549,CLT-MCD-046,2
+A549,CPI-203,2
+A549,Calcitriol,2
+A549,Chaetocin,2
+A549,Crizotinib,2
+A549,DMSO,20
+A549,Dabrafenib,2
+A549,Decitabine,2
+A549,Dexamethasone,2
+A549,Dorsomorphin,2
+A549,Doxorubicin,4
+A549,ERK5-IN-1,1
+A549,EX-527,2
+A549,Etomoxir,2
+A549,Forskolin,2
+A549,GW-843682X,2
+A549,Geldanamycin,2
+A549,I-BET151,4
+A549,I-BET 762,4
+A549,JNK-9L (JNK Inhibitor),2
+A549,KI-8751,2
+A549,LY2090314,2
+A549,LY-294002,2
+A549,MK-2461,2
+A549,NFkB Activation Inhibitor II,2
+A549,NVP-AUY922,2
+A549,Neratinib,2
+A549,Niclosamide,2
+A549,PF-3758309,2
+A549,PHA-793887,2
+A549,Penfluridol,2
+A549,Pevonedistat,7
+A549,Phorbol-12-myristate-13-acetate,2
+A549,Pifithrin-mu,2
+A549,Pomalidomide,4
+A549,Purmorphamine,2
+A549,QS-11,2
+A549,RGFP966,2
+A549,Rapamycin,1
+A549,Resveratrol,2
+A549,Rucaparib,2
+A549,SC26196,2
+A549,SSR 69071,2
+A549,Sapanisertib,2
+A549,Selumetinib,2
+A549,Serdemetan,2
+A549,Sildenafil,2
+A549,Sorafenib,4
+A549,Spebrutinib,2
+A549,Sunitinib,1
+A549,Sunitinib Malate,1
+A549,T3364366,2
+A549,TG-101348,2
+A549,TWS-119,2
+A549,Temsirolimus,1
+A549,Thapsigargin,2
+A549,Tozasertib,2
+A549,UNC-0638,2
+A549,VX-11e,2
+A549,Veliparib,2
+A549,Withaferin A,2
+A549,Wortmannin,2
+A549,XMD8-92,1
+A549,YM-155,2
+A549,angiogenesis-inhibitor,2
+A549,belinostat,2
+A549,camptothecin,2
+A549,digoxin,2
+A549,ibudilast,2
+A549,navitoclax,2
+A549,panobinostat,2
+A549,ruxolitinib,2
+CD8+,AT9283,2
+CD8+,Apicidin,2
+CD8+,BI 2536,2
+CD8+,BMS-536924,2
+CD8+,BRD-K76674262,2
+CD8+,Bisindolylmaleimide II,2
+CD8+,Bortezomib,2
+CD8+,Brefeldin A,2
+CD8+,CGP-60474,2
+CD8+,CYT-387,2
+CD8+,Calcitriol,2
+CD8+,Chaetocin,2
+CD8+,Crizotinib,2
+CD8+,DMSO,14
+CD8+,Dabrafenib,2
+CD8+,Decitabine,2
+CD8+,Deforolimus,2
+CD8+,Dexamethasone,2
+CD8+,Dorsomorphin,2
+CD8+,EX-527,2
+CD8+,Entospletinib,2
+CD8+,Etomoxir,2
+CD8+,Forskolin,2
+CD8+,Fostamatinib,2
+CD8+,GW-843682X,2
+CD8+,Geldanamycin,2
+CD8+,I-BET 762,2
+CD8+,JNK-9L (JNK Inhibitor),2
+CD8+,NFkB Activation Inhibitor II,2
+CD8+,NVP-AUY922,2
+CD8+,NVP-BHG 712,2
+CD8+,Neratinib,2
+CD8+,Niclosamide,2
+CD8+,PHA-793887,2
+CD8+,Penfluridol,2
+CD8+,Pevonedistat,2
+CD8+,Pomalidomide,2
+CD8+,Ponatinib,2
+CD8+,Purmorphamine,2
+CD8+,QS-11,2
+CD8+,Rebastinib,2
+CD8+,Resveratrol,2
+CD8+,Rucaparib,2
+CD8+,Sapanisertib,2
+CD8+,Selumetinib,2
+CD8+,Serdemetan,2
+CD8+,Sorafenib,4
+CD8+,TG-101348,2
+CD8+,TWS-119,2
+CD8+,Temsirolimus,2
+CD8+,Thapsigargin,2
+CD8+,Tozasertib,2
+CD8+,VX-11e,2
+CD8+,Veliparib,2
+CD8+,Withaferin A,2
+CD8+,Wortmannin,2
+CD8+,YM-155,2
+CD8+,belinostat,2
+CD8+,camptothecin,2
+CD8+,digoxin,2
+CD8+,navitoclax,2
+CD8+,panobinostat,2
+CD8+,ruxolitinib,2
+CD34+,AT9283,2
+CD34+,AZ-23,1
+CD34+,AZD-3514,2
+CD34+,Apicidin,2
+CD34+,Apilimod,2
+CD34+,BI 2536,2
+CD34+,BMS-536924,4
+CD34+,BRD-K76674262,2
+CD34+,Bardoxolone,2
+CD34+,Bisindolylmaleimide II,2
+CD34+,Bortezomib,2
+CD34+,Brefeldin A,4
+CD34+,CGP-60474,2
+CD34+,CLT-MCD-037,2
+CD34+,CLT-MCD-046,2
+CD34+,CPI-203,2
+CD34+,Calcitriol,2
+CD34+,Chaetocin,2
+CD34+,Crizotinib,2
+CD34+,DMSO,22
+CD34+,Dabrafenib,2
+CD34+,Decitabine,2
+CD34+,Dexamethasone,2
+CD34+,Dorsomorphin,2
+CD34+,Doxorubicin,4
+CD34+,ERK5-IN-1,1
+CD34+,EX-527,2
+CD34+,Etomoxir,2
+CD34+,Forskolin,2
+CD34+,GW-843682X,2
+CD34+,Geldanamycin,2
+CD34+,I-BET151,4
+CD34+,I-BET 762,4
+CD34+,JNK-9L (JNK Inhibitor),2
+CD34+,KI-8751,2
+CD34+,KU0060648,2
+CD34+,KW-2449,6
+CD34+,LY2090314,2
+CD34+,LY-294002,2
+CD34+,MK-1775,2
+CD34+,MK-2461,2
+CD34+,NFkB Activation Inhibitor II,2
+CD34+,NVP-AUY922,2
+CD34+,Neratinib,2
+CD34+,Niclosamide,2
+CD34+,PF-3758309,2
+CD34+,PHA-793887,2
+CD34+,Penfluridol,2
+CD34+,Pevonedistat,7
+CD34+,Phorbol-12-myristate-13-acetate,2
+CD34+,Pifithrin-mu,2
+CD34+,Pomalidomide,4
+CD34+,Purmorphamine,2
+CD34+,QS-11,2
+CD34+,RGFP966,2
+CD34+,Resveratrol,2
+CD34+,Rucaparib,2
+CD34+,SC26196,2
+CD34+,SSR 69071,2
+CD34+,Sapanisertib,2
+CD34+,Selumetinib,2
+CD34+,Serdemetan,2
+CD34+,Sildenafil,2
+CD34+,Sorafenib,4
+CD34+,Spebrutinib,2
+CD34+,Sunitinib,1
+CD34+,Sunitinib Malate,7
+CD34+,T3364366,2
+CD34+,TG-101348,2
+CD34+,TWS-119,2
+CD34+,Temsirolimus,2
+CD34+,Thapsigargin,2
+CD34+,Tozasertib,2
+CD34+,UNC-0638,2
+CD34+,VX-11e,2
+CD34+,Veliparib,2
+CD34+,Withaferin A,2
+CD34+,Wortmannin,2
+CD34+,XMD8-92,1
+CD34+,YM-155,2
+CD34+,angiogenesis-inhibitor,2
+CD34+,belinostat,2
+CD34+,camptothecin,2
+CD34+,digoxin,2
+CD34+,ibudilast,2
+CD34+,navitoclax,2
+CD34+,panobinostat,2
+CD34+,ruxolitinib,2
+HA1E,AT9283,2
+HA1E,AZ-23,1
+HA1E,AZD-3514,2
+HA1E,Apicidin,2
+HA1E,Apilimod,2
+HA1E,BI 2536,2
+HA1E,BMS-536924,2
+HA1E,BRD-K76674262,2
+HA1E,Bardoxolone,2
+HA1E,Bisindolylmaleimide II,2
+HA1E,Bortezomib,2
+HA1E,Brefeldin A,4
+HA1E,CGP-60474,2
+HA1E,CLT-MCD-037,2
+HA1E,CLT-MCD-046,2
+HA1E,CPI-203,2
+HA1E,Calcitriol,2
+HA1E,Chaetocin,2
+HA1E,Crizotinib,2
+HA1E,DMSO,20
+HA1E,Dabrafenib,2
+HA1E,Decitabine,2
+HA1E,Dexamethasone,2
+HA1E,Dorsomorphin,2
+HA1E,Doxorubicin,4
+HA1E,ERK5-IN-1,1
+HA1E,EX-527,2
+HA1E,Etomoxir,2
+HA1E,Forskolin,2
+HA1E,GW-843682X,2
+HA1E,Geldanamycin,2
+HA1E,I-BET151,4
+HA1E,I-BET 762,4
+HA1E,JNK-9L (JNK Inhibitor),2
+HA1E,KI-8751,2
+HA1E,LY2090314,2
+HA1E,LY-294002,2
+HA1E,MK-2461,2
+HA1E,NFkB Activation Inhibitor II,2
+HA1E,NVP-AUY922,2
+HA1E,Neratinib,2
+HA1E,Niclosamide,2
+HA1E,PF-3758309,2
+HA1E,PHA-793887,2
+HA1E,Penfluridol,2
+HA1E,Pevonedistat,7
+HA1E,Phorbol-12-myristate-13-acetate,2
+HA1E,Pifithrin-mu,2
+HA1E,Pomalidomide,4
+HA1E,Purmorphamine,2
+HA1E,QS-11,2
+HA1E,RGFP966,2
+HA1E,Resveratrol,2
+HA1E,Rucaparib,2
+HA1E,SC26196,2
+HA1E,SSR 69071,2
+HA1E,Sapanisertib,2
+HA1E,Selumetinib,2
+HA1E,Serdemetan,2
+HA1E,Sildenafil,2
+HA1E,Sorafenib,4
+HA1E,Spebrutinib,2
+HA1E,Sunitinib,1
+HA1E,Sunitinib Malate,1
+HA1E,T3364366,2
+HA1E,TG-101348,2
+HA1E,TWS-119,2
+HA1E,Temsirolimus,1
+HA1E,Thapsigargin,2
+HA1E,Tozasertib,2
+HA1E,UNC-0638,2
+HA1E,VX-11e,2
+HA1E,Veliparib,2
+HA1E,Withaferin A,2
+HA1E,Wortmannin,2
+HA1E,XMD8-92,1
+HA1E,YM-155,2
+HA1E,angiogenesis-inhibitor,2
+HA1E,belinostat,2
+HA1E,camptothecin,2
+HA1E,digoxin,2
+HA1E,ibudilast,2
+HA1E,navitoclax,2
+HA1E,panobinostat,2
+HA1E,ruxolitinib,2
+HBEC,AT9283,2
+HBEC,AZ-23,1
+HBEC,AZD-3514,2
+HBEC,Apicidin,2
+HBEC,Apilimod,2
+HBEC,BI 2536,2
+HBEC,BMS-536924,2
+HBEC,BRD-K76674262,2
+HBEC,Bardoxolone,2
+HBEC,Bisindolylmaleimide II,2
+HBEC,Bortezomib,2
+HBEC,Brefeldin A,4
+HBEC,CGP-60474,2
+HBEC,CLT-MCD-037,2
+HBEC,CLT-MCD-046,2
+HBEC,CPI-203,2
+HBEC,Calcitriol,2
+HBEC,Chaetocin,2
+HBEC,Crizotinib,2
+HBEC,DMSO,20
+HBEC,Dabrafenib,2
+HBEC,Decitabine,2
+HBEC,Dexamethasone,2
+HBEC,Dorsomorphin,2
+HBEC,Doxorubicin,4
+HBEC,ERK5-IN-1,1
+HBEC,EX-527,2
+HBEC,Etomoxir,2
+HBEC,Forskolin,2
+HBEC,GW-843682X,2
+HBEC,Geldanamycin,2
+HBEC,I-BET151,4
+HBEC,I-BET 762,4
+HBEC,JNK-9L (JNK Inhibitor),2
+HBEC,KI-8751,2
+HBEC,LY2090314,2
+HBEC,LY-294002,2
+HBEC,MK-2461,2
+HBEC,NFkB Activation Inhibitor II,2
+HBEC,NVP-AUY922,2
+HBEC,Neratinib,2
+HBEC,Niclosamide,2
+HBEC,PF-3758309,2
+HBEC,PHA-793887,2
+HBEC,Penfluridol,2
+HBEC,Pevonedistat,7
+HBEC,Phorbol-12-myristate-13-acetate,2
+HBEC,Pifithrin-mu,2
+HBEC,Pomalidomide,4
+HBEC,Purmorphamine,2
+HBEC,QS-11,2
+HBEC,RGFP966,2
+HBEC,Resveratrol,2
+HBEC,Rucaparib,2
+HBEC,SC26196,2
+HBEC,SSR 69071,2
+HBEC,Sapanisertib,2
+HBEC,Selumetinib,2
+HBEC,Serdemetan,2
+HBEC,Sildenafil,2
+HBEC,Sorafenib,4
+HBEC,Spebrutinib,2
+HBEC,Sunitinib,1
+HBEC,Sunitinib Malate,1
+HBEC,T3364366,2
+HBEC,TG-101348,2
+HBEC,TWS-119,2
+HBEC,Temsirolimus,2
+HBEC,Thapsigargin,2
+HBEC,Tozasertib,2
+HBEC,UNC-0638,2
+HBEC,VX-11e,2
+HBEC,Veliparib,2
+HBEC,Withaferin A,2
+HBEC,Wortmannin,2
+HBEC,XMD8-92,1
+HBEC,YM-155,2
+HBEC,angiogenesis-inhibitor,2
+HBEC,belinostat,2
+HBEC,camptothecin,2
+HBEC,digoxin,2
+HBEC,ibudilast,2
+HBEC,navitoclax,2
+HBEC,panobinostat,2
+HBEC,ruxolitinib,2
+HEK293T,AZ-23,1
+HEK293T,AZD-3514,2
+HEK293T,Apilimod,2
+HEK293T,Bardoxolone,2
+HEK293T,Brefeldin A,2
+HEK293T,CLT-MCD-037,2
+HEK293T,CLT-MCD-046,2
+HEK293T,CPI-203,2
+HEK293T,DMSO,8
+HEK293T,Doxorubicin,4
+HEK293T,ERK5-IN-1,1
+HEK293T,I-BET151,4
+HEK293T,I-BET 762,4
+HEK293T,KI-8751,2
+HEK293T,LY2090314,2
+HEK293T,LY-294002,2
+HEK293T,MK-2461,2
+HEK293T,PF-3758309,2
+HEK293T,Pevonedistat,5
+HEK293T,Phorbol-12-myristate-13-acetate,2
+HEK293T,Pifithrin-mu,2
+HEK293T,Pomalidomide,2
+HEK293T,RGFP966,2
+HEK293T,SC26196,2
+HEK293T,SSR 69071,2
+HEK293T,Sildenafil,2
+HEK293T,Spebrutinib,2
+HEK293T,Sunitinib,1
+HEK293T,Sunitinib Malate,1
+HEK293T,T3364366,2
+HEK293T,UNC-0638,2
+HEK293T,VX-11e,2
+HEK293T,XMD8-92,1
+HEK293T,angiogenesis-inhibitor,2
+HEK293T,ibudilast,2
+HepG2,AZ-23,1
+HepG2,AZD-3514,2
+HepG2,Apilimod,2
+HepG2,Bardoxolone,2
+HepG2,Brefeldin A,2
+HepG2,CLT-MCD-037,2
+HepG2,CLT-MCD-046,2
+HepG2,CPI-203,2
+HepG2,DMSO,8
+HepG2,Doxorubicin,4
+HepG2,ERK5-IN-1,1
+HepG2,I-BET151,4
+HepG2,I-BET 762,4
+HepG2,KI-8751,2
+HepG2,LY2090314,2
+HepG2,LY-294002,2
+HepG2,MK-2461,2
+HepG2,PF-3758309,2
+HepG2,Pevonedistat,5
+HepG2,Phorbol-12-myristate-13-acetate,2
+HepG2,Pifithrin-mu,2
+HepG2,Pomalidomide,2
+HepG2,RGFP966,2
+HepG2,SC26196,2
+HepG2,SSR 69071,2
+HepG2,Sildenafil,2
+HepG2,Spebrutinib,2
+HepG2,Sunitinib,1
+HepG2,Sunitinib Malate,1
+HepG2,T3364366,2
+HepG2,UNC-0638,2
+HepG2,VX-11e,2
+HepG2,XMD8-92,1
+HepG2,angiogenesis-inhibitor,2
+HepG2,ibudilast,2
+PAD,AT9283,2
+PAD,AZ-23,1
+PAD,AZD-3514,2
+PAD,Apicidin,2
+PAD,Apilimod,2
+PAD,BI 2536,2
+PAD,BMS-536924,2
+PAD,BRD-K76674262,2
+PAD,Bardoxolone,2
+PAD,Bisindolylmaleimide II,2
+PAD,Bortezomib,2
+PAD,Brefeldin A,4
+PAD,CGP-60474,2
+PAD,CLT-MCD-002,2
+PAD,CLT-MCD-003,2
+PAD,CLT-MCD-004,2
+PAD,CLT-MCD-010 RAC,2
+PAD,CLT-MCD-012 RAC,2
+PAD,CLT-MCD-016,2
+PAD,CLT-MCD-037,2
+PAD,CLT-MCD-046,2
+PAD,CPI-203,2
+PAD,Calcitriol,2
+PAD,Chaetocin,2
+PAD,Chlorpromazine,2
+PAD,Crizotinib,2
+PAD,DMSO,22
+PAD,Dabrafenib,2
+PAD,Decitabine,2
+PAD,Desmethylclomipramine,2
+PAD,Dexamethasone,2
+PAD,Dorsomorphin,2
+PAD,Doxorubicin,4
+PAD,ERK5-IN-1,1
+PAD,EX-527,2
+PAD,Etomoxir,2
+PAD,Forskolin,2
+PAD,GW-843682X,2
+PAD,Geldanamycin,2
+PAD,I-BET151,4
+PAD,I-BET 762,4
+PAD,JNK-9L (JNK Inhibitor),2
+PAD,KI-8751,2
+PAD,LY2090314,2
+PAD,LY-294002,2
+PAD,MK-2461,2
+PAD,NFkB Activation Inhibitor II,2
+PAD,NVP-AUY922,2
+PAD,Neratinib,2
+PAD,Niclosamide,2
+PAD,PF-3758309,2
+PAD,PHA-793887,2
+PAD,Penfluridol,4
+PAD,Pevonedistat,7
+PAD,Phorbol-12-myristate-13-acetate,2
+PAD,Pifithrin-mu,2
+PAD,Pomalidomide,4
+PAD,Purmorphamine,2
+PAD,QS-11,2
+PAD,RGFP966,2
+PAD,Resveratrol,2
+PAD,Rucaparib,2
+PAD,SC26196,2
+PAD,SSR 69071,2
+PAD,Sapanisertib,2
+PAD,Selumetinib,2
+PAD,Serdemetan,2
+PAD,Sildenafil,2
+PAD,Sorafenib,4
+PAD,Spebrutinib,2
+PAD,Sunitinib,1
+PAD,Sunitinib Malate,1
+PAD,T3364366,2
+PAD,TG-101348,2
+PAD,TWS-119,2
+PAD,Temsirolimus,2
+PAD,Thapsigargin,2
+PAD,Tozasertib,2
+PAD,UNC-0638,2
+PAD,VX-11e,2
+PAD,Veliparib,2
+PAD,Withaferin A,2
+PAD,Wortmannin,2
+PAD,XMD8-92,1
+PAD,YM-155,2
+PAD,angiogenesis-inhibitor,2
+PAD,belinostat,2
+PAD,camptothecin,2
+PAD,digoxin,2
+PAD,ibudilast,2
+PAD,navitoclax,2
+PAD,panobinostat,2
+PAD,ruxolitinib,2
+PC3,AT9283,2
+PC3,AZ-23,1
+PC3,AZD-3514,2
+PC3,Apicidin,2
+PC3,Apilimod,2
+PC3,BI 2536,2
+PC3,BMS-536924,2
+PC3,BRD-K76674262,2
+PC3,Bardoxolone,2
+PC3,Bisindolylmaleimide II,2
+PC3,Bortezomib,2
+PC3,Brefeldin A,4
+PC3,CGP-60474,2
+PC3,CLT-MCD-037,2
+PC3,CLT-MCD-046,2
+PC3,CPI-203,2
+PC3,Calcitriol,2
+PC3,Chaetocin,2
+PC3,Crizotinib,2
+PC3,DMSO,20
+PC3,Dabrafenib,2
+PC3,Decitabine,2
+PC3,Dexamethasone,2
+PC3,Dorsomorphin,2
+PC3,Doxorubicin,4
+PC3,ERK5-IN-1,1
+PC3,EX-527,2
+PC3,Etomoxir,2
+PC3,Forskolin,2
+PC3,GW-843682X,2
+PC3,Geldanamycin,2
+PC3,I-BET151,4
+PC3,I-BET 762,4
+PC3,JNK-9L (JNK Inhibitor),2
+PC3,KI-8751,2
+PC3,LY2090314,2
+PC3,LY-294002,2
+PC3,MK-2461,2
+PC3,NFkB Activation Inhibitor II,2
+PC3,NVP-AUY922,2
+PC3,Neratinib,2
+PC3,Niclosamide,2
+PC3,PF-3758309,2
+PC3,PHA-793887,2
+PC3,Penfluridol,2
+PC3,Pevonedistat,6
+PC3,Phorbol-12-myristate-13-acetate,2
+PC3,Pifithrin-mu,2
+PC3,Pomalidomide,4
+PC3,Purmorphamine,2
+PC3,QS-11,2
+PC3,RGFP966,2
+PC3,Rapamycin,1
+PC3,Resveratrol,2
+PC3,Rucaparib,2
+PC3,SC26196,2
+PC3,SSR 69071,2
+PC3,Sapanisertib,2
+PC3,Selumetinib,2
+PC3,Serdemetan,2
+PC3,Sildenafil,2
+PC3,Sorafenib,4
+PC3,Spebrutinib,2
+PC3,Sunitinib,1
+PC3,Sunitinib Malate,1
+PC3,T3364366,2
+PC3,TG-101348,2
+PC3,TWS-119,2
+PC3,Temsirolimus,1
+PC3,Thapsigargin,2
+PC3,Tozasertib,2
+PC3,UNC-0638,2
+PC3,VX-11e,2
+PC3,Veliparib,2
+PC3,Withaferin A,2
+PC3,Wortmannin,2
+PC3,XMD8-92,1
+PC3,YM-155,2
+PC3,angiogenesis-inhibitor,2
+PC3,belinostat,2
+PC3,camptothecin,2
+PC3,digoxin,2
+PC3,ibudilast,2
+PC3,navitoclax,2
+PC3,panobinostat,2
+PC3,ruxolitinib,2

@@ -1,0 +1,9 @@
+{
+  "gene_info": {
+    "file": "GSE70138_Broad_LINCS_gene_info_2017-03-06.txt.gz",
+    "bytes": 216692,
+    "sha512": "b2df105ebf7a69799b23130d03b7da769bfd6ab83fd69cbb419c91c78ae069ae3e5d474e09d36e3ac4271f3b7fc56b24caaf1ac5ece9554ea7738b15535dfefd",
+    "sha512_check": "match",
+    "retrieved_utc": "2026-12-02T07:29:42Z"
+  }
+}

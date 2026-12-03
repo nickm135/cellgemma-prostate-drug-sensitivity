@@ -1,0 +1,73 @@
+{
+  "fig2": [
+    {
+      "arm": "line_baseline",
+      "n": 154,
+      "correct": 105.0,
+      "accuracy": 0.6818181818181818,
+      "ci_lo": 0.6103896103896104,
+      "ci_hi": 0.7532467532467533
+    },
+    {
+      "arm": "chemistry",
+      "n": 154,
+      "correct": 100.0,
+      "accuracy": 0.6493506493506493,
+      "ci_lo": 0.5714285714285714,
+      "ci_hi": 0.7272727272727273
+    },
+    {
+      "arm": "chemistry_plus_cellgemma",
+      "n": 154,
+      "correct": 97.0,
+      "accuracy": 0.6298701298701299,
+      "ci_lo": 0.551948051948052,
+      "ci_hi": 0.7014610389610366
+    },
+    {
+      "arm": "negative_control_a_mean_shift_only",
+      "n": 154,
+      "correct": 100.0,
+      "accuracy": 0.6493506493506493,
+      "ci_lo": 0.5714285714285714,
+      "ci_hi": 0.7272727272727273
+    },
+    {
+      "arm": "negative_control_b_permuted_rows",
+      "n": 154,
+      "correct": 97.0,
+      "accuracy": 0.6298701298701299,
+      "ci_lo": 0.551948051948052,
+      "ci_hi": 0.7077922077922078
+    },
+    {
+      "arm": "planted_signal",
+      "n": 154,
+      "correct": 153.0,
+      "accuracy": 0.9935064935064936,
+      "ci_lo": 0.9805194805194806,
+      "ci_hi": 1.0
+    }
+  ],
+  "fig3_medians": {
+    "pearson_PC3_vs_shift": 0.8161096669138208,
+    "pearson_VCaP_vs_shift": 0.8790858538705857,
+    "pearson_diff_vs_Mshift": 0.0333589023614261,
+    "spearman_PC3_vs_shift": 0.8968380222274727,
+    "spearman_VCaP_vs_shift": 0.9193240813218571,
+    "spearman_diff_vs_Mshift": 0.21816168910634776,
+    "pearson_PC3_vs_VCaP_vector": 0.7811041267028634
+  },
+  "s2_n_compounds": 39,
+  "s2_n_matched_dose_PC3": 14,
+  "s2_medians": {
+    "pearson_cellgemma_diff_vs_measured": -0.0049632116198164294,
+    "spearman_cellgemma_diff_vs_measured": -0.025249619396549586,
+    "pearson_Mshift_vs_measured": -0.0013090233241663297,
+    "spearman_Mshift_vs_measured": -0.000774923741987152,
+    "matched_dose_pearson_cellgemma_PC3": 0.29482067761481306,
+    "matched_dose_pearson_mean_shift_PC3": 0.3159950275428235,
+    "matched_dose_pearson_cellgemma_VCaP": 0.4187782549217956,
+    "matched_dose_pearson_mean_shift_VCaP": 0.43486802100352134
+  }
+}

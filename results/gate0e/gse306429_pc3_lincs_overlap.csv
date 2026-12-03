@@ -1,0 +1,86 @@
+compound,in_lincs_pc3,in_lincs_any_prostate_line,in_emeraldbay
+AT9283,True,True,False
+AZ-23,False,False,False
+AZD-3514,True,True,False
+Apicidin,True,True,False
+Apilimod,False,False,False
+BI 2536,True,True,False
+BMS-536924,True,True,False
+BRD-K76674262,False,False,False
+Bardoxolone,False,False,False
+Bisindolylmaleimide II,False,False,False
+Bortezomib,True,True,False
+Brefeldin A,True,True,False
+CGP-60474,True,True,False
+CLT-MCD-037,False,False,False
+CLT-MCD-046,False,False,False
+CPI-203,False,False,False
+Calcitriol,True,True,False
+Chaetocin,True,True,False
+Crizotinib,True,True,False
+Dabrafenib,True,True,True
+Decitabine,True,True,False
+Dexamethasone,True,True,False
+Dorsomorphin,True,True,False
+Doxorubicin,True,True,False
+ERK5-IN-1,False,False,False
+EX-527,True,True,False
+Etomoxir,True,True,False
+Forskolin,True,True,False
+GW-843682X,True,True,False
+Geldanamycin,True,True,False
+I-BET 762,True,True,False
+I-BET151,True,True,False
+JNK-9L (JNK Inhibitor),False,False,False
+KI-8751,True,True,False
+LY-294002,True,True,False
+LY2090314,True,True,False
+MK-2461,True,True,False
+NFkB Activation Inhibitor II,True,True,False
+NVP-AUY922,True,True,False
+Neratinib,True,True,False
+Niclosamide,True,True,False
+PF-3758309,False,False,False
+PHA-793887,True,True,False
+Penfluridol,True,True,False
+Pevonedistat,True,True,False
+Phorbol-12-myristate-13-acetate,True,True,False
+Pifithrin-mu,True,True,False
+Pomalidomide,True,True,False
+Purmorphamine,True,True,False
+QS-11,True,True,False
+RGFP966,True,True,False
+Rapamycin,False,False,False
+Resveratrol,True,True,False
+Rucaparib,True,True,False
+SC26196,False,False,False
+SSR 69071,True,True,False
+Sapanisertib,False,False,False
+Selumetinib,True,True,False
+Serdemetan,True,True,False
+Sildenafil,True,True,False
+Sorafenib,True,True,False
+Spebrutinib,False,False,False
+Sunitinib,True,True,False
+Sunitinib Malate,False,False,False
+T3364366,False,False,False
+TG-101348,True,True,False
+TWS-119,True,True,False
+Temsirolimus,True,True,False
+Thapsigargin,True,True,False
+Tozasertib,True,True,False
+UNC-0638,True,True,False
+VX-11e,False,False,False
+Veliparib,True,True,False
+Withaferin A,True,True,False
+Wortmannin,True,True,False
+XMD8-92,True,True,False
+YM-155,True,True,False
+angiogenesis-inhibitor,True,True,False
+belinostat,True,True,False
+camptothecin,True,True,False
+digoxin,True,True,False
+ibudilast,True,True,False
+navitoclax,True,True,False
+panobinostat,True,True,False
+ruxolitinib,True,True,False

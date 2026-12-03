@@ -1,0 +1,29 @@
+Loading weights:   0%|          | 0/665 [00:00<?, ?it/s]Loading weights:  82%|████████▏ | 545/665 [00:00<00:00, 5448.47it/s]Loading weights: 100%|██████████| 665/665 [00:00<00:00, 5282.66it/s]
+{'compound': 'I-BET-762', 'n_items': 14}
+{
+  "compound": "I-BET-762",
+  "n_items": 14,
+  "batch_s": 147.78079080581665,
+  "batch_size": 7,
+  "batch_new_tokens": [
+    2243,
+    1835,
+    1779,
+    2223,
+    1099,
+    677,
+    1856
+  ],
+  "batch_prompt_tokens": [
+    4153,
+    4153,
+    4153,
+    4153,
+    4152,
+    4152,
+    4152
+  ],
+  "peak_torch_allocated_GiB": 19.060903549194336,
+  "peak_torch_reserved_GiB": 19.302734375,
+  "test2_row0_tokens_batched": 2243
+}

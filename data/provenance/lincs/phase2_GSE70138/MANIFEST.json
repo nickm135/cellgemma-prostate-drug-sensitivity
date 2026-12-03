@@ -1,0 +1,45 @@
+{
+  "phase": "phase2_GSE70138",
+  "files": {
+    "cell_info": {
+      "file": "GSE70138_Broad_LINCS_cell_info_2017-04-28.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_Broad_LINCS_cell_info_2017-04-28.txt.gz",
+      "retrieved_utc": "2026-12-02T07:19:56Z",
+      "bytes": 2528,
+      "sha512": "75b5d4cf9b6f3955bfe888ce22ae85134dd9fd053111c0f0d7b02298640269454267b0bdfcb2dc9ab562e0281b332703eb1d94337e57355945ccc3505b609b4a",
+      "verified": "match"
+    },
+    "pert_info": {
+      "file": "GSE70138_Broad_LINCS_pert_info_2017-03-06.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_Broad_LINCS_pert_info_2017-03-06.txt.gz",
+      "retrieved_utc": "2026-12-02T07:19:56Z",
+      "bytes": 82376,
+      "sha512": "b0df8aaa5653c581bd69a3dddd6eaa64e6296a70f40f50b1b80a2854abbee17a9d66e874dc00657c045be738df521f2e673115c1aae9f5972e820e88f0032ddc",
+      "verified": "match"
+    },
+    "sig_info": {
+      "file": "GSE70138_Broad_LINCS_sig_info_2017-03-06.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_Broad_LINCS_sig_info_2017-03-06.txt.gz",
+      "retrieved_utc": "2026-12-02T07:19:56Z",
+      "bytes": 1943865,
+      "sha512": "8d16dfc3a8fdfba572797f2519f9bc96b687c3666c78d386b53fc997164dd2a8ab5953c0b323795ec7f62de5de4ddbd0285e79f8be48487156479dc8ee0128c9",
+      "verified": "match"
+    },
+    "sums": {
+      "file": "GSE70138_SHA512SUMS.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_SHA512SUMS.txt.gz",
+      "retrieved_utc": "2026-12-02T07:19:56Z",
+      "bytes": 1071,
+      "sha512": "77ef120b924c790088111511bdbdfcbfefc4083fbfbb2f59996bf5fb5343e1a5982c3624aad3d6874edc3f8a85851e020cabfade5e2d6898c7fa6dbb30d151e4",
+      "verified": "n/a (is the checksum file)"
+    },
+    "readme": {
+      "file": "GSE70138_Broad_LINCS_README.pdf",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE70nnn/GSE70138/suppl/GSE70138_Broad_LINCS_README.pdf",
+      "retrieved_utc": "2026-12-02T07:19:57Z",
+      "bytes": 26382,
+      "sha512": "a2b192331fcd862b7eb59ee6742ade3c97979deffc7df086406656c6da5def758249c312bc6c6fc1a03833a992f4a39fee111d341cba2b63f18c184cfd5f33d5",
+      "verified": "not listed in SHA512SUMS"
+    }
+  }
+}

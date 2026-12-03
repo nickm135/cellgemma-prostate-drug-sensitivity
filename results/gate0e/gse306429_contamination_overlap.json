@@ -1,0 +1,31 @@
+{
+  "gse306429_pc3_compounds_non_dmso": 85,
+  "lincs_pc3_compounds_in_union_table": 12099,
+  "overlap_lincs_pc3": 67,
+  "overlap_lincs_any_of_vcap_pc3_lncap": 67,
+  "overlap_emeraldbay": 1,
+  "emeraldbay_overlap_names": [
+    "Dabrafenib"
+  ],
+  "not_in_lincs_pc3": [
+    "AZ-23",
+    "Apilimod",
+    "BRD-K76674262",
+    "Bardoxolone",
+    "Bisindolylmaleimide II",
+    "CLT-MCD-037",
+    "CLT-MCD-046",
+    "CPI-203",
+    "ERK5-IN-1",
+    "JNK-9L (JNK Inhibitor)",
+    "PF-3758309",
+    "Rapamycin",
+    "SC26196",
+    "Sapanisertib",
+    "Spebrutinib",
+    "Sunitinib Malate",
+    "T3364366",
+    "VX-11e"
+  ],
+  "match_rule": "lower-case alphanumerics only; salts and synonyms not resolved, so overlap is a lower bound"
+}

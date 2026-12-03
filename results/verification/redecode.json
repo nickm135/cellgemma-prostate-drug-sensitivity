@@ -1,0 +1,26 @@
+{
+  "n_records": 2360,
+  "problems": [],
+  "max_abs_diff_own_baseline_over_all_records": 3.814697265625e-06,
+  "min_abs_diff_other_baseline": 0.5773968696594238,
+  "median_abs_diff_other_baseline": 1.2497016191482544,
+  "n_records_other_baseline_also_reproduces_stored_vector(diff<1e-6)": 0,
+  "line_attribution": {
+    "mean_overlap_own_line_top1000": 0.20559156985646876,
+    "mean_overlap_other_line_top1000": 0.17646949950565602,
+    "records_own_greater": 1960,
+    "records_own_less": 380,
+    "records_equal": 20,
+    "n_records_with_genes": 2360,
+    "by_line": {
+      "PC-3": {
+        "own": 0.20727633463158637,
+        "other": 0.19349862040720733
+      },
+      "VCaP": {
+        "own": 0.20390680508135114,
+        "other": 0.1594403786041047
+      }
+    }
+  }
+}

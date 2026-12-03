@@ -1,0 +1,322 @@
+{
+  "n_panel": 154,
+  "n_complete": 154,
+  "excluded_inchi_keys": [],
+  "mean_shift_correlation": {
+    "definition": "per compound, correlation across the 11,923 genes with the mean-shift-only vector; summarised across compounds",
+    "pc3_minus_vcap_feature": {
+      "pearson": {
+        "n": 154,
+        "n_undefined": 0,
+        "mean": 0.034670151322576316,
+        "q25": 0.01643335035968233,
+        "median": 0.033358902474390585,
+        "q75": 0.055771999443980244,
+        "min": -0.07533450111972337,
+        "max": 0.12155291961480505,
+        "n_positive": 135
+      },
+      "spearman": {
+        "n": 154,
+        "n_undefined": 0,
+        "mean": 0.2267590692949495,
+        "q25": 0.18640096238651604,
+        "median": 0.2181616891063478,
+        "q75": 0.25742104339904076,
+        "min": 0.07357515995391271,
+        "max": 0.5102498734805069,
+        "n_positive": 154
+      }
+    },
+    "PC-3_integrated_lfc": {
+      "pearson": {
+        "n": 154,
+        "n_undefined": 0,
+        "mean": 0.7958348681249662,
+        "q25": 0.7143560805952953,
+        "median": 0.8161096669138208,
+        "q75": 0.9067098152538773,
+        "min": 0.3985954554664032,
+        "max": 0.9656123073273161,
+        "n_positive": 154
+      },
+      "spearman": {
+        "n": 154,
+        "n_undefined": 0,
+        "mean": 0.8903084133149696,
+        "q25": 0.8585066918336774,
+        "median": 0.8968380222274727,
+        "q75": 0.9423888556574734,
+        "min": 0.6927688771556171,
+        "max": 0.9819642934013316,
+        "n_positive": 154
+      }
+    },
+    "VCaP_integrated_lfc": {
+      "pearson": {
+        "n": 154,
+        "n_undefined": 0,
+        "mean": 0.8346625205312488,
+        "q25": 0.768002921901002,
+        "median": 0.8790858538705857,
+        "q75": 0.9517200895966165,
+        "min": 0.3693781931371709,
+        "max": 0.9840108610626698,
+        "n_positive": 154
+      },
+      "spearman": {
+        "n": 154,
+        "n_undefined": 0,
+        "mean": 0.9031673289539741,
+        "q25": 0.8597685429317337,
+        "median": 0.919324081321857,
+        "q75": 0.969206474691329,
+        "min": 0.6691796480247324,
+        "max": 0.9906956882091698,
+        "n_positive": 154
+      }
+    }
+  },
+  "ridge": {
+    "arms": {
+      "line_baseline": {
+        "correct": 105.0,
+        "n": 154,
+        "accuracy": 0.6818181818181818,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.5686274509803921,
+          0.7058823529411765,
+          0.7692307692307693
+        ]
+      },
+      "chemistry": {
+        "correct": 100.0,
+        "n": 154,
+        "accuracy": 0.6493506493506493,
+        "spearman_pred_vs_observed": 0.08234308386111043,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.5686274509803921,
+          0.6470588235294118,
+          0.7307692307692307
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 97.0,
+        "n": 154,
+        "accuracy": 0.6298701298701299,
+        "spearman_pred_vs_observed": 0.10005339379153422,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.5686274509803921,
+          0.6274509803921569,
+          0.6923076923076923
+        ]
+      },
+      "negative_control_a_mean_shift_only": {
+        "correct": 100.0,
+        "n": 154,
+        "accuracy": 0.6493506493506493,
+        "spearman_pred_vs_observed": 0.08234308386111043,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.5686274509803921,
+          0.6470588235294118,
+          0.7307692307692307
+        ]
+      },
+      "negative_control_b_permuted_rows": {
+        "correct": 97.0,
+        "n": 154,
+        "accuracy": 0.6298701298701299,
+        "spearman_pred_vs_observed": 0.12475582608409934,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.5098039215686274,
+          0.6274509803921569,
+          0.75
+        ]
+      }
+    },
+    "paired_differences": {
+      "chemistry_plus_cellgemma minus chemistry": {
+        "mean_diff": -0.01948051948051948,
+        "drug_resampled_95": [
+          -0.06493506493506493,
+          0.025974025974025976
+        ],
+        "scaffold_resampled_95": [
+          -0.06535947712418301,
+          0.026143790849673203
+        ],
+        "disagreement_fraction": 0.08441558441558442,
+        "interval_width_ratio_scaffold_to_drug": 1.0065359477124183,
+        "detectable_diff_80pct_power": 0.06598394491045209
+      },
+      "chemistry_plus_cellgemma minus line_baseline": {
+        "mean_diff": -0.05194805194805195,
+        "drug_resampled_95": [
+          -0.1038961038961039,
+          0.0
+        ],
+        "scaffold_resampled_95": [
+          -0.10967741935483871,
+          0.0064516129032258064
+        ],
+        "disagreement_fraction": 0.11688311688311688,
+        "interval_width_ratio_scaffold_to_drug": 1.117741935483871,
+        "detectable_diff_80pct_power": 0.08622140751242417
+      },
+      "chemistry minus line_baseline": {
+        "mean_diff": -0.032467532467532464,
+        "drug_resampled_95": [
+          -0.06493506493506493,
+          0.0
+        ],
+        "scaffold_resampled_95": [
+          -0.0718954248366013,
+          0.0
+        ],
+        "disagreement_fraction": 0.045454545454545456,
+        "interval_width_ratio_scaffold_to_drug": 1.1071895424836602,
+        "detectable_diff_80pct_power": 0.053260876065875415
+      }
+    }
+  },
+  "logistic": {
+    "arms": {
+      "line_baseline": {
+        "correct": 105.0,
+        "n": 154,
+        "accuracy": 0.6818181818181818,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.5686274509803921,
+          0.7058823529411765,
+          0.7692307692307693
+        ]
+      },
+      "chemistry": {
+        "correct": 105.0,
+        "n": 154,
+        "accuracy": 0.6818181818181818,
+        "spearman_pred_vs_observed": -0.03312879403960998,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.5686274509803921,
+          0.7058823529411765,
+          0.7692307692307693
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 100.0,
+        "n": 154,
+        "accuracy": 0.6493506493506493,
+        "spearman_pred_vs_observed": -0.05681920862186517,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.5490196078431373,
+          0.6862745098039216,
+          0.7115384615384616
+        ]
+      },
+      "negative_control_a_mean_shift_only": {
+        "correct": 105.0,
+        "n": 154,
+        "accuracy": 0.6818181818181818,
+        "spearman_pred_vs_observed": -0.03312879403960998,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.5686274509803921,
+          0.7058823529411765,
+          0.7692307692307693
+        ]
+      },
+      "negative_control_b_permuted_rows": {
+        "correct": 105.0,
+        "n": 154,
+        "accuracy": 0.6818181818181818,
+        "spearman_pred_vs_observed": -0.12968119799239344,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.5686274509803921,
+          0.7058823529411765,
+          0.7692307692307693
+        ]
+      }
+    },
+    "paired_differences": {
+      "chemistry_plus_cellgemma minus chemistry": {
+        "mean_diff": -0.032467532467532464,
+        "drug_resampled_95": [
+          -0.07792207792207792,
+          0.006493506493506494
+        ],
+        "scaffold_resampled_95": [
+          -0.0759493670886076,
+          0.006622516556291391
+        ],
+        "disagreement_fraction": 0.07142857142857142,
+        "interval_width_ratio_scaffold_to_drug": 0.978159237024188,
+        "detectable_diff_80pct_power": 0.05898522135326446
+      },
+      "chemistry_plus_cellgemma minus line_baseline": {
+        "mean_diff": -0.032467532467532464,
+        "drug_resampled_95": [
+          -0.07792207792207792,
+          0.006493506493506494
+        ],
+        "scaffold_resampled_95": [
+          -0.0759493670886076,
+          0.006622516556291391
+        ],
+        "disagreement_fraction": 0.07142857142857142,
+        "interval_width_ratio_scaffold_to_drug": 0.978159237024188,
+        "detectable_diff_80pct_power": 0.05898522135326446
+      },
+      "chemistry minus line_baseline": {
+        "mean_diff": 0.0,
+        "drug_resampled_95": [
+          0.0,
+          0.0
+        ],
+        "scaffold_resampled_95": [
+          0.0,
+          0.0
+        ],
+        "disagreement_fraction": 0.0,
+        "interval_width_ratio_scaffold_to_drug": NaN,
+        "detectable_diff_80pct_power": null
+      }
+    },
+    "chosen_C_by_fold": {
+      "chemistry": {
+        "1": 0.001,
+        "2": 0.001,
+        "3": 0.001,
+        "4": 1,
+        "5": 0.001
+      },
+      "chemistry_plus_cellgemma": {
+        "1": 100,
+        "2": 0.001,
+        "3": 10,
+        "4": 10,
+        "5": 0.001
+      },
+      "negative_control_a_mean_shift_only": {
+        "1": 0.001,
+        "2": 0.001,
+        "3": 0.001,
+        "4": 1,
+        "5": 0.001
+      },
+      "negative_control_b_permuted_rows": {
+        "1": 0.001,
+        "2": 0.001,
+        "3": 0.001,
+        "4": 0.001,
+        "5": 0.001
+      }
+    }
+  },
+  "reproduces_frozen_baseline": {
+    "line_baseline_correct": 105.0,
+    "chemistry_correct": 100.0,
+    "expected": [
+      105,
+      100
+    ]
+  }
+}

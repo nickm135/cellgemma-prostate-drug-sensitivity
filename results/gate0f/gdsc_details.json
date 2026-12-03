@@ -1,0 +1,164 @@
+{
+  "GDSC1": {
+    "named_drugs_present": [
+      "BAY-MPS-combo 2 (paclitaxel 1 uM)",
+      "BAY-MPS-combo-1 (paclitaxel 5 uM)",
+      "Bicalutamide",
+      "Cisplatin",
+      "Docetaxel",
+      "Olaparib",
+      "Paclitaxel",
+      "Rucaparib",
+      "Talazoparib",
+      "Veliparib"
+    ],
+    "core3": {
+      "drugs": 318,
+      "max_conc_uM_quantiles": {
+        "0": 0.008,
+        "0.25": 2.56,
+        "0.5": 10.0,
+        "0.75": 16.0,
+        "1": 4000.0
+      },
+      "auc_spread_across_lines_quantiles": {
+        "0.1": 0.016,
+        "0.25": 0.036,
+        "0.5": 0.076,
+        "0.75": 0.182,
+        "0.9": 0.282
+      },
+      "auc_overall_quantiles": {
+        "0.1": 0.547,
+        "0.5": 0.914,
+        "0.9": 0.982
+      },
+      "baseline_picks_true_most_sensitive_line": {
+        "hits": 148,
+        "of": 318,
+        "fraction": 0.465,
+        "chance": 0.333,
+        "baseline_line": "LNCaP"
+      },
+      "baseline_hits_in_top_half_by_spread": {
+        "hits": 72,
+        "of": 159,
+        "fraction": 0.453
+      }
+    },
+    "core3+DU145+22Rv1": {
+      "drugs": 317,
+      "max_conc_uM_quantiles": {
+        "0": 0.008,
+        "0.25": 2.56,
+        "0.5": 10.0,
+        "0.75": 16.0,
+        "1": 4000.0
+      },
+      "auc_spread_across_lines_quantiles": {
+        "0.1": 0.032,
+        "0.25": 0.061,
+        "0.5": 0.131,
+        "0.75": 0.27,
+        "0.9": 0.431
+      },
+      "auc_overall_quantiles": {
+        "0.1": 0.548,
+        "0.5": 0.912,
+        "0.9": 0.981
+      },
+      "baseline_picks_true_most_sensitive_line": {
+        "hits": 97,
+        "of": 317,
+        "fraction": 0.306,
+        "chance": 0.2,
+        "baseline_line": "LNCaP"
+      },
+      "baseline_hits_in_top_half_by_spread": {
+        "hits": 43,
+        "of": 159,
+        "fraction": 0.27
+      }
+    }
+  },
+  "GDSC2": {
+    "named_drugs_present": [
+      "Bicalutamide",
+      "Cisplatin",
+      "Docetaxel",
+      "Olaparib",
+      "Paclitaxel",
+      "Rucaparib",
+      "Talazoparib",
+      "Veliparib"
+    ],
+    "core3": {
+      "drugs": 269,
+      "max_conc_uM_quantiles": {
+        "0": 0.01,
+        "0.25": 3.0,
+        "0.5": 10.0,
+        "0.75": 10.0,
+        "1": 2000.0
+      },
+      "auc_spread_across_lines_quantiles": {
+        "0.1": 0.012,
+        "0.25": 0.025,
+        "0.5": 0.064,
+        "0.75": 0.15,
+        "0.9": 0.264
+      },
+      "auc_overall_quantiles": {
+        "0.1": 0.715,
+        "0.5": 0.939,
+        "0.9": 0.979
+      },
+      "baseline_picks_true_most_sensitive_line": {
+        "hits": 171,
+        "of": 269,
+        "fraction": 0.636,
+        "chance": 0.333,
+        "baseline_line": "LNCaP"
+      },
+      "baseline_hits_in_top_half_by_spread": {
+        "hits": 110,
+        "of": 135,
+        "fraction": 0.815
+      }
+    },
+    "core3+DU145+22Rv1": {
+      "drugs": 269,
+      "max_conc_uM_quantiles": {
+        "0": 0.01,
+        "0.25": 3.0,
+        "0.5": 10.0,
+        "0.75": 10.0,
+        "1": 2000.0
+      },
+      "auc_spread_across_lines_quantiles": {
+        "0.1": 0.023,
+        "0.25": 0.038,
+        "0.5": 0.097,
+        "0.75": 0.183,
+        "0.9": 0.294
+      },
+      "auc_overall_quantiles": {
+        "0.1": 0.738,
+        "0.5": 0.947,
+        "0.9": 0.98
+      },
+      "baseline_picks_true_most_sensitive_line": {
+        "hits": 133,
+        "of": 269,
+        "fraction": 0.494,
+        "chance": 0.2,
+        "baseline_line": "LNCaP"
+      },
+      "baseline_hits_in_top_half_by_spread": {
+        "hits": 87,
+        "of": 135,
+        "fraction": 0.644
+      }
+    }
+  }
+}

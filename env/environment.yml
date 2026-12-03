@@ -1,0 +1,12 @@
+name: vcprostate
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  # Everything else is installed from the exact-pinned requirements file so
+  # that conda and Docker resolve to identical versions.
+  # conda resolves this path relative to this file, so it works from any cwd:
+  #   conda env create -f env/environment.yml
+  - pip:
+      - -r requirements.txt

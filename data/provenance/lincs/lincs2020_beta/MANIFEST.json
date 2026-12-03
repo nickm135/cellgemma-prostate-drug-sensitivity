@@ -1,0 +1,21 @@
+{
+  "retrieved": "2026-12-02",
+  "files": [
+    {
+      "file": "geneinfo_beta.txt",
+      "url": "https://s3.amazonaws.com/macchiato.clue.io/builds/LINCS2020/geneinfo_beta.txt",
+      "bytes": 1141389,
+      "sha256": "E739D06BAD42FF9285C00B778E65D8999425062A3375CC7E7CDAB0E7154490B5"
+    }
+  ],
+  "range_read_only_files": [
+    {
+      "url": "https://s3.amazonaws.com/macchiato.clue.io/builds/LINCS2020/level3/level3_beta_ctl_n188708x12328.gctx",
+      "note": "HDF5 GCTX, 188,708 instances x 12,328 genes, float64. Only the sorted instance-id column, the gene-id column and the matched rows are read, by HTTP range requests (scripts/pilot_inputs.py). Not stored."
+    },
+    {
+      "url": "https://s3.amazonaws.com/macchiato.clue.io/builds/LINCS2020/level3/level3_beta_trt_cp_n1805898x12328.gctx",
+      "note": "HDF5 GCTX, 1,805,898 instances x 12,328 genes, float32. Same access pattern. Not stored."
+    }
+  ]
+}

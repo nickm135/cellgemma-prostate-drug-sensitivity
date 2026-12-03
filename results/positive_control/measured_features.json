@@ -1,0 +1,654 @@
+{
+  "blocks": {
+    "CPC001_PC3": {
+      "wanted": 6,
+      "found": 5,
+      "bytes_fetched": 1769472
+    },
+    "CPC001_VCAP": {
+      "wanted": 6,
+      "found": 5,
+      "bytes_fetched": 1703936
+    },
+    "CPC003_PC3": {
+      "wanted": 5,
+      "found": 5,
+      "bytes_fetched": 1900544
+    },
+    "CPC003_VCAP": {
+      "wanted": 2,
+      "found": 2,
+      "bytes_fetched": 1638400
+    },
+    "CPC006_PC3": {
+      "wanted": 102,
+      "found": 85,
+      "bytes_fetched": 10944512
+    },
+    "CPC006_VCAP": {
+      "wanted": 85,
+      "found": 85,
+      "bytes_fetched": 10616832
+    },
+    "CPC010_PC3": {
+      "wanted": 1,
+      "found": 1,
+      "bytes_fetched": 1310720
+    },
+    "CPC010_VCAP": {
+      "wanted": 2,
+      "found": 2,
+      "bytes_fetched": 1507328
+    },
+    "CPC011_PC3": {
+      "wanted": 11,
+      "found": 11,
+      "bytes_fetched": 2555904
+    },
+    "CPC011_VCAP": {
+      "wanted": 14,
+      "found": 14,
+      "bytes_fetched": 2818048
+    },
+    "CPC013_PC3": {
+      "wanted": 27,
+      "found": 27,
+      "bytes_fetched": 4259840
+    },
+    "CPC013_VCAP": {
+      "wanted": 24,
+      "found": 24,
+      "bytes_fetched": 3866624
+    },
+    "CPC014_PC3": {
+      "wanted": 85,
+      "found": 85,
+      "bytes_fetched": 10616832
+    },
+    "CPC014_VCAP": {
+      "wanted": 84,
+      "found": 84,
+      "bytes_fetched": 11075584
+    },
+    "CPC019_PC3": {
+      "wanted": 6,
+      "found": 5,
+      "bytes_fetched": 1769472
+    },
+    "CPC019_VCAP": {
+      "wanted": 5,
+      "found": 5,
+      "bytes_fetched": 2031616
+    },
+    "CPC020_PC3": {
+      "wanted": 15,
+      "found": 15,
+      "bytes_fetched": 3014656
+    },
+    "CPC020_VCAP": {
+      "wanted": 15,
+      "found": 15,
+      "bytes_fetched": 2949120
+    }
+  },
+  "total_bytes_fetched": 76349440,
+  "n_compounds": 39,
+  "compounds": [
+    {
+      "inchi_key": "AAKJLRGGTJKAMG-UHFFFAOYSA-N",
+      "drug_name": "Erlotinib",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "AJRGHIGYPXNABY-UHFFFAOYSA-N",
+      "drug_name": "PCI-34051",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "AYUNIORJHRXIBJ-TXHRRWQRSA-N",
+      "drug_name": "Tanespimycin",
+      "doses_uM": [
+        0.35
+      ],
+      "instances": {
+        "0.35": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "BPEGJWRSRHCHSN-UHFFFAOYSA-N",
+      "drug_name": "Temozolomide",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 9,
+          "VCAP": 10
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "CYOHGALHFOKKQC-UHFFFAOYSA-N",
+      "drug_name": "Selumetinib",
+      "doses_uM": [
+        80.0
+      ],
+      "instances": {
+        "80.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "DXCUKNQANPLTEJ-UHFFFAOYSA-N",
+      "drug_name": "PD173074",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 18,
+          "VCAP": 17
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "FBOZXECLQNJBKD-ZDUSSCGKSA-N",
+      "drug_name": "Methotrexate",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 3,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "GOTYRUGSSMKFNF-UHFFFAOYSA-N",
+      "drug_name": "Lenalidomide",
+      "doses_uM": [
+        177.6
+      ],
+      "instances": {
+        "177.6": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "HBUBKKRHXORPQB-FJFJXFQQSA-N",
+      "drug_name": "Fludarabine",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 10,
+          "VCAP": 10
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "HFNKQEVNSGCOJV-OAHLLOKOSA-N",
+      "drug_name": "Ruxolitinib",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 10,
+          "VCAP": 10
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "HHZIURLSWUIHRB-UHFFFAOYSA-N",
+      "drug_name": "Nilotinib",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "HLXSCTYHLQHQDJ-UHFFFAOYSA-N",
+      "drug_name": "YK-4-279",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "INVTYAOGFAGBOE-UHFFFAOYSA-N",
+      "drug_name": "Entinostat",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 9,
+          "VCAP": 9
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "JAMULYFATHSZJM-UHFFFAOYSA-N",
+      "drug_name": "NU7441",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "JCSGFHVFHSKIJH-UHFFFAOYSA-N",
+      "drug_name": "SB216763",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "JLYAXFNOILIKPP-KXQOOQHDSA-N",
+      "drug_name": "Navitoclax",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "JNAHVYVRKWKWKQ-CYBMUJFWSA-N",
+      "drug_name": "Veliparib",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "JOGKUKXHTYWRGZ-UHFFFAOYSA-N",
+      "drug_name": "Dactolisib",
+      "doses_uM": [
+        0.63
+      ],
+      "instances": {
+        "0.63": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "JXLYSJRDGCGARV-CUGARIAGSA-N",
+      "drug_name": "Vinblastine",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 2
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "KLGQSVMIPOVQAX-UHFFFAOYSA-N",
+      "drug_name": "XAV939",
+      "doses_uM": [
+        11.1
+      ],
+      "instances": {
+        "11.1": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "KTEIFNKAUNYNJU-GFCCVEGCSA-N",
+      "drug_name": "Crizotinib",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "KVLFRAWTRWDEDF-IRXDYDNUSA-N",
+      "drug_name": "AZD8055",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "LQVXSNNAFNGRAH-QHCPKHFHSA-N",
+      "drug_name": "BMS-754807",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "NMUSYJAQQFHJEW-KVTDHHQDSA-N",
+      "drug_name": "5-azacytidine",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "OGNYUTNQZVRGMN-UHFFFAOYSA-N",
+      "drug_name": "ZM447439",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 10,
+          "VCAP": 9
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "PGFQXGLPJUCTOI-WYMLVPIESA-N",
+      "drug_name": "BIBR-1532",
+      "doses_uM": [
+        80.0
+      ],
+      "instances": {
+        "80.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "RAHBGWKEPAQNFF-UHFFFAOYSA-N",
+      "drug_name": "Motesanib",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 10,
+          "VCAP": 9
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "RITAVMQDGBJQJZ-FMIVXFBMSA-N",
+      "drug_name": "Axitinib",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 4
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "RJURFGZVJUQBHK-IIXSONLDSA-N",
+      "drug_name": "Dactinomycin",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 1,
+          "VCAP": 2
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "SDUQYLNIPVEERB-QPPQHZFASA-N",
+      "drug_name": "Gemcitabine",
+      "doses_uM": [
+        0.08
+      ],
+      "instances": {
+        "0.08": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "SVENPFFEMUOOGK-SDNWHVSQSA-N",
+      "drug_name": "AGK2",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "UBPYILGKFZZVDX-UHFFFAOYSA-N",
+      "drug_name": "Bosutinib",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "UHDGCWIWMRVCDJ-CCXZUQQUSA-N",
+      "drug_name": "Cytarabine",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 4,
+          "VCAP": 4
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "VHOGYURTWQBHIL-UHFFFAOYSA-N",
+      "drug_name": "Leflunomide",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "WUTVMXLIGHTZJC-OAQYLSRUSA-N",
+      "drug_name": "VX-11e",
+      "doses_uM": [
+        0.5
+      ],
+      "instances": {
+        "0.5": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+      "drug_name": "Gefitinib",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 10,
+          "VCAP": 10
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "XQVVPGYIWAGRNI-JOCHJYFZSA-N",
+      "drug_name": "BI-2536",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "XRKYMMUGXMWDAO-UHFFFAOYSA-N",
+      "drug_name": "KU-55933",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 10,
+          "VCAP": 10
+        }
+      },
+      "finite": true
+    },
+    {
+      "inchi_key": "YBHQCJILTOVLHD-YVMONPNESA-N",
+      "drug_name": "Mirin",
+      "doses_uM": [
+        10.0
+      ],
+      "instances": {
+        "10.0": {
+          "PC3": 5,
+          "VCAP": 5
+        }
+      },
+      "finite": true
+    }
+  ],
+  "duplicate_symbol_resolution": {
+    "MIA2": {
+      "candidates": [
+        "117153",
+        "4253"
+      ],
+      "kept_entrez": "117153"
+    }
+  },
+  "definition": "mean treated Level 3 minus the model-input control baseline; feature = PC3 minus VCaP, frozen trapezoid over common doses"
+}

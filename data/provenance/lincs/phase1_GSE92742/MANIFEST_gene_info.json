@@ -1,0 +1,16 @@
+{
+  "gene_info": {
+    "file": "GSE92742_Broad_LINCS_gene_info.txt.gz",
+    "bytes": 216692,
+    "sha512": "b2df105ebf7a69799b23130d03b7da769bfd6ab83fd69cbb419c91c78ae069ae3e5d474e09d36e3ac4271f3b7fc56b24caaf1ac5ece9554ea7738b15535dfefd",
+    "sha512_check": "match",
+    "retrieved_utc": "2026-12-02T07:29:42Z"
+  },
+  "gene_info_delta_landmark": {
+    "file": "GSE92742_Broad_LINCS_gene_info_delta_landmark.txt.gz",
+    "bytes": 18711,
+    "sha512": "47e4c9af5dc0370fe7dee791b743d50087a49ede1e717246f2fd294e81d05467b876c9b727af7c8664006d948df3f307f3d997541d916de0bc36c6ac3d72ea4a",
+    "sha512_check": "match",
+    "retrieved_utc": "2026-12-02T07:29:42Z"
+  }
+}

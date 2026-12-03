@@ -1,0 +1,30 @@
+Original text, figures, generated outputs and other study materials
+
+Copyright (c) 2026 Nicholas Mykhaylov
+
+Unless stated otherwise below, the original text, figures, generated model outputs (results/panel/, results/variance_check/,
+results/verification/, results/positive_control/scores.json, results/scoring/, results/manuscript/, results/pilot/),
+the audit tables in results/gate0*/ that the author compiled, and the other original study materials in this repository are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0). The full legal code is in LICENSES/CC-BY-4.0.txt and at
+https://creativecommons.org/licenses/by/4.0/legalcode . You may share and adapt the material for any purpose, including
+commercially, if you give appropriate credit, link to the licence and indicate whether you made changes.
+
+Not covered by this licence, and not relicensed here:
+
+1. GDSC (Genomics of Drug Sensitivity in Cancer) fitted dose-response data, via Cell Model Passports, Wellcome Sanger
+   Institute. The Sanger DepMap data usage policy (https://depmap.sanger.ac.uk/documentation/data-usage-policy/) licenses
+   the database under CC BY-NC-ND 4.0 and asks that content be attributed to Genome Research Limited with a link to the
+   source website. This repository therefore does not contain fitted AUC values, outcome signs, per-drug results that
+   reveal them, or the downloaded files. Reproduction downloads the pinned file from the source (scripts/fetch_gdsc.py) and
+   rebuilds the restricted inputs on your own machine (scripts/restore_gdsc.py); those files are git-ignored. The library
+   concentrations at which each drug was prompted were derived from per-well concentrations in the GDSC2 raw-data table; they
+   are model inputs, stored in study/released/ and with each checkpoint, and no response value can be read from them. Do not use GDSC-derived files for commercial purposes or redistribute them.
+2. LINCS L1000 data (GEO GSE92742 and GSE70138; LINCS 2020 beta Level 3 files, Broad Institute). results/baseline/ holds
+   control-profile averages and results/positive_control/measured_features.npz holds averaged treated-profile changes
+   derived from them. They are provided with attribution; the licence terms of the LINCS 2020 beta release have not been
+   verified by the author, and they are covered by the source terms, not by CC BY 4.0.
+3. Tahoe-100M, TISCH2 and EmeraldBay tables and the archived model card: not stored here; data/provenance/ holds manifests
+   with source URLs, retrieval dates and SHA-256 values only.
+4. google/cellgemma-e4b model weights (Apache License 2.0, Google) and the CellGemma technical report (Google DeepMind): not
+   redistributed, except the two small decoder files data/provenance/cellgemma_l1000_decoder/config.json and mean_delta_global.json
+   (Apache License 2.0, Google), which scoring needs for the decoder's gene order and mean shifts. Weights are downloaded from Hugging Face and checked against data/provenance/cellgemma_weights/MANIFEST.json.

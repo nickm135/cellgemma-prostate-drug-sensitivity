@@ -1,0 +1,45 @@
+{
+  "phase": "phase1_GSE92742",
+  "files": {
+    "cell_info": {
+      "file": "GSE92742_Broad_LINCS_cell_info.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_cell_info.txt.gz",
+      "retrieved_utc": "2026-12-02T07:19:47Z",
+      "bytes": 2528,
+      "sha512": "75b5d4cf9b6f3955bfe888ce22ae85134dd9fd053111c0f0d7b02298640269454267b0bdfcb2dc9ab562e0281b332703eb1d94337e57355945ccc3505b609b4a",
+      "verified": "match"
+    },
+    "pert_info": {
+      "file": "GSE92742_Broad_LINCS_pert_info.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_pert_info.txt.gz",
+      "retrieved_utc": "2026-12-02T07:19:48Z",
+      "bytes": 1138509,
+      "sha512": "cdba99a4a6204ecdd26adb2338a418e60ac3da9e18d6d75214dea87c3cf06e951f9356e876f581dd7d6081014a428a11b6ad93b68486954cddbae5e29177530b",
+      "verified": "match"
+    },
+    "sig_info": {
+      "file": "GSE92742_Broad_LINCS_sig_info.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_sig_info.txt.gz",
+      "retrieved_utc": "2026-12-02T07:19:48Z",
+      "bytes": 11124404,
+      "sha512": "3e334edd319b4abc6f879bec125ad78f869f73f0a222279269b54aac04f81877ed6d2cdcd034adf5efdf378329349242bdcd636113ab78617473dbfae43261c6",
+      "verified": "match"
+    },
+    "sums": {
+      "file": "GSE92742_SHA512SUMS.txt.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_SHA512SUMS.txt.gz",
+      "retrieved_utc": "2026-12-02T07:19:48Z",
+      "bytes": 1429,
+      "sha512": "658982ac91c22d4e03f3c3838c4d72b80c82b3eb4d72203a1c202887c33aa70b18d1dc00a30a52c6afbe662e2bc3e8e53f07a8b2863299949bb55ebc82bed962",
+      "verified": "n/a (is the checksum file)"
+    },
+    "readme": {
+      "file": "GSE92742_Broad_LINCS_README.pdf",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_README.pdf",
+      "retrieved_utc": "2026-12-02T07:19:48Z",
+      "bytes": 26382,
+      "sha512": "a2b192331fcd862b7eb59ee6742ade3c97979deffc7df086406656c6da5def758249c312bc6c6fc1a03833a992f4a39fee111d341cba2b63f18c184cfd5f33d5",
+      "verified": "not listed in SHA512SUMS"
+    }
+  }
+}

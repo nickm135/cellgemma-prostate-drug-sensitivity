@@ -1,0 +1,10 @@
+{
+  "n_prompt_tokens": 4139,
+  "threads": 8,
+  "cpu_count": 16,
+  "torch": "2.15.0+cpu",
+  "prefill_s": 255.01530814170837,
+  "generate_1_token_s": 116.23918652534485,
+  "generate_33_tokens_s": 124.22320127487183,
+  "decode_s_per_token": 0.24950046092271805
+}

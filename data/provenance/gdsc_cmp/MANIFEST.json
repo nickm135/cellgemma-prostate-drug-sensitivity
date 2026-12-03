@@ -1,0 +1,37 @@
+{
+  "retrieved_utc": "2026-12-02T09:36:38Z",
+  "source": "Sanger Cell Model Passports, https://cellmodelpassports.sanger.ac.uk/downloads",
+  "data_release": "GDSC release files dated 27Oct23 (from the file names); model list dated 2026-10-13",
+  "source_change": "cancerrxgene.org/downloads/bulk_download and the site root returned HTTP 410 on 2026-12-02; its page says to download GDSC1 and GDSC2 from Cell Model Passports. Snapshots of both pages are in this folder. Methods must cite Cell Model Passports, not cancerrxgene.org.",
+  "transfer_note": "The server throttled to about 30 KB/s and cut connections; files were completed with HTTP range resume (curl -C -), then size-checked against Content-Length.",
+  "not_downloaded": [
+    "GDSC1_public_raw_data_27Oct23.zip (63.3 MB)",
+    "GDSC2_public_raw_data_27Oct23.zip (117.2 MB), per-concentration viability; skipped by decision, fitted AUC is primary"
+  ],
+  "files": {
+    "GDSC1_fitted_dose_response_27Oct23.xlsx": {
+      "url": "https://cmp.cog.sanger.ac.uk/download/GDSC1_fitted_dose_response_27Oct23.xlsx",
+      "server_content_length": 30348857,
+      "page_listing": "GDSC1 IC50 Data (Legacy Dataset), 28.9 MB, 2026-02-27",
+      "bytes": 30348857,
+      "complete": true,
+      "sha256": "6dfad242263d93b6814cc51146b15346d3c69abe1aba834a0977ba9e3fd3b6a5"
+    },
+    "GDSC2_fitted_dose_response_27Oct23.xlsx": {
+      "url": "https://cmp.cog.sanger.ac.uk/download/GDSC2_fitted_dose_response_27Oct23.xlsx",
+      "server_content_length": 22112537,
+      "page_listing": "GDSC2 IC50 Data, 21.1 MB, 2026-02-27",
+      "bytes": 22112537,
+      "complete": true,
+      "sha256": "0e99120a14a003dcbd3c27c020f1cfd35e38ee091067a2406f66c0d4dbc1c899"
+    },
+    "model_list_20261013.csv": {
+      "url": "https://cog.sanger.ac.uk/cmp/download/model_list_20261013.csv",
+      "server_content_length": 953924,
+      "page_listing": "Model List, 931.6 KB, 2026-10-13",
+      "bytes": 953924,
+      "complete": true,
+      "sha256": "5e2868d7c063dfd83b8965cbab60f7531f5089968107999e316a2a38e07da6d9"
+    }
+  }
+}

@@ -1,0 +1,512 @@
+{
+  "n_subset": 39,
+  "n_panel": 154,
+  "folds_sizes": {
+    "1": 8,
+    "2": 7,
+    "3": 9,
+    "4": 8,
+    "5": 7
+  },
+  "n_pc3_more_sensitive_in_subset": 24,
+  "n_vcap_more_sensitive_in_subset": 15,
+  "compounds": [
+    {
+      "inchi_key": "AAKJLRGGTJKAMG-UHFFFAOYSA-N",
+      "drug_name": "Erlotinib"
+    },
+    {
+      "inchi_key": "AJRGHIGYPXNABY-UHFFFAOYSA-N",
+      "drug_name": "PCI-34051"
+    },
+    {
+      "inchi_key": "AYUNIORJHRXIBJ-TXHRRWQRSA-N",
+      "drug_name": "Tanespimycin"
+    },
+    {
+      "inchi_key": "BPEGJWRSRHCHSN-UHFFFAOYSA-N",
+      "drug_name": "Temozolomide"
+    },
+    {
+      "inchi_key": "CYOHGALHFOKKQC-UHFFFAOYSA-N",
+      "drug_name": "Selumetinib"
+    },
+    {
+      "inchi_key": "DXCUKNQANPLTEJ-UHFFFAOYSA-N",
+      "drug_name": "PD173074"
+    },
+    {
+      "inchi_key": "FBOZXECLQNJBKD-ZDUSSCGKSA-N",
+      "drug_name": "Methotrexate"
+    },
+    {
+      "inchi_key": "GOTYRUGSSMKFNF-UHFFFAOYSA-N",
+      "drug_name": "Lenalidomide"
+    },
+    {
+      "inchi_key": "HBUBKKRHXORPQB-FJFJXFQQSA-N",
+      "drug_name": "Fludarabine"
+    },
+    {
+      "inchi_key": "HFNKQEVNSGCOJV-OAHLLOKOSA-N",
+      "drug_name": "Ruxolitinib"
+    },
+    {
+      "inchi_key": "HHZIURLSWUIHRB-UHFFFAOYSA-N",
+      "drug_name": "Nilotinib"
+    },
+    {
+      "inchi_key": "HLXSCTYHLQHQDJ-UHFFFAOYSA-N",
+      "drug_name": "YK-4-279"
+    },
+    {
+      "inchi_key": "INVTYAOGFAGBOE-UHFFFAOYSA-N",
+      "drug_name": "Entinostat"
+    },
+    {
+      "inchi_key": "JAMULYFATHSZJM-UHFFFAOYSA-N",
+      "drug_name": "NU7441"
+    },
+    {
+      "inchi_key": "JCSGFHVFHSKIJH-UHFFFAOYSA-N",
+      "drug_name": "SB216763"
+    },
+    {
+      "inchi_key": "JLYAXFNOILIKPP-KXQOOQHDSA-N",
+      "drug_name": "Navitoclax"
+    },
+    {
+      "inchi_key": "JNAHVYVRKWKWKQ-CYBMUJFWSA-N",
+      "drug_name": "Veliparib"
+    },
+    {
+      "inchi_key": "JOGKUKXHTYWRGZ-UHFFFAOYSA-N",
+      "drug_name": "Dactolisib"
+    },
+    {
+      "inchi_key": "JXLYSJRDGCGARV-CUGARIAGSA-N",
+      "drug_name": "Vinblastine"
+    },
+    {
+      "inchi_key": "KLGQSVMIPOVQAX-UHFFFAOYSA-N",
+      "drug_name": "XAV939"
+    },
+    {
+      "inchi_key": "KTEIFNKAUNYNJU-GFCCVEGCSA-N",
+      "drug_name": "Crizotinib"
+    },
+    {
+      "inchi_key": "KVLFRAWTRWDEDF-IRXDYDNUSA-N",
+      "drug_name": "AZD8055"
+    },
+    {
+      "inchi_key": "LQVXSNNAFNGRAH-QHCPKHFHSA-N",
+      "drug_name": "BMS-754807"
+    },
+    {
+      "inchi_key": "NMUSYJAQQFHJEW-KVTDHHQDSA-N",
+      "drug_name": "5-azacytidine"
+    },
+    {
+      "inchi_key": "OGNYUTNQZVRGMN-UHFFFAOYSA-N",
+      "drug_name": "ZM447439"
+    },
+    {
+      "inchi_key": "PGFQXGLPJUCTOI-WYMLVPIESA-N",
+      "drug_name": "BIBR-1532"
+    },
+    {
+      "inchi_key": "RAHBGWKEPAQNFF-UHFFFAOYSA-N",
+      "drug_name": "Motesanib"
+    },
+    {
+      "inchi_key": "RITAVMQDGBJQJZ-FMIVXFBMSA-N",
+      "drug_name": "Axitinib"
+    },
+    {
+      "inchi_key": "RJURFGZVJUQBHK-IIXSONLDSA-N",
+      "drug_name": "Dactinomycin"
+    },
+    {
+      "inchi_key": "SDUQYLNIPVEERB-QPPQHZFASA-N",
+      "drug_name": "Gemcitabine"
+    },
+    {
+      "inchi_key": "SVENPFFEMUOOGK-SDNWHVSQSA-N",
+      "drug_name": "AGK2"
+    },
+    {
+      "inchi_key": "UBPYILGKFZZVDX-UHFFFAOYSA-N",
+      "drug_name": "Bosutinib"
+    },
+    {
+      "inchi_key": "UHDGCWIWMRVCDJ-CCXZUQQUSA-N",
+      "drug_name": "Cytarabine"
+    },
+    {
+      "inchi_key": "VHOGYURTWQBHIL-UHFFFAOYSA-N",
+      "drug_name": "Leflunomide"
+    },
+    {
+      "inchi_key": "WUTVMXLIGHTZJC-OAQYLSRUSA-N",
+      "drug_name": "VX-11e"
+    },
+    {
+      "inchi_key": "XGALLCVXEZPNRQ-UHFFFAOYSA-N",
+      "drug_name": "Gefitinib"
+    },
+    {
+      "inchi_key": "XQVVPGYIWAGRNI-JOCHJYFZSA-N",
+      "drug_name": "BI-2536"
+    },
+    {
+      "inchi_key": "XRKYMMUGXMWDAO-UHFFFAOYSA-N",
+      "drug_name": "KU-55933"
+    },
+    {
+      "inchi_key": "YBHQCJILTOVLHD-YVMONPNESA-N",
+      "drug_name": "Mirin"
+    }
+  ],
+  "ridge": {
+    "arms": {
+      "line_baseline": {
+        "correct": 24.0,
+        "n": 39,
+        "accuracy": 0.6153846153846154,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.7142857142857143,
+          0.6428571428571429,
+          0.45454545454545453
+        ]
+      },
+      "chemistry": {
+        "correct": 14.0,
+        "n": 39,
+        "accuracy": 0.358974358974359,
+        "spearman_pred_vs_observed": -0.3451417004048583,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.35714285714285715,
+          0.5,
+          0.18181818181818182
+        ]
+      },
+      "chemistry_plus_measured": {
+        "correct": 16.0,
+        "n": 39,
+        "accuracy": 0.41025641025641024,
+        "spearman_pred_vs_observed": -0.19068825910931173,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.42857142857142855,
+          0.42857142857142855,
+          0.36363636363636365
+        ]
+      },
+      "chemistry_plus_cellgemma_predicted": {
+        "correct": 22.0,
+        "n": 39,
+        "accuracy": 0.5641025641025641,
+        "spearman_pred_vs_observed": 0.10647773279352227,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.6428571428571429,
+          0.5,
+          0.5454545454545454
+        ]
+      },
+      "chemistry_plus_measured_permuted": {
+        "correct": 18.0,
+        "n": 39,
+        "accuracy": 0.46153846153846156,
+        "spearman_pred_vs_observed": -0.14777327935222673,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.42857142857142855,
+          0.5714285714285714,
+          0.36363636363636365
+        ]
+      }
+    },
+    "paired_differences": {
+      "chemistry_plus_measured minus chemistry": {
+        "mean_diff": 0.05128205128205128,
+        "drug_resampled_95": [
+          -0.07692307692307693,
+          0.1794871794871795
+        ],
+        "scaffold_resampled_95": [
+          -0.075,
+          0.1794871794871795
+        ],
+        "disagreement_fraction": 0.15384615384615385,
+        "interval_width_ratio_scaffold_to_drug": 0.9925,
+        "detectable_diff_80pct_power": 0.17454184603062697
+      },
+      "chemistry_plus_measured minus line_baseline": {
+        "mean_diff": -0.20512820512820512,
+        "drug_resampled_95": [
+          -0.41025641025641024,
+          0.0
+        ],
+        "scaffold_resampled_95": [
+          -0.42105263157894735,
+          0.025
+        ],
+        "disagreement_fraction": 0.5128205128205128,
+        "interval_width_ratio_scaffold_to_drug": 1.0872532894736842,
+        "detectable_diff_80pct_power": 0.34909140201361843
+      },
+      "chemistry minus line_baseline": {
+        "mean_diff": -0.2564102564102564,
+        "drug_resampled_95": [
+          -0.46153846153846156,
+          -0.05128205128205128
+        ],
+        "scaffold_resampled_95": [
+          -0.46153846153846156,
+          -0.04878048780487805
+        ],
+        "disagreement_fraction": 0.5128205128205128,
+        "interval_width_ratio_scaffold_to_drug": 1.0060975609756098,
+        "detectable_diff_80pct_power": 0.32303421063317783
+      }
+    },
+    "extra_paired_differences": {
+      "chemistry_plus_cellgemma_predicted minus chemistry": {
+        "mean_diff": 0.20512820512820512,
+        "drug_resampled_95": [
+          0.05128205128205128,
+          0.358974358974359
+        ],
+        "scaffold_resampled_95": [
+          0.05128205128205128,
+          0.3684210526315789
+        ],
+        "disagreement_fraction": 0.3076923076923077
+      },
+      "chemistry_plus_cellgemma_predicted minus line_baseline": {
+        "mean_diff": -0.05128205128205128,
+        "drug_resampled_95": [
+          -0.28205128205128205,
+          0.1794871794871795
+        ],
+        "scaffold_resampled_95": [
+          -0.275,
+          0.1794871794871795
+        ],
+        "disagreement_fraction": 0.5128205128205128
+      },
+      "chemistry_plus_measured minus chemistry_plus_cellgemma_predicted": {
+        "mean_diff": -0.15384615384615385,
+        "drug_resampled_95": [
+          -0.3333333333333333,
+          0.02564102564102564
+        ],
+        "scaffold_resampled_95": [
+          -0.34210526315789475,
+          0.02564102564102564
+        ],
+        "disagreement_fraction": 0.358974358974359
+      },
+      "chemistry_plus_measured_permuted minus chemistry": {
+        "mean_diff": 0.10256410256410256,
+        "drug_resampled_95": [
+          -0.05128205128205128,
+          0.2564102564102564
+        ],
+        "scaffold_resampled_95": [
+          -0.05263157894736842,
+          0.2631578947368421
+        ],
+        "disagreement_fraction": 0.2564102564102564
+      }
+    }
+  },
+  "logistic": {
+    "arms": {
+      "line_baseline": {
+        "correct": 24.0,
+        "n": 39,
+        "accuracy": 0.6153846153846154,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.7142857142857143,
+          0.6428571428571429,
+          0.45454545454545453
+        ]
+      },
+      "chemistry": {
+        "correct": 23.0,
+        "n": 39,
+        "accuracy": 0.5897435897435898,
+        "spearman_pred_vs_observed": -0.16963562753036437,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.7142857142857143,
+          0.6428571428571429,
+          0.36363636363636365
+        ]
+      },
+      "chemistry_plus_measured": {
+        "correct": 24.0,
+        "n": 39,
+        "accuracy": 0.6153846153846154,
+        "spearman_pred_vs_observed": -0.37672064777327935,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.7142857142857143,
+          0.6428571428571429,
+          0.45454545454545453
+        ]
+      },
+      "chemistry_plus_cellgemma_predicted": {
+        "correct": 23.0,
+        "n": 39,
+        "accuracy": 0.5897435897435898,
+        "spearman_pred_vs_observed": -0.10870445344129555,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.7857142857142857,
+          0.5714285714285714,
+          0.36363636363636365
+        ]
+      },
+      "chemistry_plus_measured_permuted": {
+        "correct": 24.0,
+        "n": 39,
+        "accuracy": 0.6153846153846154,
+        "spearman_pred_vs_observed": -0.39433198380566803,
+        "accuracy_by_third_of_abs_auc_difference": [
+          0.7142857142857143,
+          0.6428571428571429,
+          0.45454545454545453
+        ]
+      }
+    },
+    "paired_differences": {
+      "chemistry_plus_measured minus chemistry": {
+        "mean_diff": 0.02564102564102564,
+        "drug_resampled_95": [
+          -0.05128205128205128,
+          0.10256410256410256
+        ],
+        "scaffold_resampled_95": [
+          -0.05263157894736842,
+          0.10526315789473684
+        ],
+        "disagreement_fraction": 0.07692307692307693,
+        "interval_width_ratio_scaffold_to_drug": 1.026315789473684,
+        "detectable_diff_80pct_power": 0.1276247963471804
+      },
+      "chemistry_plus_measured minus line_baseline": {
+        "mean_diff": 0.0,
+        "drug_resampled_95": [
+          0.0,
+          0.0
+        ],
+        "scaffold_resampled_95": [
+          0.0,
+          0.0
+        ],
+        "disagreement_fraction": 0.0,
+        "interval_width_ratio_scaffold_to_drug": NaN,
+        "detectable_diff_80pct_power": null
+      },
+      "chemistry minus line_baseline": {
+        "mean_diff": -0.02564102564102564,
+        "drug_resampled_95": [
+          -0.10256410256410256,
+          0.05128205128205128
+        ],
+        "scaffold_resampled_95": [
+          -0.10526315789473684,
+          0.05263157894736842
+        ],
+        "disagreement_fraction": 0.07692307692307693,
+        "interval_width_ratio_scaffold_to_drug": 1.026315789473684,
+        "detectable_diff_80pct_power": 0.1276247963471804
+      }
+    },
+    "chosen_C_by_fold": {
+      "chemistry": {
+        "1": 10,
+        "2": 0.001,
+        "3": 0.001,
+        "4": 0.001,
+        "5": 0.001
+      },
+      "chemistry_plus_measured": {
+        "1": 0.001,
+        "2": 0.001,
+        "3": 0.001,
+        "4": 0.001,
+        "5": 0.001
+      },
+      "chemistry_plus_cellgemma_predicted": {
+        "1": 1,
+        "2": 0.001,
+        "3": 100,
+        "4": 0.001,
+        "5": 0.001
+      },
+      "chemistry_plus_measured_permuted": {
+        "1": 0.001,
+        "2": 0.001,
+        "3": 0.001,
+        "4": 0.001,
+        "5": 0.001
+      }
+    },
+    "extra_paired_differences": {
+      "chemistry_plus_cellgemma_predicted minus chemistry": {
+        "mean_diff": 0.0,
+        "drug_resampled_95": [
+          -0.10256410256410256,
+          0.10256410256410256
+        ],
+        "scaffold_resampled_95": [
+          -0.10256410256410256,
+          0.10256410256410256
+        ],
+        "disagreement_fraction": 0.10256410256410256
+      },
+      "chemistry_plus_cellgemma_predicted minus line_baseline": {
+        "mean_diff": -0.02564102564102564,
+        "drug_resampled_95": [
+          -0.10256410256410256,
+          0.05128205128205128
+        ],
+        "scaffold_resampled_95": [
+          -0.10526315789473684,
+          0.05263157894736842
+        ],
+        "disagreement_fraction": 0.07692307692307693
+      },
+      "chemistry_plus_measured minus chemistry_plus_cellgemma_predicted": {
+        "mean_diff": 0.02564102564102564,
+        "drug_resampled_95": [
+          -0.05128205128205128,
+          0.10256410256410256
+        ],
+        "scaffold_resampled_95": [
+          -0.05263157894736842,
+          0.10526315789473684
+        ],
+        "disagreement_fraction": 0.07692307692307693
+      },
+      "chemistry_plus_measured_permuted minus chemistry": {
+        "mean_diff": 0.02564102564102564,
+        "drug_resampled_95": [
+          -0.05128205128205128,
+          0.10256410256410256
+        ],
+        "scaffold_resampled_95": [
+          -0.05263157894736842,
+          0.10526315789473684
+        ],
+        "disagreement_fraction": 0.07692307692307693
+      }
+    }
+  },
+  "reference_full_panel_ridge": {
+    "line_baseline": 105.0,
+    "chemistry": 100.0,
+    "chemistry_plus_cellgemma": 97.0,
+    "negative_control_a_mean_shift_only": 100.0,
+    "negative_control_b_permuted_rows": 97.0
+  }
+}

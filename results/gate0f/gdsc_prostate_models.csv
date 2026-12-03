@@ -1,0 +1,7 @@
+line,model_id,model_name,synonyms,COSMIC_ID,BROAD_ID,tissue,cancer_type
+LNCaP,SIDM00683,LNCaP-Clone-FGC,LNCaP.FGC;LNCaP-ATCC,907788,ACH-000977,Prostate,Prostate Carcinoma
+VCaP,SIDM01077,VCaP,,1299075,ACH-000115,Prostate,Prostate Carcinoma
+PC3,SIDM00088,PC-3,,905934,ACH-000090,Prostate,Prostate Carcinoma
+DU145,SIDM00120,DU-145,,905935,ACH-000979,Prostate,Prostate Carcinoma
+22Rv1,SIDM00499,22RV1,CWR22-Rv1;CWR22-R1,924100,ACH-000956,Prostate,Prostate Carcinoma
+NCI-H660,SIDM01123,NCI-H660,NCI660,1330975,ACH-000177,Prostate,Prostate Carcinoma

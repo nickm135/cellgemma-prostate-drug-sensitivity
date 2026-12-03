@@ -1,0 +1,18 @@
+drug,cell_id,pert_id,pert_iname,n_signatures,doses,times
+abiraterone,PC3,BRD-K55301415,abiraterone,2,10 µM,24 h|6 h
+abiraterone,VCAP,BRD-K55301415,abiraterone,2,10 µM,24 h|6 h
+enzalutamide,PC3,BRD-K56851771,enzalutamide,2,100 nM,24 h|6 h
+enzalutamide,VCAP,BRD-K56851771,enzalutamide,8,1 µM|10 µM|100 nM|500 nM,24 h|6 h
+docetaxel,PC3,BRD-K30618791,docetaxel,2,10 µM,24 h|6 h
+docetaxel,PC3,BRD-K42125900,docetaxel,2,10 µM,24 h|6 h
+docetaxel,PC3,BRD-K63265447,docetaxel,2,10 µM,24 h|6 h
+docetaxel,VCAP,BRD-K42125900,docetaxel,2,10 µM,24 h|6 h
+docetaxel,VCAP,BRD-K63265447,docetaxel,2,10 µM,24 h|6 h
+olaparib,PC3,BRD-K02113016,olaparib,2,40 µM,24 h|6 h
+olaparib,VCAP,BRD-K02113016,olaparib,74,1 µM|10 µM|100 nM|20 µM|3 µM|40 µM|5 µM|500 nM,24 h|6 h
+goserelin,PC3,BRD-A62434282,goserelin,2,10 µM,24 h|6 h
+goserelin,VCAP,BRD-A62434282,goserelin,2,10 µM,24 h|6 h
+flutamide,PC3,BRD-K28307902,flutamide,23,1 nM|1 µM|10 nM|10 µM|100 nM|3 µM|30 µM|500 nM,24 h|6 h
+flutamide,VCAP,BRD-K28307902,flutamide,4,10 µM|30 µM,24 h|6 h
+bicalutamide,PC3,BRD-A29485665,bicalutamide,6,10 µM,24 h|6 h
+bicalutamide,VCAP,BRD-A29485665,bicalutamide,10,1 µM|10 µM|500 nM,24 h|6 h

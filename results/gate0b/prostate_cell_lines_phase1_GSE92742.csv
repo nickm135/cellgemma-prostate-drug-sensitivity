@@ -1,0 +1,6 @@
+cell_id,cell_type,base_cell_id,precursor_cell_id,modification,sample_type,primary_site,subtype,original_growth_pattern,provider_catalog_id,original_source_vendor,donor_age,donor_sex,donor_ethnicity
+LNCAP,cell line,LNCAP,-666,-666,tumor,prostate,carcinoma| prostate,adherent,-666,DSMZ,50,M,-666
+PC3,cell line,PC3,-666,-666,tumor,prostate,adenocarcinoma,mix,CRL-1435,ATCC,62,M,Caucasian
+PC3.101,cell line,PC3,PC3,genetically modified to stably express Cas9 protein,tumor,prostate,adenocarcinoma,mix,CRL-1435,ATCC,62,M,Caucasian
+PC3.311,cell line,PC3,PC3,genetically modified to stably express Cas9 protein,tumor,prostate,adenocarcinoma,mix,CRL-1435,ATCC,62,M,Caucasian
+VCAP,cell line,VCAP,-666,-666,tumor,prostate,carcinoma,adherent,-666,ATCC,-666,M,-666

@@ -1,0 +1,19 @@
+﻿{
+    "retrieved_utc":  "2026-12-02T07:26:23Z",
+    "repo":  "google/cellgemma-e4b",
+    "note":  "Text and file listing only. No weights downloaded.",
+    "files":  [
+                  {
+                      "url":  "https://huggingface.co/google/cellgemma-e4b/raw/main/README.md",
+                      "file":  "README.md",
+                      "bytes":  28148,
+                      "sha256":  "e78ea820377cfb6546257212ff3fbdad346fdb17fe35ede575d5e2573e489663"
+                  },
+                  {
+                      "url":  "https://huggingface.co/api/models/google/cellgemma-e4b?blobs=true",
+                      "file":  "hf_api_model_listing.json",
+                      "bytes":  9647,
+                      "sha256":  "1d033ad66e63088430df27eef265c69a6360cb76677e6161c7e3f29f5dd80548"
+                  }
+              ]
+}

@@ -1,0 +1,56 @@
+{
+  "project": "CPC020",
+  "dose": "10 \u00b5M",
+  "inchi_key": "HBUBKKRHXORPQB-FJFJXFQQSA-N",
+  "pert_ids": [
+    "BRD-K66788707"
+  ],
+  "control": {
+    "url": "https://s3.amazonaws.com/macchiato.clue.io/builds/LINCS2020/level3/level3_beta_ctl_n188708x12328.gctx",
+    "matrix_shape": [
+      188708,
+      12328
+    ],
+    "matrix_dtype": "float64",
+    "blocks": {
+      "CPC020_PC3_24H_": {
+        "start": 20639,
+        "stop": 20689,
+        "n_ids": 50
+      },
+      "CPC020_VCAP_24H_": {
+        "start": 20741,
+        "stop": 20787,
+        "n_ids": 46
+      }
+    },
+    "wanted": 96,
+    "found": 96,
+    "bytes_fetched": 10274110,
+    "requests": 157
+  },
+  "treated": {
+    "url": "https://s3.amazonaws.com/macchiato.clue.io/builds/LINCS2020/level3/level3_beta_trt_cp_n1805898x12328.gctx",
+    "matrix_shape": [
+      1805898,
+      12328
+    ],
+    "matrix_dtype": "float32",
+    "blocks": {
+      "CPC020_PC3_24H_": {
+        "start": 463815,
+        "stop": 465592,
+        "n_ids": 1777
+      },
+      "CPC020_VCAP_24H_": {
+        "start": 467351,
+        "stop": 469134,
+        "n_ids": 1783
+      }
+    },
+    "wanted": 20,
+    "found": 20,
+    "bytes_fetched": 3604480,
+    "requests": 55
+  }
+}

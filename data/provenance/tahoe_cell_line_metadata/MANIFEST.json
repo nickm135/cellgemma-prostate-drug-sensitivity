@@ -1,0 +1,79 @@
+{
+  "dataset": "tahoebio/Tahoe-100M",
+  "config": "cell_line_metadata",
+  "split": "train",
+  "page_size": 100,
+  "files": [
+    {
+      "file": "rows_offset_0.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=tahoebio%2FTahoe-100M&config=cell_line_metadata&split=train&offset=0&length=100",
+      "retrieved_utc": "2026-12-02T07:19:42Z",
+      "sha256": "8fb3d3639ba6607b965e24b1e57eebcec97a0e609c69a19f7af769784a3ac5ee",
+      "n_rows_in_page": 100
+    },
+    {
+      "file": "rows_offset_100.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=tahoebio%2FTahoe-100M&config=cell_line_metadata&split=train&offset=100&length=100",
+      "retrieved_utc": "2026-12-02T07:19:42Z",
+      "sha256": "73fe7b0bc4da24efade70711d695130ba8992091be81b85039245eaf2055982b",
+      "n_rows_in_page": 100
+    },
+    {
+      "file": "rows_offset_200.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=tahoebio%2FTahoe-100M&config=cell_line_metadata&split=train&offset=200&length=100",
+      "retrieved_utc": "2026-12-02T07:19:42Z",
+      "sha256": "3d1f0a25d34e2961f08f6b9e5afb30848f54e3de5c457c0ccea4e2b0f77d3187",
+      "n_rows_in_page": 100
+    },
+    {
+      "file": "rows_offset_300.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=tahoebio%2FTahoe-100M&config=cell_line_metadata&split=train&offset=300&length=100",
+      "retrieved_utc": "2026-12-02T07:19:43Z",
+      "sha256": "371854e55ffb5d2bec072699402a19eb20b9e53cb3c9118c0a549075e9d63185",
+      "n_rows_in_page": 100
+    },
+    {
+      "file": "rows_offset_400.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=tahoebio%2FTahoe-100M&config=cell_line_metadata&split=train&offset=400&length=100",
+      "retrieved_utc": "2026-12-02T07:19:43Z",
+      "sha256": "53ee77760aaa6c57d3a959448af6c76a45eca5b9a7dff2e45fb7824c53fd498d",
+      "n_rows_in_page": 100
+    },
+    {
+      "file": "rows_offset_500.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=tahoebio%2FTahoe-100M&config=cell_line_metadata&split=train&offset=500&length=100",
+      "retrieved_utc": "2026-12-02T07:19:43Z",
+      "sha256": "a367a6b914ff8c4d64de388f01cfa49c67630087bd0d8c7b188727893300b852",
+      "n_rows_in_page": 100
+    },
+    {
+      "file": "rows_offset_600.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=tahoebio%2FTahoe-100M&config=cell_line_metadata&split=train&offset=600&length=100",
+      "retrieved_utc": "2026-12-02T07:19:43Z",
+      "sha256": "b0a87eb3ff1485aba98c6e15daef3a8bb1221d98c753b562693d4464859ad323",
+      "n_rows_in_page": 100
+    },
+    {
+      "file": "rows_offset_700.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=tahoebio%2FTahoe-100M&config=cell_line_metadata&split=train&offset=700&length=100",
+      "retrieved_utc": "2026-12-02T07:19:43Z",
+      "sha256": "e297f86cd39eb0c828d2768839164c23eb4659ef6060fd9505d8d8087020ec4a",
+      "n_rows_in_page": 100
+    },
+    {
+      "file": "rows_offset_800.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=tahoebio%2FTahoe-100M&config=cell_line_metadata&split=train&offset=800&length=100",
+      "retrieved_utc": "2026-12-02T07:19:43Z",
+      "sha256": "538d9c26a85d7d6cfdf07c32ae0376c9efa9cd398c97a81e92ca14c999ee11b2",
+      "n_rows_in_page": 100
+    },
+    {
+      "file": "rows_offset_900.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=tahoebio%2FTahoe-100M&config=cell_line_metadata&split=train&offset=900&length=100",
+      "retrieved_utc": "2026-12-02T07:19:43Z",
+      "sha256": "aebd41115d01da8839352fdf0446444020bb6c8be546b28e48851f1a9cf1f8c8",
+      "n_rows_in_page": 100
+    }
+  ],
+  "num_rows_total_reported": 1000
+}

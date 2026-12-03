@@ -1,0 +1,43 @@
+{
+  "fetch": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE306nnn/GSE306429/suppl/GSE306429_combined_demuxed.h5ad",
+    "file_bytes": 25588029957,
+    "bytes_fetched": 4872709,
+    "requests": 5,
+    "cap_bytes": 41943040,
+    "n_cells_all_lines": 1257778
+  },
+  "pc3_cells_total": 149381,
+  "pc3_dmso_cells": 16383,
+  "pc3_dmso_cells_by_replicate": {
+    "1": 7842,
+    "2": 8541
+  },
+  "pc3_treated_cells": 132998,
+  "pc3_treated_conditions": 173,
+  "pc3_treated_cells_per_condition_quantiles": {
+    "0": 2.0,
+    "0.1": 559.8,
+    "0.25": 643.0,
+    "0.5": 754.0,
+    "0.75": 863.0,
+    "0.9": 1014.0000000000002,
+    "1": 1963.0
+  },
+  "pc3_treated_conditions_lt_50_cells": 2,
+  "pc3_timepoints_hr": [
+    24.0
+  ],
+  "cells_per_line": {
+    "A375": 184414,
+    "A549": 171110,
+    "CD34+": 173548,
+    "CD8+": 62317,
+    "HA1E": 160732,
+    "HBEC": 107210,
+    "HEK293T": 50355,
+    "HepG2": 35410,
+    "PAD": 163301,
+    "PC3": 149381
+  }
+}

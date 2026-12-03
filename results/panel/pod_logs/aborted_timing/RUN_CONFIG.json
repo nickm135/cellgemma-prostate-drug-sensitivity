@@ -1,0 +1,13 @@
+{
+  "model": "google/cellgemma-e4b",
+  "model_revision_listing_sha": "6212145e0131d3744171739ea5232afc6aaa7c76",
+  "device": "cuda",
+  "precision": "bfloat16",
+  "temperature": 0.7,
+  "max_new_tokens": 8192,
+  "torch": "2.15.0+cu132",
+  "decoder": "l1000",
+  "baseline_file": "results/baseline/control_baseline.npz",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+  "gpu": "NVIDIA GeForce RTX 4090"
+}

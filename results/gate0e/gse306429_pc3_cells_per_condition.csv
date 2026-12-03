@@ -1,0 +1,176 @@
+compound_name,dose_uM,timepoint_hr,replicate,n_cells
+AT9283,0.03,24.0,1,892
+AT9283,0.03,24.0,2,477
+AZ-23,0.3,24.0,1,914
+AZD-3514,1.0,24.0,1,903
+AZD-3514,1.0,24.0,2,701
+Apicidin,0.03,24.0,1,1082
+Apicidin,0.03,24.0,2,831
+Apilimod,1.0,24.0,1,661
+Apilimod,1.0,24.0,2,600
+BI 2536,0.001,24.0,1,407
+BI 2536,0.001,24.0,2,850
+BMS-536924,1.0,24.0,1,579
+BMS-536924,1.0,24.0,2,848
+BRD-K76674262,0.01,24.0,1,831
+BRD-K76674262,0.01,24.0,2,943
+Bardoxolone,0.3,24.0,1,788
+Bardoxolone,0.3,24.0,2,723
+Bisindolylmaleimide II,0.1,24.0,1,529
+Bisindolylmaleimide II,0.1,24.0,2,921
+Bortezomib,0.003,24.0,1,602
+Bortezomib,0.003,24.0,2,494
+Brefeldin A,0.01,24.0,1,1399
+Brefeldin A,0.01,24.0,2,1963
+CGP-60474,0.01,24.0,1,813
+CGP-60474,0.01,24.0,2,791
+CLT-MCD-037,10.0,24.0,1,893
+CLT-MCD-037,10.0,24.0,2,778
+CLT-MCD-046,0.5,24.0,1,961
+CLT-MCD-046,0.5,24.0,2,740
+CPI-203,1.0,24.0,1,732
+CPI-203,1.0,24.0,2,779
+Calcitriol,10.0,24.0,1,669
+Calcitriol,10.0,24.0,2,530
+Chaetocin,0.003,24.0,1,813
+Chaetocin,0.003,24.0,2,591
+Crizotinib,0.3,24.0,1,897
+Crizotinib,0.3,24.0,2,629
+DMSO,1.0,24.0,1,7842
+DMSO,1.0,24.0,2,8541
+Dabrafenib,0.1,24.0,1,961
+Dabrafenib,0.1,24.0,2,743
+Decitabine,1.0,24.0,1,635
+Decitabine,1.0,24.0,2,750
+Dexamethasone,10.0,24.0,1,863
+Dexamethasone,10.0,24.0,2,860
+Dorsomorphin,1.0,24.0,1,1068
+Dorsomorphin,1.0,24.0,2,603
+Doxorubicin,0.01,24.0,1,870
+Doxorubicin,0.01,24.0,2,711
+Doxorubicin,0.1,24.0,1,2
+Doxorubicin,0.1,24.0,2,643
+ERK5-IN-1,1.0,24.0,2,725
+EX-527,3.0,24.0,1,759
+EX-527,3.0,24.0,2,1070
+Etomoxir,1.0,24.0,1,1002
+Etomoxir,1.0,24.0,2,624
+Forskolin,0.1,24.0,1,220
+Forskolin,0.1,24.0,2,859
+GW-843682X,0.01,24.0,1,344
+GW-843682X,0.01,24.0,2,1072
+Geldanamycin,0.01,24.0,1,828
+Geldanamycin,0.01,24.0,2,851
+I-BET 762,0.1,24.0,2,710
+I-BET 762,0.3,24.0,1,854
+I-BET 762,1.0,24.0,1,781
+I-BET 762,1.0,24.0,2,668
+I-BET151,0.1,24.0,2,728
+I-BET151,0.3,24.0,1,837
+I-BET151,1.0,24.0,1,801
+I-BET151,1.0,24.0,2,718
+JNK-9L (JNK Inhibitor),0.03,24.0,1,682
+JNK-9L (JNK Inhibitor),0.03,24.0,2,1167
+KI-8751,1.0,24.0,1,595
+KI-8751,1.0,24.0,2,563
+LY-294002,0.1,24.0,2,557
+LY-294002,1.0,24.0,2,585
+LY2090314,0.1,24.0,1,625
+LY2090314,1.0,24.0,1,397
+MK-2461,1.0,24.0,1,1037
+MK-2461,1.0,24.0,2,705
+NFkB Activation Inhibitor II,1.0,24.0,1,567
+NFkB Activation Inhibitor II,1.0,24.0,2,628
+NVP-AUY922,0.003,24.0,1,691
+NVP-AUY922,0.003,24.0,2,741
+Neratinib,0.1,24.0,1,659
+Neratinib,0.1,24.0,2,879
+Niclosamide,0.3,24.0,1,716
+Niclosamide,0.3,24.0,2,994
+PF-3758309,0.01,24.0,1,559
+PF-3758309,0.01,24.0,2,693
+PHA-793887,0.1,24.0,1,756
+PHA-793887,0.1,24.0,2,736
+Penfluridol,1.0,24.0,1,858
+Penfluridol,1.0,24.0,2,792
+Pevonedistat,0.01,24.0,2,668
+Pevonedistat,0.03,24.0,2,760
+Pevonedistat,0.1,24.0,1,1761
+Pevonedistat,0.1,24.0,2,981
+Phorbol-12-myristate-13-acetate,0.0001,24.0,1,873
+Phorbol-12-myristate-13-acetate,0.001,24.0,2,831
+Pifithrin-mu,1.0,24.0,1,814
+Pifithrin-mu,1.0,24.0,2,778
+Pomalidomide,3.0,24.0,1,895
+Pomalidomide,3.0,24.0,2,790
+Pomalidomide,10.0,24.0,1,512
+Pomalidomide,10.0,24.0,2,1089
+Purmorphamine,1.0,24.0,1,707
+Purmorphamine,1.0,24.0,2,741
+QS-11,10.0,24.0,1,791
+QS-11,10.0,24.0,2,543
+RGFP966,1.0,24.0,1,851
+RGFP966,1.0,24.0,2,666
+Rapamycin,10.0,24.0,1,682
+Resveratrol,3.0,24.0,1,775
+Resveratrol,3.0,24.0,2,847
+Rucaparib,1.0,24.0,1,920
+Rucaparib,1.0,24.0,2,769
+SC26196,1.0,24.0,1,952
+SC26196,1.0,24.0,2,633
+SSR 69071,1.0,24.0,1,604
+SSR 69071,1.0,24.0,2,678
+Sapanisertib,10.0,24.0,1,380
+Sapanisertib,10.0,24.0,2,910
+Selumetinib,0.1,24.0,1,707
+Selumetinib,0.1,24.0,2,711
+Serdemetan,3.0,24.0,1,802
+Serdemetan,3.0,24.0,2,881
+Sildenafil,3.0,24.0,1,680
+Sildenafil,3.0,24.0,2,687
+Sorafenib,1.0,24.0,1,1224
+Sorafenib,1.0,24.0,2,1538
+Spebrutinib,1.0,24.0,1,825
+Spebrutinib,1.0,24.0,2,752
+Sunitinib,1.0,24.0,1,913
+Sunitinib Malate,1.0,24.0,2,616
+T3364366,3.0,24.0,1,838
+T3364366,3.0,24.0,2,754
+TG-101348,0.3,24.0,1,1106
+TG-101348,0.3,24.0,2,833
+TWS-119,1.0,24.0,1,1107
+TWS-119,1.0,24.0,2,811
+Temsirolimus,10.0,24.0,2,580
+Thapsigargin,0.1,24.0,1,581
+Thapsigargin,0.1,24.0,2,450
+Tozasertib,0.03,24.0,1,728
+Tozasertib,0.03,24.0,2,646
+UNC-0638,1.0,24.0,1,570
+UNC-0638,1.0,24.0,2,638
+VX-11e,0.3,24.0,1,923
+VX-11e,0.3,24.0,2,666
+Veliparib,10.0,24.0,1,720
+Veliparib,10.0,24.0,2,1139
+Withaferin A,0.1,24.0,1,657
+Withaferin A,0.1,24.0,2,1091
+Wortmannin,1.0,24.0,1,805
+Wortmannin,1.0,24.0,2,736
+XMD8-92,1.0,24.0,1,787
+YM-155,0.01,24.0,1,770
+YM-155,0.01,24.0,2,79
+angiogenesis-inhibitor,1.0,24.0,1,888
+angiogenesis-inhibitor,1.0,24.0,2,676
+belinostat,0.1,24.0,1,636
+belinostat,0.1,24.0,2,604
+camptothecin,0.01,24.0,1,501
+camptothecin,0.01,24.0,2,692
+digoxin,0.01,24.0,1,966
+digoxin,0.01,24.0,2,1108
+ibudilast,3.0,24.0,1,28
+ibudilast,3.0,24.0,2,783
+navitoclax,1.0,24.0,1,728
+navitoclax,1.0,24.0,2,1017
+panobinostat,0.01,24.0,1,623
+panobinostat,0.01,24.0,2,827
+ruxolitinib,10.0,24.0,1,865
+ruxolitinib,10.0,24.0,2,608

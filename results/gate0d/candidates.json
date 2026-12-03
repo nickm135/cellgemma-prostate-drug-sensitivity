@@ -1,0 +1,318 @@
+{
+  "generated_utc": "2026-12-02T07:54:36Z",
+  "series": {
+    "GSE306429": {
+      "n_samples": 348,
+      "library_source": [
+        "other",
+        "transcriptomic"
+      ],
+      "library_strategy": [
+        "OTHER",
+        "RNA-Seq"
+      ],
+      "cell_lines_mentioned": [
+        "PC3"
+      ],
+      "project_drugs_mentioned": [],
+      "n_samples_with_control_wording": 0,
+      "characteristic_value_counts": {
+        "treatment: Multiplexed treatment with small molecules, one per hashtag. Processed files contain demultiplexed treatment values": 348,
+        "cell line: CD34+": 44,
+        "cell line: PAD": 44,
+        "cell line: A375": 40,
+        "cell line: A549": 40,
+        "cell line: HA1E": 40,
+        "cell line: PC3": 40,
+        "cell line: HBEC": 40,
+        "cell line: CD8+": 28,
+        "cell line: HEK293T": 16,
+        "cell line: HepG2": 16
+      },
+      "example_titles": [
+        "DrugSEQ03_24well_A375v2_row1_GEX",
+        "DrugSEQ03_24well_A375v2_row1_ADT",
+        "DrugSEQ03_24well_A375v2_row2_GEX",
+        "DrugSEQ03_24well_A375v2_row2_ADT",
+        "DrugSEQ03_24well_A375v2_row3_GEX",
+        "DrugSEQ03_24well_A375v2_row3_ADT"
+      ]
+    },
+    "GSE270568": {
+      "n_samples": 605,
+      "library_source": [
+        "transcriptomic single cell"
+      ],
+      "library_strategy": [
+        "RNA-Seq"
+      ],
+      "cell_lines_mentioned": [
+        "PC3"
+      ],
+      "project_drugs_mentioned": [],
+      "n_samples_with_control_wording": 154,
+      "characteristic_value_counts": {
+        "cell type: epithelial cell line": 605,
+        "cell line: PC3": 393,
+        "cell line: MDA-MB-231": 212,
+        "treatment: DMSO": 154,
+        "treatment: cis_DPT1": 90,
+        "treatment: doc_D10": 89,
+        "treatment: cis_DPT10": 62,
+        "treatment: doc_DPT10": 62,
+        "treatment: cis_D10": 55,
+        "treatment: doc_D1": 45,
+        "treatment: doc_DPT1": 23,
+        "treatment: doc_progeny_2": 13,
+        "treatment: doc_progeny_1": 12
+      },
+      "example_titles": [
+        "3_MDAMB231_cis_DPT1",
+        "7_MDAMB231_cis_DPT10",
+        "9_MDAMB231_cis_DPT10",
+        "11_MDAMB231_cis_DPT10",
+        "12_MDAMB231_cis_DPT10",
+        "14_MDAMB231_cis_DPT10"
+      ]
+    },
+    "GSE140440": {
+      "n_samples": 324,
+      "library_source": [
+        "transcriptomic"
+      ],
+      "library_strategy": [
+        "RNA-Seq"
+      ],
+      "cell_lines_mentioned": [
+        "DU145",
+        "PC3"
+      ],
+      "project_drugs_mentioned": [
+        "docetaxel"
+      ],
+      "n_samples_with_control_wording": 0,
+      "characteristic_value_counts": {
+        "cell line: PC3": 180,
+        "cell line: DU145": 144
+      },
+      "example_titles": [
+        "DU145_Sen_1",
+        "DU145_Sen_2",
+        "DU145_Sen_3",
+        "DU145_Sen_4",
+        "DU145_Sen_5",
+        "DU145_Sen_6"
+      ]
+    },
+    "GSE149681": {
+      "n_samples": 8,
+      "library_source": [
+        "transcriptomic"
+      ],
+      "library_strategy": [
+        "RNA-Seq"
+      ],
+      "cell_lines_mentioned": [
+        "DU145",
+        "PC3"
+      ],
+      "project_drugs_mentioned": [
+        "docetaxel"
+      ],
+      "n_samples_with_control_wording": 0,
+      "characteristic_value_counts": {
+        "cell line: DU145": 4,
+        "cell line: PC3": 4
+      },
+      "example_titles": [
+        "PCa_DU145_Sen_1",
+        "PCa_DU145_Sen_2",
+        "PCa_DU145_Res_1",
+        "PCa_DU145_Res_2",
+        "PCa_PC3_Sen_1",
+        "PCa_PC3_Sen_2"
+      ]
+    },
+    "GSE147405": {
+      "n_samples": 10,
+      "library_source": [
+        "transcriptomic"
+      ],
+      "library_strategy": [
+        "RNA-Seq"
+      ],
+      "cell_lines_mentioned": [
+        "DU145"
+      ],
+      "project_drugs_mentioned": [],
+      "n_samples_with_control_wording": 0,
+      "characteristic_value_counts": {
+        "cell line: A549, DU145, MCF7, and OVCA420": 6,
+        "cell line: A549": 1,
+        "cell line: DU145": 1,
+        "cell line: MCF7": 1,
+        "cell line: OVCA420": 1
+      },
+      "example_titles": [
+        "TimeCourse_Pool1",
+        "TimeCourse_Pool2",
+        "TimeCourse_Pool3",
+        "TimeCourse_Pool4",
+        "TimeCourse_Pool5",
+        "TimeCrouse_Pool6"
+      ]
+    },
+    "GSE225021": {
+      "n_samples": 8,
+      "library_source": [
+        "transcriptomic single cell"
+      ],
+      "library_strategy": [
+        "RNA-Seq"
+      ],
+      "cell_lines_mentioned": [
+        "C4-2"
+      ],
+      "project_drugs_mentioned": [],
+      "n_samples_with_control_wording": 0,
+      "characteristic_value_counts": {
+        "cell type: prostate cancer cell line": 8,
+        "cell line: C4-2B": 8,
+        "genotype: shRB1, TP53(DN), MYCN, BCL2": 2,
+        "genotype: shRB1, TP53(DN), MYCN, BCL2, SRRM4": 2,
+        "genotype: shRB1, TP53(DN), MYCN, BCL2, SRRM4, ASCL1": 2,
+        "genotype: shRB1, TP53(DN), MYCN, BCL2, SRRM4, NEUROD1": 2
+      },
+      "example_titles": [
+        "PRNB_R1, scRNA-seq",
+        "PRNB_R2, scRNA-seq",
+        "PRNBS_R1, scRNA-seq",
+        "PRNBS_R2, scRNA-seq",
+        "PRNBSA_R1, scRNA-seq",
+        "PRNBSA_R2, scRNA-seq"
+      ]
+    },
+    "GSE239276": {
+      "n_samples": 6,
+      "library_source": [
+        "genomic single cell",
+        "transcriptomic single cell"
+      ],
+      "library_strategy": [
+        "ATAC-seq",
+        "RNA-Seq"
+      ],
+      "cell_lines_mentioned": [
+        "LNCaP"
+      ],
+      "project_drugs_mentioned": [],
+      "n_samples_with_control_wording": 2,
+      "characteristic_value_counts": {
+        "cell line: LNCaP": 6,
+        "cell type: Prostate cancer cell": 6,
+        "genotype: WT": 6,
+        "treatment: FOXA2-D0": 2,
+        "treatment: FOXA2-D14": 2,
+        "treatment: FOXA2-D21": 2
+      },
+      "example_titles": [
+        "LNCaP, FOXA2-D0, single-cell mutiome,  scRNA-seq",
+        "LNCaP, FOXA2-D14, single-cell mutiome,  scRNA-seq",
+        "LNCaP, FOXA2-D0, single-cell mutiome,  scATAC-seq",
+        "LNCaP, FOXA2-D14, single-cell mutiome,  scATAC-seq",
+        "LNCaP, FOXA2-D21, single-cell mutiome,  scRNA-seq",
+        "LNCaP, FOXA2-D21, single-cell mutiome,  scATAC-seq"
+      ]
+    },
+    "GSE251977": {
+      "n_samples": 14,
+      "library_source": [
+        "genomic",
+        "transcriptomic"
+      ],
+      "library_strategy": [
+        "OTHER"
+      ],
+      "cell_lines_mentioned": [
+        "DU145",
+        "H660",
+        "LNCaP",
+        "VCaP"
+      ],
+      "project_drugs_mentioned": [],
+      "n_samples_with_control_wording": 0,
+      "characteristic_value_counts": {
+        "cell line: VCaP": 4,
+        "cell line: LNCaP clone FGC": 4,
+        "cell line: H660": 3,
+        "cell line: DU145": 3
+      },
+      "example_titles": [
+        "VCaP,  GEX",
+        "LNCaP, GEX",
+        "VCaP, ATAC, 1",
+        "VCaP, ATAC, 2",
+        "LNCaP, ATAC, 1",
+        "LNCaP, ATAC, 2"
+      ]
+    },
+    "GSE264518": {
+      "n_samples": 48,
+      "library_source": [
+        "genomic single cell",
+        "transcriptomic single cell"
+      ],
+      "library_strategy": [
+        "ATAC-seq",
+        "RNA-Seq"
+      ],
+      "cell_lines_mentioned": [
+        "22Rv1",
+        "DU145",
+        "LNCaP",
+        "PC3"
+      ],
+      "project_drugs_mentioned": [],
+      "n_samples_with_control_wording": 0,
+      "characteristic_value_counts": {
+        "cell type: Human Prostate Cancer Cells": 32,
+        "cell type: Human Prostate Epithelial Cells": 16,
+        "cell line: RWPE1": 8,
+        "cell line: RWPE2": 8,
+        "cell line: 22Rv1": 8,
+        "cell line: LNCaP": 8,
+        "cell line: PrEC": 4,
+        "cell line: BPH1": 4,
+        "cell line: DU145": 4,
+        "cell line: PC3": 4
+      },
+      "example_titles": [
+        "PrEC, enriched, scRNA",
+        "PrEC, enriched, scATAC",
+        "BPH1, enriched, scRNA",
+        "BPH1, enriched, scATAC",
+        "DU145, enriched, scRNA",
+        "DU145, enriched, scATAC"
+      ]
+    },
+    "GSE264573": {
+      "n_samples": 4,
+      "library_source": [
+        "transcriptomic single cell"
+      ],
+      "library_strategy": [
+        "RNA-Seq"
+      ],
+      "cell_lines_mentioned": [],
+      "project_drugs_mentioned": [],
+      "n_samples_with_control_wording": 0,
+      "characteristic_value_counts": {},
+      "example_titles": [
+        "Human Prostate Biopsy, HMP22",
+        "Human Prostate Biopsy, HMP23A",
+        "Human Prostate Biopsy, HMP23B",
+        "Human Prostate Biopsy, HMP24"
+      ]
+    }
+  }
+}

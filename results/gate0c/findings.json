@@ -1,0 +1,93 @@
+{
+  "generated_utc": "2026-12-02T07:33:48Z",
+  "catalogue_columns": [
+    "dataset_id",
+    "",
+    "ID",
+    "Dataset Name",
+    "Species",
+    "Treatment",
+    "Patients",
+    "Cells",
+    "Platform",
+    "Pri / Meta",
+    "PMID"
+  ],
+  "treatment_like_columns_used": [
+    "Treatment"
+  ],
+  "n_datasets_in_catalogue": 190,
+  "n_cancer_types": 51,
+  "n_prostate_datasets": 6,
+  "n_datasets_prad_id": 6,
+  "n_datasets_prostate_text_but_not_prad_id": 0,
+  "prostate_dataset_ids": [
+    "PRAD_GSE176031",
+    "PRAD_GSE137829",
+    "PRAD_GSE141445",
+    "PRAD_GSE143791",
+    "PRAD_GSE150692",
+    "PRAD_GSE172301"
+  ],
+  "treatment_column_value_counts_whole_catalogue": {
+    "None": 150,
+    "Immunotherapy": 31,
+    "Targeted therapy": 6,
+    "Chemotherapy": 2,
+    "Immunotherapy/Chemotherapy": 1
+  },
+  "prostate_totals": {
+    "patients": 53,
+    "cells": 208469
+  },
+  "pubmed": {
+    "35013146": {
+      "title": "Single-cell analysis of human primary prostate cancer reveals the heterogeneity of tumor-associated epithelial cell states.",
+      "journal": "Nat Commun",
+      "pubdate": "2022 Jan 10"
+    },
+    "33328604": {
+      "title": "Single-cell analysis supports a luminal-neuroendocrine transdifferentiation in human prostate cancer.",
+      "journal": "Commun Biol",
+      "pubdate": "2020 Dec 16"
+    },
+    "33420488": {
+      "title": "Single-cell analysis reveals transcriptomic remodellings in distinct cell types that contribute to human prostate cancer progression.",
+      "journal": "Nat Cell Biol",
+      "pubdate": "2021 Jan"
+    },
+    "34719426": {
+      "title": "Human prostate cancer bone metastases have an actionable immunosuppressive microenvironment.",
+      "journal": "Cancer Cell",
+      "pubdate": "2021 Nov 8"
+    },
+    "32915138": {
+      "title": "A single-cell atlas of the mouse and human prostate reveals heterogeneity and conservation of epithelial progenitors.",
+      "journal": "Elife",
+      "pubdate": "2020 Sep 11"
+    },
+    "34173975": {
+      "title": "Single-cell analysis of mouse and human prostate reveals novel fibroblasts with specialized distribution and microenvironment interactions.",
+      "journal": "J Pathol",
+      "pubdate": "2021 Oct"
+    }
+  },
+  "treatment_labelled_cohorts": 40,
+  "any_prostate_cohort_treatment_labelled": false,
+  "validation_overlap": {
+    "GSE168733": false,
+    "GSE168666": false,
+    "GSE168667": false,
+    "GSE168668": false,
+    "GSE169305": false,
+    "GSE215943": false,
+    "PMID_33664492_NatMed2021": false
+  },
+  "classification_counts_prostate": {
+    "observational (catalogue gives no treatment)": 6
+  },
+  "classification_counts_whole_catalogue": {
+    "observational (catalogue gives no treatment)": 150,
+    "perturbation-labelled (clinical therapy in catalogue)": 40
+  }
+}

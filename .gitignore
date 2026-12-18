@@ -53,3 +53,6 @@ study/released/outcome_signs.csv
 # Third-party pages and tables with personal contact details, if you archive them locally
 data/provenance/validation_metadata/*_samples_brief.txt
 data/provenance/tisch2/*.html
+
+# GDSC-derived per-drug annotation table written by scripts/amendment2_stage1c.py
+results/amendment_2026-12-17/local_only/

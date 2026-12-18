@@ -25,3 +25,15 @@ and the author's address in `PROJECT.md` (it is in the manuscript).
 
 **Retained, flagged.** The library concentrations used in each prompt (`common_uM`, `common_library_uM`, `n_shared_*` in `study/released/primary_panel.skeleton.csv`, and `doses_uM` in every checkpoint) were derived by the frozen audit (`study/frozen/audit.py`) from the per-well concentrations of the GDSC2 public raw-data table; they are screening-design parameters and model inputs, not fitted responses, and no response value can be read from them. Whether the CC BY-NC-ND terms reach these design values has not been confirmed with Sanger.
 `results/baseline/control_baseline.npz` and `results/positive_control/measured_features.npz` are averages derived from LINCS; the LINCS 2020 beta licence terms were not verified.
+
+
+## Addendum for v1.1.0 (amendment analyses of 2026-12-17)
+
+Added: scripts/amendment2_stage1b.py, 1c, 2, 3, 4 and scripts/amendment3_measured_line_specificity.py; study/amendments/2026-12-17/; results/amendment_2026-12-17/;
+sections 18 and 19 appended to PROJECT.md (verbatim from the private repository).
+
+Omitted or changed: the per-drug annotation table (written to results/amendment_2026-12-17/local_only/, git-ignored, GDSC-derived); the drug name and target string of the single
+hormone-related compound in the stage 1c output; the per-drug summary of that compound in the stage 3 output; the Hallmark gene-set file (fetch from source; hash recorded in INPUTS.json);
+results/positive_control/blocks/ (per-instance LINCS Level 3 rows, 26 MB; rebuild with scripts/positive_control_fetch.py; licence of the LINCS 2020 beta release not verified).
+The released stage 4 output includes a Phase II metadata check added after the amendment text was written (disclosed in the file).
+No result of the original study changed.

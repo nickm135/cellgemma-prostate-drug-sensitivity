@@ -1,0 +1,82 @@
+{
+  "phase1_ctl_vehicle_cell_ids_matching": [
+    "PC3",
+    "VCAP"
+  ],
+  "gdsc2_cell_line_names_matching": [
+    "22RV1",
+    "BxPC-3",
+    "DU-145",
+    "LNCaP-Clone-FGC",
+    "PC-3",
+    "PC-3_[JPC-3]",
+    "VCaP"
+  ],
+  "lines": {
+    "LNCaP": {
+      "lincs_cell_id": "LNCAP",
+      "ctl_signatures_all_phase1_24h": 0,
+      "projects_of_19_with_controls": 0,
+      "ctl_signatures_in_19_projects": 0,
+      "ctl_instances_in_19_projects": 0,
+      "gdsc_cell_line_name": "LNCaP-Clone-FGC",
+      "compounds_of_154_with_auc": 154,
+      "line_generations_for_usable_compounds": 1180,
+      "usable": false
+    },
+    "22Rv1": {
+      "lincs_cell_id": "22RV1",
+      "ctl_signatures_all_phase1_24h": 0,
+      "projects_of_19_with_controls": 0,
+      "ctl_signatures_in_19_projects": 0,
+      "ctl_instances_in_19_projects": 0,
+      "gdsc_cell_line_name": "22RV1",
+      "compounds_of_154_with_auc": 154,
+      "line_generations_for_usable_compounds": 1180,
+      "usable": false
+    },
+    "DU145": {
+      "lincs_cell_id": "DU145",
+      "ctl_signatures_all_phase1_24h": 0,
+      "projects_of_19_with_controls": 0,
+      "ctl_signatures_in_19_projects": 0,
+      "ctl_instances_in_19_projects": 0,
+      "gdsc_cell_line_name": "DU-145",
+      "compounds_of_154_with_auc": 154,
+      "line_generations_for_usable_compounds": 1180,
+      "usable": false
+    }
+  },
+  "best_covered_usable_line": null,
+  "frozen_inventory_other_phases": [
+    {
+      "phase": 2,
+      "project": "LJP006",
+      "cell_id": "LNCAP",
+      "size": 73
+    }
+  ],
+  "note": "22Rv1 GDSC name was first mistyped (22Rv1 vs 22RV1), giving 0 AUC; corrected before reporting.",
+  "phase2_check_added_after_the_fact": {
+    "note": "Read-only metadata check beyond the wording of 18.6, so that no line is reported as having no controls when Phase II has some.",
+    "ctl_vehicle_signatures": {
+      "LNCAP": 52,
+      "22RV1": 0,
+      "DU145": 0
+    },
+    "ctl_vehicle_projects_LNCAP": [
+      "LJP006"
+    ],
+    "trt_cp_signatures": {
+      "LNCAP": 707,
+      "22RV1": 0,
+      "DU145": 0
+    }
+  },
+  "hypothetical_not_meeting_the_usable_rule": {
+    "line": "LNCaP",
+    "generations": 1180,
+    "hours_at_panel_rate": 6.9,
+    "caveat": "single Phase II project, so the equal-weight 19-project baseline recipe cannot be applied; not usable under 18.6"
+  }
+}

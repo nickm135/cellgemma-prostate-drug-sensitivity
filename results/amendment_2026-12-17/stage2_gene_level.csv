@@ -1,0 +1,26 @@
+group,gene,feature_space,b_PC3_minus_VCaP_baseline,d_median_predicted_PC3_minus_VCaP_LFC,sign_b,sign_d,signs_agree
+landmark Hallmark AR gene (measured baseline),AKT1,landmark,0.09406471252441406,-0.016482993191693395,1,-1,False
+landmark Hallmark AR gene (measured baseline),APPBP2,landmark,-1.486732006072998,0.0,-1,0,False
+landmark Hallmark AR gene (measured baseline),ARID5B,landmark,-0.841954231262207,0.0,-1,0,False
+landmark Hallmark AR gene (measured baseline),CCND1,landmark,1.1914024353027344,-1.1546048924333328,1,-1,False
+landmark Hallmark AR gene (measured baseline),CCND3,landmark,1.0468645095825195,-0.5754039098750015,1,-1,False
+landmark Hallmark AR gene (measured baseline),CDK6,landmark,0.24966669082641602,-0.07205937304166671,1,-1,False
+landmark Hallmark AR gene (measured baseline),HMGCR,landmark,-1.7994613647460938,0.0,-1,0,False
+landmark Hallmark AR gene (measured baseline),HMGCS1,landmark,-1.9507064819335938,0.0,-1,0,False
+landmark Hallmark AR gene (measured baseline),HOMER2,landmark,-3.565652370452881,-4.7679999999605805e-07,-1,-1,True
+landmark Hallmark AR gene (measured baseline),INPP4B,landmark,1.6972832679748535,0.0,1,0,False
+landmark Hallmark AR gene (measured baseline),INSIG1,landmark,-2.9969396591186523,-4.767999999995277e-07,-1,-1,True
+landmark Hallmark AR gene (measured baseline),MAP7,landmark,0.44986724853515625,0.004684730763085485,1,1,True
+landmark Hallmark AR gene (measured baseline),PTK2B,landmark,-1.896796703338623,-0.25769015158333297,-1,-1,True
+landmark Hallmark AR gene (measured baseline),RAB4A,landmark,0.4218745231628418,-0.0012083055041667134,1,-1,False
+landmark Hallmark AR gene (measured baseline),RRP12,landmark,-0.28960561752319336,0.014819503041666664,-1,1,False
+landmark Hallmark AR gene (measured baseline),SPDEF,landmark,-2.326587677001953,0.012064218500000036,-1,1,False
+landmark Hallmark AR gene (measured baseline),TMEM50A,landmark,-0.35918331146240234,0.0,-1,0,False
+landmark Hallmark AR gene (measured baseline),UBE2J1,landmark,-1.7879714965820312,0.05635488029166684,-1,1,False
+landmark Hallmark AR gene (measured baseline),ZMIZ1,landmark,-0.41586780548095703,0.0,-1,0,False
+named canonical AR gene (baseline INFERRED),AR,best inferred,-2.078639507293701,0.076957563625,-1,1,False
+named canonical AR gene (baseline INFERRED),KLK3,inferred,-4.794293403625488,0.03725572420833338,-1,1,False
+named canonical AR gene (baseline INFERRED),KLK2,inferred,-4.51241397857666,4.769999999987284e-07,-1,1,False
+named canonical AR gene (baseline INFERRED),TMPRSS2,best inferred,-2.075810432434082,0.0,-1,0,False
+named canonical AR gene (baseline INFERRED),NKX3-1,best inferred,-2.6370224952697754,-0.007960318708333303,-1,-1,True
+named canonical AR gene (baseline INFERRED),FKBP5,best inferred,-0.7722110748291016,0.0,-1,0,False

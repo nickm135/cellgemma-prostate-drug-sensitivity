@@ -1,0 +1,99 @@
+{
+  "n_compounds_total": 39,
+  "n_eligible": 38,
+  "n_landmark_genes": 965,
+  "alignment_check": {
+    "max_residual_norm": 4.672030911985737e-06,
+    "n_unique_rows": 11923,
+    "n_genes": 11923
+  },
+  "instances": {
+    "PC3_total": 238,
+    "VCAP_total": 234
+  },
+  "ineligible": [
+    "RJURFGZVJUQBHK-IIXSONLDSA-N"
+  ],
+  "E1_raw": {
+    "median_f": 0.438,
+    "drug_bootstrap_95": [
+      0.357,
+      0.535
+    ],
+    "reading": "mixed (0.25 to 0.75)",
+    "n_nonpositive_numerator": 1,
+    "n_nonpositive_denominator": 0,
+    "f_quartiles": [
+      0.334,
+      0.438,
+      0.621
+    ],
+    "f_min_max": [
+      -1.952,
+      1.287
+    ],
+    "n_f_above_1": 2
+  },
+  "E2_raw": {
+    "median_split_half_corr_of_D": 0.28,
+    "range": [
+      -0.016,
+      0.754
+    ],
+    "n_below_0.2_not_resolved": 8
+  },
+  "E1_compound_centred": {
+    "median_f": 0.277,
+    "drug_bootstrap_95": [
+      0.179,
+      0.362
+    ],
+    "reading": "mixed (0.25 to 0.75)",
+    "n_nonpositive_numerator": 2,
+    "n_nonpositive_denominator": 0,
+    "f_quartiles": [
+      0.148,
+      0.277,
+      0.439
+    ],
+    "f_min_max": [
+      -0.074,
+      1.315
+    ],
+    "n_f_above_1": 3
+  },
+  "E2_compound_centred": {
+    "median_split_half_corr_of_D": 0.215,
+    "range": [
+      0.008,
+      0.813
+    ],
+    "n_below_0.2_not_resolved": 18
+  },
+  "E3_raw": {
+    "T": 0.2084,
+    "median_within_compound_corr": 0.3343,
+    "median_between_compound_corr": 0.1259,
+    "null_95th_percentile": 0.022,
+    "one_sided_p": 0.0001,
+    "positive_rule_met": true
+  },
+  "E3_compound_centred": {
+    "T": 0.2257,
+    "median_within_compound_corr": 0.2249,
+    "median_between_compound_corr": -0.0008,
+    "null_95th_percentile": 0.0441,
+    "one_sided_p": 0.0001,
+    "positive_rule_met": true
+  },
+  "E4_raw_primary": {
+    "spearman_rho": 0.227,
+    "n": 38,
+    "one_sided_p": 0.0792,
+    "positive_rule_met": false
+  },
+  "E4_compound_centred_sensitivity": {
+    "spearman_rho": 0.238,
+    "n": 38
+  }
+}

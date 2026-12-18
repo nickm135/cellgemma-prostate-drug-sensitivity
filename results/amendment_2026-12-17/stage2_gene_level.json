@@ -1,0 +1,25 @@
+{
+  "n_compounds": 154,
+  "n_genes_in_space": 11923,
+  "landmark Hallmark AR gene (measured baseline)": {
+    "n_genes": 19,
+    "b_below_0_higher_in_VCaP": 12,
+    "d_below_0": 8,
+    "signs_agree": 4,
+    "spearman_b_vs_d_number_only_no_p": -0.251878422439388
+  },
+  "named canonical AR gene (baseline INFERRED)": {
+    "n_genes": 6,
+    "b_below_0_higher_in_VCaP": 6,
+    "d_below_0": 1,
+    "signs_agree": 1,
+    "spearman_b_vs_d_number_only_no_p": -0.3478626213914691
+  },
+  "context": {
+    "n_landmark_in_space": 965,
+    "median_abs_b_all_landmark": 0.8986239433288574,
+    "median_abs_d_all_landmark": 0.0,
+    "median_abs_b_landmark_AR": 1.1914024353027344,
+    "median_abs_d_landmark_AR": 0.0012083055041667134
+  }
+}

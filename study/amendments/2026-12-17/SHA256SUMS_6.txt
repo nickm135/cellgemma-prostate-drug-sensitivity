@@ -1,0 +1,2 @@
+dee30ad620da01633bffacbebe235b18111e62ab6fc731d636ecc70b859b6e9e  scripts/amendment3_measured_line_specificity.py
+107976a6be6b54b444b2183d660e1c94822ba1555555e7410fce4c51db76f6dd  results/amendment_2026-12-17/measured_line_specificity.json

@@ -1,0 +1,706 @@
+{
+  "status": "EXPLORATORY; no per-group tests; group sizes shown with every number",
+  "overall_check": {
+    "n": 154,
+    "line_baseline": {
+      "correct": 105.0,
+      "accuracy": 0.682,
+      "cp95": [
+        0.602,
+        0.754
+      ]
+    },
+    "chemistry": {
+      "correct": 100.0,
+      "accuracy": 0.649,
+      "cp95": [
+        0.568,
+        0.724
+      ]
+    },
+    "chemistry_plus_cellgemma": {
+      "correct": 97.0,
+      "accuracy": 0.63,
+      "cp95": [
+        0.548,
+        0.706
+      ]
+    },
+    "permuted_feature_control": {
+      "correct": 97.0,
+      "accuracy": 0.63,
+      "cp95": [
+        0.548,
+        0.706
+      ]
+    },
+    "chem_plus_cellgemma_minus_chemistry_drugs": -3.0,
+    "permuted_control_minus_chemistry_drugs": -3.0,
+    "chem_plus_cellgemma_minus_line_baseline_drugs": -8.0
+  },
+  "groups": {
+    "Pooled (pathways with fewer than 5 compounds)": {
+      "n": 20,
+      "line_baseline": {
+        "correct": 15.0,
+        "accuracy": 0.75,
+        "cp95": [
+          0.509,
+          0.913
+        ]
+      },
+      "chemistry": {
+        "correct": 15.0,
+        "accuracy": 0.75,
+        "cp95": [
+          0.509,
+          0.913
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 11.0,
+        "accuracy": 0.55,
+        "cp95": [
+          0.315,
+          0.769
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 14.0,
+        "accuracy": 0.7,
+        "cp95": [
+          0.457,
+          0.881
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": -4.0,
+      "permuted_control_minus_chemistry_drugs": -1.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": -4.0
+    },
+    "Other": {
+      "n": 15,
+      "line_baseline": {
+        "correct": 7.0,
+        "accuracy": 0.467,
+        "cp95": [
+          0.213,
+          0.734
+        ]
+      },
+      "chemistry": {
+        "correct": 6.0,
+        "accuracy": 0.4,
+        "cp95": [
+          0.163,
+          0.677
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 7.0,
+        "accuracy": 0.467,
+        "cp95": [
+          0.213,
+          0.734
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 7.0,
+        "accuracy": 0.467,
+        "cp95": [
+          0.213,
+          0.734
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": 1.0,
+      "permuted_control_minus_chemistry_drugs": 1.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": 0.0
+    },
+    "DNA replication": {
+      "n": 14,
+      "line_baseline": {
+        "correct": 8.0,
+        "accuracy": 0.571,
+        "cp95": [
+          0.289,
+          0.823
+        ]
+      },
+      "chemistry": {
+        "correct": 7.0,
+        "accuracy": 0.5,
+        "cp95": [
+          0.23,
+          0.77
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 8.0,
+        "accuracy": 0.571,
+        "cp95": [
+          0.289,
+          0.823
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 8.0,
+        "accuracy": 0.571,
+        "cp95": [
+          0.289,
+          0.823
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": 1.0,
+      "permuted_control_minus_chemistry_drugs": 1.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": 0.0
+    },
+    "PI3K/MTOR signaling": {
+      "n": 14,
+      "line_baseline": {
+        "correct": 8.0,
+        "accuracy": 0.571,
+        "cp95": [
+          0.289,
+          0.823
+        ]
+      },
+      "chemistry": {
+        "correct": 8.0,
+        "accuracy": 0.571,
+        "cp95": [
+          0.289,
+          0.823
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 8.0,
+        "accuracy": 0.571,
+        "cp95": [
+          0.289,
+          0.823
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 7.0,
+        "accuracy": 0.5,
+        "cp95": [
+          0.23,
+          0.77
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": 0.0,
+      "permuted_control_minus_chemistry_drugs": -1.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": 0.0
+    },
+    "Unclassified": {
+      "n": 10,
+      "line_baseline": {
+        "correct": 6.0,
+        "accuracy": 0.6,
+        "cp95": [
+          0.262,
+          0.878
+        ]
+      },
+      "chemistry": {
+        "correct": 6.0,
+        "accuracy": 0.6,
+        "cp95": [
+          0.262,
+          0.878
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 5.0,
+        "accuracy": 0.5,
+        "cp95": [
+          0.187,
+          0.813
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 5.0,
+        "accuracy": 0.5,
+        "cp95": [
+          0.187,
+          0.813
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": -1.0,
+      "permuted_control_minus_chemistry_drugs": -1.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": -1.0
+    },
+    "Chromatin other": {
+      "n": 9,
+      "line_baseline": {
+        "correct": 8.0,
+        "accuracy": 0.889,
+        "cp95": [
+          0.518,
+          0.997
+        ]
+      },
+      "chemistry": {
+        "correct": 8.0,
+        "accuracy": 0.889,
+        "cp95": [
+          0.518,
+          0.997
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 8.0,
+        "accuracy": 0.889,
+        "cp95": [
+          0.518,
+          0.997
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 8.0,
+        "accuracy": 0.889,
+        "cp95": [
+          0.518,
+          0.997
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": 0.0,
+      "permuted_control_minus_chemistry_drugs": 0.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": 0.0
+    },
+    "Genome integrity": {
+      "n": 9,
+      "line_baseline": {
+        "correct": 3.0,
+        "accuracy": 0.333,
+        "cp95": [
+          0.075,
+          0.701
+        ]
+      },
+      "chemistry": {
+        "correct": 3.0,
+        "accuracy": 0.333,
+        "cp95": [
+          0.075,
+          0.701
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 6.0,
+        "accuracy": 0.667,
+        "cp95": [
+          0.299,
+          0.925
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 3.0,
+        "accuracy": 0.333,
+        "cp95": [
+          0.075,
+          0.701
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": 3.0,
+      "permuted_control_minus_chemistry_drugs": 0.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": 3.0
+    },
+    "Other, kinases": {
+      "n": 9,
+      "line_baseline": {
+        "correct": 6.0,
+        "accuracy": 0.667,
+        "cp95": [
+          0.299,
+          0.925
+        ]
+      },
+      "chemistry": {
+        "correct": 6.0,
+        "accuracy": 0.667,
+        "cp95": [
+          0.299,
+          0.925
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 6.0,
+        "accuracy": 0.667,
+        "cp95": [
+          0.299,
+          0.925
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 5.0,
+        "accuracy": 0.556,
+        "cp95": [
+          0.212,
+          0.863
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": 0.0,
+      "permuted_control_minus_chemistry_drugs": -1.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": 0.0
+    },
+    "Chromatin histone methylation": {
+      "n": 8,
+      "line_baseline": {
+        "correct": 7.0,
+        "accuracy": 0.875,
+        "cp95": [
+          0.473,
+          0.997
+        ]
+      },
+      "chemistry": {
+        "correct": 7.0,
+        "accuracy": 0.875,
+        "cp95": [
+          0.473,
+          0.997
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 7.0,
+        "accuracy": 0.875,
+        "cp95": [
+          0.473,
+          0.997
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 7.0,
+        "accuracy": 0.875,
+        "cp95": [
+          0.473,
+          0.997
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": 0.0,
+      "permuted_control_minus_chemistry_drugs": 0.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": 0.0
+    },
+    "ERK MAPK signaling": {
+      "n": 8,
+      "line_baseline": {
+        "correct": 7.0,
+        "accuracy": 0.875,
+        "cp95": [
+          0.473,
+          0.997
+        ]
+      },
+      "chemistry": {
+        "correct": 7.0,
+        "accuracy": 0.875,
+        "cp95": [
+          0.473,
+          0.997
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 6.0,
+        "accuracy": 0.75,
+        "cp95": [
+          0.349,
+          0.968
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 7.0,
+        "accuracy": 0.875,
+        "cp95": [
+          0.473,
+          0.997
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": -1.0,
+      "permuted_control_minus_chemistry_drugs": 0.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": -1.0
+    },
+    "Cell cycle": {
+      "n": 7,
+      "line_baseline": {
+        "correct": 7.0,
+        "accuracy": 1.0,
+        "cp95": [
+          0.59,
+          1.0
+        ]
+      },
+      "chemistry": {
+        "correct": 6.0,
+        "accuracy": 0.857,
+        "cp95": [
+          0.421,
+          0.996
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 5.0,
+        "accuracy": 0.714,
+        "cp95": [
+          0.29,
+          0.963
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 4.0,
+        "accuracy": 0.571,
+        "cp95": [
+          0.184,
+          0.901
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": -1.0,
+      "permuted_control_minus_chemistry_drugs": -2.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": -2.0
+    },
+    "RTK signaling": {
+      "n": 7,
+      "line_baseline": {
+        "correct": 4.0,
+        "accuracy": 0.571,
+        "cp95": [
+          0.184,
+          0.901
+        ]
+      },
+      "chemistry": {
+        "correct": 3.0,
+        "accuracy": 0.429,
+        "cp95": [
+          0.099,
+          0.816
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 3.0,
+        "accuracy": 0.429,
+        "cp95": [
+          0.099,
+          0.816
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 3.0,
+        "accuracy": 0.429,
+        "cp95": [
+          0.099,
+          0.816
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": 0.0,
+      "permuted_control_minus_chemistry_drugs": 0.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": -1.0
+    },
+    "WNT signaling": {
+      "n": 7,
+      "line_baseline": {
+        "correct": 5.0,
+        "accuracy": 0.714,
+        "cp95": [
+          0.29,
+          0.963
+        ]
+      },
+      "chemistry": {
+        "correct": 5.0,
+        "accuracy": 0.714,
+        "cp95": [
+          0.29,
+          0.963
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 5.0,
+        "accuracy": 0.714,
+        "cp95": [
+          0.29,
+          0.963
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 5.0,
+        "accuracy": 0.714,
+        "cp95": [
+          0.29,
+          0.963
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": 0.0,
+      "permuted_control_minus_chemistry_drugs": 0.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": 0.0
+    },
+    "Apoptosis regulation": {
+      "n": 6,
+      "line_baseline": {
+        "correct": 5.0,
+        "accuracy": 0.833,
+        "cp95": [
+          0.359,
+          0.996
+        ]
+      },
+      "chemistry": {
+        "correct": 5.0,
+        "accuracy": 0.833,
+        "cp95": [
+          0.359,
+          0.996
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 5.0,
+        "accuracy": 0.833,
+        "cp95": [
+          0.359,
+          0.996
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 5.0,
+        "accuracy": 0.833,
+        "cp95": [
+          0.359,
+          0.996
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": 0.0,
+      "permuted_control_minus_chemistry_drugs": 0.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": 0.0
+    },
+    "Chromatin histone acetylation": {
+      "n": 6,
+      "line_baseline": {
+        "correct": 6.0,
+        "accuracy": 1.0,
+        "cp95": [
+          0.541,
+          1.0
+        ]
+      },
+      "chemistry": {
+        "correct": 5.0,
+        "accuracy": 0.833,
+        "cp95": [
+          0.359,
+          0.996
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 5.0,
+        "accuracy": 0.833,
+        "cp95": [
+          0.359,
+          0.996
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 6.0,
+        "accuracy": 1.0,
+        "cp95": [
+          0.541,
+          1.0
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": 0.0,
+      "permuted_control_minus_chemistry_drugs": 1.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": -1.0
+    },
+    "Mitosis": {
+      "n": 5,
+      "line_baseline": {
+        "correct": 3.0,
+        "accuracy": 0.6,
+        "cp95": [
+          0.147,
+          0.947
+        ]
+      },
+      "chemistry": {
+        "correct": 3.0,
+        "accuracy": 0.6,
+        "cp95": [
+          0.147,
+          0.947
+        ]
+      },
+      "chemistry_plus_cellgemma": {
+        "correct": 2.0,
+        "accuracy": 0.4,
+        "cp95": [
+          0.053,
+          0.853
+        ]
+      },
+      "permuted_feature_control": {
+        "correct": 3.0,
+        "accuracy": 0.6,
+        "cp95": [
+          0.147,
+          0.947
+        ]
+      },
+      "chem_plus_cellgemma_minus_chemistry_drugs": -1.0,
+      "permuted_control_minus_chemistry_drugs": 0.0,
+      "chem_plus_cellgemma_minus_line_baseline_drugs": -1.0
+    }
+  },
+  "pooled_group_members": {
+    "Protein stability and degradation": 4,
+    "Metabolism": 4,
+    "p53 pathway": 3,
+    "EGFR signaling": 2,
+    "JNK and p38 signaling": 2,
+    "IGF1R signaling": 2,
+    "ABL signaling": 1,
+    "Cytoskeleton": 1,
+    "Hormone-related": 1
+  },
+  "ar_or_hormone_subgroup": {
+    "n": 1,
+    "evaluable_at_n_ge_8": false,
+    "summary": "not reported: under 5 compounds (a per-drug outcome-derived value would be exposed)"
+  },
+  "positive_rule_groups_n_ge_10": [
+    {
+      "group": "DNA replication",
+      "n": 14,
+      "cg_minus_chem": 1.0,
+      "perm_minus_chem": 1.0,
+      "meets_positive_rule": false
+    },
+    {
+      "group": "Other",
+      "n": 15,
+      "cg_minus_chem": 1.0,
+      "perm_minus_chem": 1.0,
+      "meets_positive_rule": false
+    },
+    {
+      "group": "PI3K/MTOR signaling",
+      "n": 14,
+      "cg_minus_chem": 0.0,
+      "perm_minus_chem": -1.0,
+      "meets_positive_rule": false
+    },
+    {
+      "group": "Pooled (pathways with fewer than 5 compounds)",
+      "n": 20,
+      "cg_minus_chem": -4.0,
+      "perm_minus_chem": -1.0,
+      "meets_positive_rule": false
+    },
+    {
+      "group": "Unclassified",
+      "n": 10,
+      "cg_minus_chem": -1.0,
+      "perm_minus_chem": -1.0,
+      "meets_positive_rule": false
+    }
+  ],
+  "any_group_meets_positive_rule": false,
+  "ar_subgroup_meets_positive_rule": false
+}

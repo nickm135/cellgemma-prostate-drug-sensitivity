@@ -1,0 +1,95 @@
+{
+  "hallmark_sha256": "56bba1300555fb6302844fc8cdca63406eb50fa1a2472ec86468747efb3fb89b",
+  "geneinfo_feature_space_counts": {
+    "best inferred": 9196,
+    "inferred": 2154,
+    "landmark": 978
+  },
+  "n_landmark_symbols": 978,
+  "n_decoder_space": 11923,
+  "baseline_gene_space_equals_decoder_space": true,
+  "landmark_genes_in_decoder_space": 965,
+  "named_genes": {
+    "AR": {
+      "feature_space_in_geneinfo": "best inferred",
+      "landmark": false,
+      "in_decoder_space": true
+    },
+    "KLK3": {
+      "feature_space_in_geneinfo": "inferred",
+      "landmark": false,
+      "in_decoder_space": true
+    },
+    "KLK2": {
+      "feature_space_in_geneinfo": "inferred",
+      "landmark": false,
+      "in_decoder_space": true
+    },
+    "TMPRSS2": {
+      "feature_space_in_geneinfo": "best inferred",
+      "landmark": false,
+      "in_decoder_space": true
+    },
+    "NKX3-1": {
+      "feature_space_in_geneinfo": "best inferred",
+      "landmark": false,
+      "in_decoder_space": true
+    },
+    "FKBP5": {
+      "feature_space_in_geneinfo": "best inferred",
+      "landmark": false,
+      "in_decoder_space": true
+    }
+  },
+  "named_genes_landmark_count": 0,
+  "hallmark_androgen_response": {
+    "size": 101,
+    "matched_in_geneinfo": 99,
+    "unmatched_symbols": [
+      "H1-0",
+      "SRP19"
+    ],
+    "landmark": {
+      "n": 19,
+      "genes": [
+        "AKT1",
+        "APPBP2",
+        "ARID5B",
+        "CCND1",
+        "CCND3",
+        "CDK6",
+        "HMGCR",
+        "HMGCS1",
+        "HOMER2",
+        "INPP4B",
+        "INSIG1",
+        "MAP7",
+        "PTK2B",
+        "RAB4A",
+        "RRP12",
+        "SPDEF",
+        "TMEM50A",
+        "UBE2J1",
+        "ZMIZ1"
+      ]
+    },
+    "inferred_only": {
+      "n": 80
+    },
+    "in_decoder_space": 99,
+    "landmark_and_decoder_space": 19,
+    "feature_space_of_hallmark_genes": {
+      "best inferred": 76,
+      "landmark": 19,
+      "inferred": 4,
+      "absent": 2
+    }
+  },
+  "gate_G1b": {
+    "landmark_ar_genes": 19,
+    "threshold_enrichment": 15,
+    "named_genes_landmark": 0,
+    "named_threshold": 3,
+    "outcome": "gene-level comparison only; enrichment test underpowered, not run"
+  }
+}

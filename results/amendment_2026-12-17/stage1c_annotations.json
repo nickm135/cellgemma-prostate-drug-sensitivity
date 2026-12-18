@@ -1,0 +1,49 @@
+{
+  "workbook_sha256": "0e99120a14a003dcbd3c27c020f1cfd35e38ee091067a2406f66c0d4dbc1c899",
+  "n_panel": 154,
+  "rows_after_join": 154,
+  "drug_ids_with_more_than_one_annotation_row_in_workbook": 0,
+  "frozen_panel_pathway_equals_workbook_pathway": 154,
+  "frozen_panel_pathway_non_missing": 154,
+  "with_pathway_label": 154,
+  "with_putative_target": 154,
+  "distinct_pathways": 24,
+  "pathway_counts": {
+    "Other": 15,
+    "PI3K/MTOR signaling": 14,
+    "DNA replication": 14,
+    "Unclassified": 10,
+    "Genome integrity": 9,
+    "Chromatin other": 9,
+    "Other, kinases": 9,
+    "Chromatin histone methylation": 8,
+    "ERK MAPK signaling": 8,
+    "WNT signaling": 7,
+    "Cell cycle": 7,
+    "RTK signaling": 7,
+    "Chromatin histone acetylation": 6,
+    "Apoptosis regulation": 6,
+    "Mitosis": 5,
+    "Protein stability and degradation": 4,
+    "Metabolism": 4,
+    "p53 pathway": 3,
+    "EGFR signaling": 2,
+    "JNK and p38 signaling": 2,
+    "IGF1R signaling": 2,
+    "ABL signaling": 1,
+    "Cytoskeleton": 1,
+    "Hormone-related": 1
+  },
+  "pathways_with_10_or_more": 4,
+  "pathways_with_fewer_than_5": 9,
+  "distinct_target_strings": 116,
+  "ar_or_hormone_compounds": 1,
+  "gate_G1c": {
+    "labelled_at_least_123": true,
+    "pathways_with_10_or_more_at_least_3": true,
+    "passes": true
+  },
+  "ar_or_hormone_pathway_labels": [
+    "Hormone-related"
+  ]
+}
